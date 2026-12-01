@@ -7,6 +7,8 @@
       "facility_subcode"
     ],
     "data_properties": [
+      "facilityCode",
+      "facilitySubcode",
       "facilityName",
       "address",
       "postcode",
@@ -37,7 +39,8 @@
       "pharmacy_code"
     ],
     "data_properties": [
-      "pharmacyName",
+      "pharmacyCode",
+      "facilityName",
       "address",
       "postcode",
       "municipio",
@@ -57,6 +60,7 @@
       "facility_code"
     ],
     "data_properties": [
+      "facilityCode",
       "facilityName",
       "address",
       "postcode",
@@ -77,6 +81,7 @@
       "facility_code"
     ],
     "data_properties": [
+      "facilityCode",
       "facilityName",
       "address",
       "postcode",
@@ -99,6 +104,7 @@
       "ID_NIL"
     ],
     "data_properties": [
+      "nilId",
       "nilName",
       "shapeLength",
       "shapeArea"
@@ -129,7 +135,7 @@
     "data_properties": [
       "routeShortName",
       "routeLongName",
-      "routeType",
+      "routeMode",
       "routeColor"
     ],
     "object_properties": [
@@ -166,7 +172,9 @@
       "distanceToNearestStop"
     ],
     "object_properties": [
-      "nearStop"
+      "nearStop",
+      "nearStopWithin300m",
+      "nearStopWithin500m"
     ]
   }
 ]

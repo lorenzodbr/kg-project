@@ -107,7 +107,7 @@ def source_mappings():
             "target_entity": "Hospital",
             "identifier": ["facility_code", "facility_subcode"],
             "data_properties": [
-                "facilityName", "address", "postcode", "municipio", "nilId",
+                "facilityCode", "facilitySubcode", "facilityName", "address", "postcode", "municipio", "nilId",
                 "nilName", "latitude", "longitude", "facilityType",
                 "year", "numWards", "bedsOrdinaryStay", "bedsPayingStay",
                 "bedsDayHospital", "bedsDaySurgery", "bedsTotal"
@@ -118,28 +118,28 @@ def source_mappings():
             "source": "Pharmacy_translated.csv",
             "target_entity": "Pharmacy",
             "identifier": ["pharmacy_code"],
-            "data_properties": ["pharmacyName", "address", "postcode", "municipio", "nilId", "nilName", "latitude", "longitude"],
+            "data_properties": ["pharmacyCode", "facilityName", "address", "postcode", "municipio", "nilId", "nilName", "latitude", "longitude"],
             "object_properties": ["locatedIn"],
         },
         {
             "source": "PublicHealthCentres_translated.csv",
             "target_entity": "PublicHealthCentre",
             "identifier": ["facility_code"],
-            "data_properties": ["facilityName", "address", "postcode", "municipio", "nilId", "nilName", "latitude", "longitude"],
+            "data_properties": ["facilityCode", "facilityName", "address", "postcode", "municipio", "nilId", "nilName", "latitude", "longitude"],
             "object_properties": ["locatedIn"],
         },
         {
             "source": "rsa_translated.csv",
             "target_entity": "NursingHome",
             "identifier": ["facility_code"],
-            "data_properties": ["facilityName", "address", "postcode", "municipio", "nilId", "nilName", "latitude", "longitude", "authorisedPlaces", "accreditedNonContractedPlaces"],
+            "data_properties": ["facilityCode", "facilityName", "address", "postcode", "municipio", "nilId", "nilName", "latitude", "longitude", "authorisedPlaces", "accreditedNonContractedPlaces"],
             "object_properties": ["locatedIn"],
         },
         {
             "source": "NIL.csv",
             "target_entity": "Neighbourhood",
             "identifier": ["ID_NIL"],
-            "data_properties": ["nilName", "shapeLength", "shapeArea"],
+            "data_properties": ["nilId", "nilName", "shapeLength", "shapeArea"],
             "object_properties": ["partOf"],
         },
         {
@@ -153,7 +153,7 @@ def source_mappings():
             "source": "routes.txt",
             "target_entity": "Route",
             "identifier": ["route_id"],
-            "data_properties": ["routeShortName", "routeLongName", "routeType", "routeColor"],
+            "data_properties": ["routeShortName", "routeLongName", "routeMode", "routeColor"],
             "object_properties": ["operatedBy"],
         },
         {
@@ -168,7 +168,9 @@ def source_mappings():
             "target_entity": "HealthcareFacility",
             "identifier": ["entity_type", "entity_id", "entity_subcode"],
             "data_properties": ["distanceToNearestStop"],
-            "object_properties": ["nearStop"],
+            "object_properties": [
+                "nearStop", "nearStopWithin300m", "nearStopWithin500m"
+            ],
         },
     ]
 
@@ -338,7 +340,11 @@ def main():
             subject = iri(entity_type, identifier)
             add_triple(triples, subject, "a", iri(entity_type))
             add_triple(triples, subject, "a", iri("HealthcareFacility"))
-            add_triple(triples, subject, iri(identifier_column), typed(identifier))
+            identifier_property = {
+                "facility_code": "facilityCode",
+                "pharmacy_code": "pharmacyCode",
+            }[identifier_column]
+            add_triple(triples, subject, iri(identifier_property), typed(identifier))
             name = row.get(name_column, "").strip()
             if name:
                 add_triple(triples, subject, iri("facilityName"), typed(name))
@@ -408,6 +414,7 @@ def main():
         add_triple(triples, subject, iri("routeShortName"), typed(row["route_short_name"]))
         add_triple(triples, subject, iri("routeLongName"), typed(row["route_long_name"]))
         add_triple(triples, subject, iri("routeMode"), typed(route_modes.get(row["route_type"], "unknown")))
+        add_triple(triples, subject, iri("routeColor"), typed(row["route_color"]))
         agency_id = row["agency_id"].strip()
         if agency_id in agency_subjects:
             add_triple(triples, subject, iri("operatedBy"), agency_subjects[agency_id])
@@ -431,6 +438,7 @@ def main():
         add_triple(triples, subject, iri("stopName"), typed(row["stop_name"]))
         add_triple(triples, subject, iri("stopCode"), typed(row["stop_code"]))
         add_triple(triples, subject, iri("wheelchairBoarding"), typed(row["wheelchair_boarding"]))
+        add_triple(triples, subject, iri("parentStation"), typed(row["parent_station"]))
         longitude = decimal(row["stop_lon"])
         latitude = decimal(row["stop_lat"])
         if longitude:
@@ -474,6 +482,8 @@ def main():
         add_triple(triples, subject, iri("nearStop"), stop_subject)
         if row["threshold"] == "within_300m":
             add_triple(triples, subject, iri("nearStopWithin300m"), stop_subject)
+        if row["threshold"] == "within_500m":
+            add_triple(triples, subject, iri("nearStopWithin500m"), stop_subject)
 
     # Serialize Turtle.
     lines = [
@@ -482,7 +492,12 @@ def main():
         "",
     ]
     for subject, predicate, value in sorted(triples):
-        lines.append(subject + " " + predicate + " " + value + " .")
+        turtle_subject = f"<{subject}>"
+        turtle_predicate = "a" if predicate == "a" else f"<{predicate}>"
+        turtle_object = f"<{value}>" if value.startswith("http://") else value
+        lines.append(
+            f"{turtle_subject} {turtle_predicate} {turtle_object} ."
+        )
     ttl_path = PHASE4_DIR / "entity_graph.ttl"
     ttl_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 

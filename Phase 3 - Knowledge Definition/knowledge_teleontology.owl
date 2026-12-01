@@ -1,0 +1,310 @@
+<?xml version="1.0"?>
+<rdf:RDF
+    xmlns="http://example.org/milan-health-mobility/"
+    xml:base="http://example.org/milan-health-mobility/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+
+    <owl:Ontology rdf:about="">
+        <rdfs:label xml:lang="en">Milan Healthcare and Public Transport Knowledge Teleontology</rdfs:label>
+        <rdfs:comment xml:lang="en">Project-specific OWL vocabulary for the Milan healthcare and public transport knowledge graph. Candidate correspondences to KTLO, schema.org, and GTFS are documented in the report; no equivalence or import axioms are asserted because the course reference ontology files are not included in this project folder.</rdfs:comment>
+        <owl:versionInfo>Draft 1.0; review mappings and axioms in Protégé before treating them as final.</owl:versionInfo>
+    </owl:Ontology>
+
+    <owl:Class rdf:about="#GeoLocatedEntity">
+        <rdfs:label xml:lang="en">Geo-located entity</rdfs:label>
+        <rdfs:comment xml:lang="en">Abstract superclass for healthcare facilities and transport stops that have geographic coordinates and may be located in a NIL neighbourhood.</rdfs:comment>
+    </owl:Class>
+    <owl:Class rdf:about="#HealthcareFacility">
+        <rdfs:label xml:lang="en">Healthcare facility</rdfs:label>
+        <rdfs:subClassOf rdf:resource="#GeoLocatedEntity"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Hospital">
+        <rdfs:label xml:lang="en">Hospital</rdfs:label>
+        <rdfs:subClassOf rdf:resource="#HealthcareFacility"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Pharmacy">
+        <rdfs:label xml:lang="en">Pharmacy</rdfs:label>
+        <rdfs:subClassOf rdf:resource="#HealthcareFacility"/>
+    </owl:Class>
+    <owl:Class rdf:about="#PublicHealthCentre">
+        <rdfs:label xml:lang="en">Public health centre</rdfs:label>
+        <rdfs:subClassOf rdf:resource="#HealthcareFacility"/>
+    </owl:Class>
+    <owl:Class rdf:about="#NursingHome">
+        <rdfs:label xml:lang="en">Nursing home</rdfs:label>
+        <rdfs:subClassOf rdf:resource="#HealthcareFacility"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Stop">
+        <rdfs:label xml:lang="en">Public transport stop</rdfs:label>
+        <rdfs:subClassOf rdf:resource="#GeoLocatedEntity"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Route">
+        <rdfs:label xml:lang="en">Public transport route</rdfs:label>
+    </owl:Class>
+    <owl:Class rdf:about="#TransportOperator">
+        <rdfs:label xml:lang="en">Transport operator</rdfs:label>
+    </owl:Class>
+    <owl:Class rdf:about="#MedicalSpecialty">
+        <rdfs:label xml:lang="en">Medical specialty</rdfs:label>
+    </owl:Class>
+    <owl:Class rdf:about="#HealthAuthority">
+        <rdfs:label xml:lang="en">Health authority</rdfs:label>
+    </owl:Class>
+    <owl:Class rdf:about="#AdministrativeArea">
+        <rdfs:label xml:lang="en">Administrative area</rdfs:label>
+    </owl:Class>
+    <owl:Class rdf:about="#Neighbourhood">
+        <rdfs:label xml:lang="en">NIL neighbourhood</rdfs:label>
+        <rdfs:subClassOf rdf:resource="#AdministrativeArea"/>
+    </owl:Class>
+    <owl:Class rdf:about="#Municipio">
+        <rdfs:label xml:lang="en">Municipio</rdfs:label>
+        <rdfs:subClassOf rdf:resource="#AdministrativeArea"/>
+    </owl:Class>
+    <owl:Class rdf:about="#City">
+        <rdfs:label xml:lang="en">City</rdfs:label>
+        <rdfs:subClassOf rdf:resource="#AdministrativeArea"/>
+    </owl:Class>
+
+    <owl:ObjectProperty rdf:about="#hasSpecialty">
+        <rdfs:label xml:lang="en">has specialty</rdfs:label>
+        <rdfs:domain rdf:resource="#Hospital"/>
+        <rdfs:range rdf:resource="#MedicalSpecialty"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#managedBy">
+        <rdfs:label xml:lang="en">managed by</rdfs:label>
+        <rdfs:domain rdf:resource="#Hospital"/>
+        <rdfs:range rdf:resource="#HealthAuthority"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#operatedBy">
+        <rdfs:label xml:lang="en">operated by</rdfs:label>
+        <rdfs:domain rdf:resource="#Route"/>
+        <rdfs:range rdf:resource="#TransportOperator"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#servesStop">
+        <rdfs:label xml:lang="en">serves stop</rdfs:label>
+        <rdfs:comment xml:lang="en">Intended route-to-stop relation. It is not populated because the available ATM snapshot lacks stop_times.txt; links are not inferred from names.</rdfs:comment>
+        <rdfs:domain rdf:resource="#Route"/>
+        <rdfs:range rdf:resource="#Stop"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#locatedIn">
+        <rdfs:label xml:lang="en">located in</rdfs:label>
+        <rdfs:domain rdf:resource="#GeoLocatedEntity"/>
+        <rdfs:range rdf:resource="#Neighbourhood"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#nearStop">
+        <rdfs:label xml:lang="en">near stop</rdfs:label>
+        <rdfs:comment xml:lang="en">Derived spatial relation between a healthcare facility and an ATM stop; the calculated distance is also recorded as a data property.</rdfs:comment>
+        <rdfs:domain rdf:resource="#HealthcareFacility"/>
+        <rdfs:range rdf:resource="#Stop"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#nearStopWithin300m">
+        <rdfs:label xml:lang="en">near stop within 300 metres</rdfs:label>
+        <rdfs:subPropertyOf rdf:resource="#nearStop"/>
+        <rdfs:domain rdf:resource="#HealthcareFacility"/>
+        <rdfs:range rdf:resource="#Stop"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#nearStopWithin500m">
+        <rdfs:label xml:lang="en">near stop within 500 metres</rdfs:label>
+        <rdfs:subPropertyOf rdf:resource="#nearStop"/>
+        <rdfs:domain rdf:resource="#HealthcareFacility"/>
+        <rdfs:range rdf:resource="#Stop"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="#partOf">
+        <rdfs:label xml:lang="en">part of</rdfs:label>
+        <rdfs:domain rdf:resource="#AdministrativeArea"/>
+        <rdfs:range rdf:resource="#AdministrativeArea"/>
+    </owl:ObjectProperty>
+
+    <owl:DatatypeProperty rdf:about="#facilityCode">
+        <rdfs:label xml:lang="en">facility code</rdfs:label>
+        <rdfs:domain rdf:resource="#HealthcareFacility"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#facilitySubcode">
+        <rdfs:domain rdf:resource="#Hospital"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#pharmacyCode">
+        <rdfs:domain rdf:resource="#Pharmacy"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#facilityName">
+        <rdfs:domain rdf:resource="#HealthcareFacility"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#address">
+        <rdfs:domain rdf:resource="#HealthcareFacility"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#postcode">
+        <rdfs:domain rdf:resource="#HealthcareFacility"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#municipio">
+        <rdfs:domain rdf:resource="#HealthcareFacility"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#nilId">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="#GeoLocatedEntity"/>
+                    <rdf:Description rdf:about="#Neighbourhood"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#nilName">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="#GeoLocatedEntity"/>
+                    <rdf:Description rdf:about="#Neighbourhood"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#latitude">
+        <rdfs:domain rdf:resource="#GeoLocatedEntity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#longitude">
+        <rdfs:domain rdf:resource="#GeoLocatedEntity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#facilityType">
+        <rdfs:domain rdf:resource="#Hospital"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#year">
+        <rdfs:domain rdf:resource="#Hospital"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#numWards">
+        <rdfs:domain rdf:resource="#Hospital"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#bedsOrdinaryStay">
+        <rdfs:domain rdf:resource="#Hospital"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#bedsPayingStay">
+        <rdfs:domain rdf:resource="#Hospital"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#bedsDayHospital">
+        <rdfs:domain rdf:resource="#Hospital"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#bedsDaySurgery">
+        <rdfs:domain rdf:resource="#Hospital"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#bedsTotal">
+        <rdfs:domain rdf:resource="#Hospital"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#authorisedPlaces">
+        <rdfs:domain rdf:resource="#NursingHome"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#accreditedNonContractedPlaces">
+        <rdfs:domain rdf:resource="#NursingHome"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#shapeLength">
+        <rdfs:domain rdf:resource="#Neighbourhood"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#shapeArea">
+        <rdfs:domain rdf:resource="#Neighbourhood"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#cityName">
+        <rdfs:domain rdf:resource="#City"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#municipioNumber">
+        <rdfs:domain rdf:resource="#Municipio"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#authorityCode">
+        <rdfs:domain rdf:resource="#HealthAuthority"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#specialtyCode">
+        <rdfs:domain rdf:resource="#MedicalSpecialty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#specialtyName">
+        <rdfs:domain rdf:resource="#MedicalSpecialty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#agencyId">
+        <rdfs:domain rdf:resource="#TransportOperator"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#agencyName">
+        <rdfs:domain rdf:resource="#TransportOperator"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#agencyURL">
+        <rdfs:domain rdf:resource="#TransportOperator"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#agencyTimezone">
+        <rdfs:domain rdf:resource="#TransportOperator"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#routeId">
+        <rdfs:domain rdf:resource="#Route"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#routeShortName">
+        <rdfs:domain rdf:resource="#Route"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#routeLongName">
+        <rdfs:domain rdf:resource="#Route"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#routeMode">
+        <rdfs:domain rdf:resource="#Route"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#routeColor">
+        <rdfs:domain rdf:resource="#Route"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#stopId">
+        <rdfs:domain rdf:resource="#Stop"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#stopCode">
+        <rdfs:domain rdf:resource="#Stop"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#stopName">
+        <rdfs:domain rdf:resource="#Stop"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#wheelchairBoarding">
+        <rdfs:domain rdf:resource="#Stop"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#parentStation">
+        <rdfs:domain rdf:resource="#Stop"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#distanceToNearestStop">
+        <rdfs:domain rdf:resource="#HealthcareFacility"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+
+</rdf:RDF>
