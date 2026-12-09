@@ -1,0 +1,1782 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://schema.org/"
+     xml:base="https://schema.org/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:schema="https://schema.org/"
+     xmlns:dcterms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="https://schema.org/">
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-09-04</dcterms:modified>
+        <rdfs:label>Schema.org Vocabulary</rdfs:label>
+        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29.3</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- https://schema.org/name -->
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/name">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://schema.org/AcceptAction -->
+
+    <owl:Class rdf:about="https://schema.org/AcceptAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AllocateAction"/>
+        <rdfs:comment xml:lang="en">The act of committing to/adopting an object.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/RejectAction&quot;&gt;RejectAction&lt;/a&gt;: The antonym of AcceptAction.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/AcceptAction"/>
+        <rdfs:label xml:lang="en">AcceptAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AchieveAction -->
+
+    <owl:Class rdf:about="https://schema.org/AchieveAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">The act of accomplishing something via previous efforts. It is an instantaneous action rather than an ongoing process.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/AchieveAction"/>
+        <rdfs:label xml:lang="en">AchieveAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Action -->
+
+    <owl:Class rdf:about="https://schema.org/Action">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Thing"/>
+        <rdfs:comment xml:lang="en">An action performed by a direct agent and indirect participants upon a direct object. Optionally happens at a location with the help of an inanimate instrument. The execution of the action may produce a result. Specific action sub-type documentation specifies the exact expectation of each argument/role.&lt;br/&gt;&lt;br/&gt;
+
+See also &lt;a href=&quot;https://blog.schema.org/2014/04/16/announcing-schema-org-actions/&quot;&gt;blog post&lt;/a&gt; and &lt;a href=&quot;https://schema.org/docs/actions.html&quot;&gt;Actions overview document&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Action"/>
+        <rdfs:label xml:lang="en">Action</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ActivateAction -->
+
+    <owl:Class rdf:about="https://schema.org/ActivateAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ControlAction"/>
+        <rdfs:comment xml:lang="en">The act of starting or activating a device or application (e.g. starting a timer or turning on a flashlight).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ActivateAction"/>
+        <rdfs:label xml:lang="en">ActivateAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AddAction -->
+
+    <owl:Class rdf:about="https://schema.org/AddAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/UpdateAction"/>
+        <rdfs:comment xml:lang="en">The act of editing by adding an object to a collection.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/AddAction"/>
+        <rdfs:label xml:lang="en">AddAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AgreeAction -->
+
+    <owl:Class rdf:about="https://schema.org/AgreeAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ReactAction"/>
+        <rdfs:comment xml:lang="en">The act of expressing a consistency of opinion with the object. An agent agrees to/about an object (a proposition, topic or theme) with participants.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/AgreeAction"/>
+        <rdfs:label xml:lang="en">AgreeAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AllocateAction -->
+
+    <owl:Class rdf:about="https://schema.org/AllocateAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/OrganizeAction"/>
+        <rdfs:comment xml:lang="en">The act of organizing tasks/objects/events by associating resources to it.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/AllocateAction"/>
+        <rdfs:label xml:lang="en">AllocateAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AppendAction -->
+
+    <owl:Class rdf:about="https://schema.org/AppendAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/InsertAction"/>
+        <rdfs:comment xml:lang="en">The act of inserting at the end if an ordered collection.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/AppendAction"/>
+        <rdfs:label xml:lang="en">AppendAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ApplyAction -->
+
+    <owl:Class rdf:about="https://schema.org/ApplyAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/OrganizeAction"/>
+        <rdfs:comment xml:lang="en">The act of registering to an organization/service without the guarantee to receive it.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/RegisterAction&quot;&gt;RegisterAction&lt;/a&gt;: Unlike RegisterAction, ApplyAction has no guarantees that the application will be accepted.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ApplyAction"/>
+        <rdfs:label xml:lang="en">ApplyAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ArriveAction -->
+
+    <owl:Class rdf:about="https://schema.org/ArriveAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MoveAction"/>
+        <rdfs:comment xml:lang="en">The act of arriving at a place. An agent arrives at a destination from a fromLocation, optionally with participants.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ArriveAction"/>
+        <rdfs:label xml:lang="en">ArriveAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AskAction -->
+
+    <owl:Class rdf:about="https://schema.org/AskAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CommunicateAction"/>
+        <rdfs:comment xml:lang="en">The act of posing a question / favor to someone.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/ReplyAction&quot;&gt;ReplyAction&lt;/a&gt;: Appears generally as a response to AskAction.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/AskAction"/>
+        <rdfs:label xml:lang="en">AskAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AssessAction -->
+
+    <owl:Class rdf:about="https://schema.org/AssessAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">The act of forming one&apos;s opinion, reaction or sentiment.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/AssessAction"/>
+        <rdfs:label xml:lang="en">AssessAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AssignAction -->
+
+    <owl:Class rdf:about="https://schema.org/AssignAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AllocateAction"/>
+        <rdfs:comment xml:lang="en">The act of allocating an action/event/task to some destination (someone or something).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/AssignAction"/>
+        <rdfs:label xml:lang="en">AssignAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AuthorizeAction -->
+
+    <owl:Class rdf:about="https://schema.org/AuthorizeAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AllocateAction"/>
+        <rdfs:comment xml:lang="en">The act of granting permission to an object.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/AuthorizeAction"/>
+        <rdfs:label xml:lang="en">AuthorizeAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/BefriendAction -->
+
+    <owl:Class rdf:about="https://schema.org/BefriendAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/InteractAction"/>
+        <rdfs:comment xml:lang="en">The act of forming a personal connection with someone (object) mutually/bidirectionally/symmetrically.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/FollowAction&quot;&gt;FollowAction&lt;/a&gt;: Unlike FollowAction, BefriendAction implies that the connection is reciprocal.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/BefriendAction"/>
+        <rdfs:label xml:lang="en">BefriendAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/BookmarkAction -->
+
+    <owl:Class rdf:about="https://schema.org/BookmarkAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/OrganizeAction"/>
+        <rdfs:comment xml:lang="en">An agent bookmarks/flags/labels/tags/marks an object.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/BookmarkAction"/>
+        <rdfs:label xml:lang="en">BookmarkAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/BorrowAction -->
+
+    <owl:Class rdf:about="https://schema.org/BorrowAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TransferAction"/>
+        <rdfs:comment xml:lang="en">The act of obtaining an object under an agreement to return it at a later date. Reciprocal of LendAction.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/LendAction&quot;&gt;LendAction&lt;/a&gt;: Reciprocal of BorrowAction.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/BorrowAction"/>
+        <rdfs:label xml:lang="en">BorrowAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/BuyAction -->
+
+    <owl:Class rdf:about="https://schema.org/BuyAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TradeAction"/>
+        <rdfs:comment xml:lang="en">The act of giving money to a seller in exchange for goods or services rendered. An agent buys an object, product, or service from a seller for a price. Reciprocal of SellAction.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/BuyAction"/>
+        <rdfs:label xml:lang="en">BuyAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CancelAction -->
+
+    <owl:Class rdf:about="https://schema.org/CancelAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/PlanAction"/>
+        <rdfs:comment xml:lang="en">The act of asserting that a future event/action is no longer going to happen.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/ConfirmAction&quot;&gt;ConfirmAction&lt;/a&gt;: The antonym of CancelAction.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/CancelAction"/>
+        <rdfs:label xml:lang="en">CancelAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CheckAction -->
+
+    <owl:Class rdf:about="https://schema.org/CheckAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/FindAction"/>
+        <rdfs:comment xml:lang="en">An agent inspects, determines, investigates, inquires, or examines an object&apos;s accuracy, quality, condition, or state.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/CheckAction"/>
+        <rdfs:label xml:lang="en">CheckAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CheckInAction -->
+
+    <owl:Class rdf:about="https://schema.org/CheckInAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CommunicateAction"/>
+        <rdfs:comment xml:lang="en">The act of an agent communicating (service provider, social media, etc) their arrival by registering/confirming for a previously reserved service (e.g. flight check-in) or at a place (e.g. hotel), possibly resulting in a result (boarding pass, etc).&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/CheckOutAction&quot;&gt;CheckOutAction&lt;/a&gt;: The antonym of CheckInAction.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/ArriveAction&quot;&gt;ArriveAction&lt;/a&gt;: Unlike ArriveAction, CheckInAction implies that the agent is informing/confirming the start of a previously reserved service.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/ConfirmAction&quot;&gt;ConfirmAction&lt;/a&gt;: Unlike ConfirmAction, CheckInAction implies that the agent is informing/confirming the &lt;em&gt;start&lt;/em&gt; of a previously reserved service rather than its validity/existence.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/CheckInAction"/>
+        <rdfs:label xml:lang="en">CheckInAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CheckOutAction -->
+
+    <owl:Class rdf:about="https://schema.org/CheckOutAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CommunicateAction"/>
+        <rdfs:comment xml:lang="en">The act of an agent communicating (service provider, social media, etc) their departure of a previously reserved service (e.g. flight check-in) or place (e.g. hotel).&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/CheckInAction&quot;&gt;CheckInAction&lt;/a&gt;: The antonym of CheckOutAction.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/DepartAction&quot;&gt;DepartAction&lt;/a&gt;: Unlike DepartAction, CheckOutAction implies that the agent is informing/confirming the end of a previously reserved service.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/CancelAction&quot;&gt;CancelAction&lt;/a&gt;: Unlike CancelAction, CheckOutAction implies that the agent is informing/confirming the end of a previously reserved service.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/CheckOutAction"/>
+        <rdfs:label xml:lang="en">CheckOutAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ChooseAction -->
+
+    <owl:Class rdf:about="https://schema.org/ChooseAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AssessAction"/>
+        <rdfs:comment xml:lang="en">The act of expressing a preference from a set of options or a large or unbounded set of choices/options.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ChooseAction"/>
+        <rdfs:label xml:lang="en">ChooseAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CommentAction -->
+
+    <owl:Class rdf:about="https://schema.org/CommentAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CommunicateAction"/>
+        <rdfs:comment xml:lang="en">The act of generating a comment about a subject.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/CommentAction"/>
+        <rdfs:label xml:lang="en">CommentAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CommunicateAction -->
+
+    <owl:Class rdf:about="https://schema.org/CommunicateAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/InteractAction"/>
+        <rdfs:comment xml:lang="en">The act of conveying information to another person via a communication medium (instrument) such as speech, email, or telephone conversation.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/CommunicateAction"/>
+        <rdfs:label xml:lang="en">CommunicateAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ConfirmAction -->
+
+    <owl:Class rdf:about="https://schema.org/ConfirmAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/InformAction"/>
+        <rdfs:comment xml:lang="en">The act of notifying someone that a future event/action is going to happen as expected.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/CancelAction&quot;&gt;CancelAction&lt;/a&gt;: The antonym of ConfirmAction.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ConfirmAction"/>
+        <rdfs:label xml:lang="en">ConfirmAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ConsumeAction -->
+
+    <owl:Class rdf:about="https://schema.org/ConsumeAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">The act of ingesting information/resources/food.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ConsumeAction"/>
+        <rdfs:label xml:lang="en">ConsumeAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ControlAction -->
+
+    <owl:Class rdf:about="https://schema.org/ControlAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">An agent controls a device or application.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ControlAction"/>
+        <rdfs:label xml:lang="en">ControlAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CookAction -->
+
+    <owl:Class rdf:about="https://schema.org/CookAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreateAction"/>
+        <rdfs:comment xml:lang="en">The act of producing/preparing food.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/CookAction"/>
+        <rdfs:label xml:lang="en">CookAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CreateAction -->
+
+    <owl:Class rdf:about="https://schema.org/CreateAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">The act of deliberately creating/producing/generating/building a result out of the agent.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/CreateAction"/>
+        <rdfs:label xml:lang="en">CreateAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DeactivateAction -->
+
+    <owl:Class rdf:about="https://schema.org/DeactivateAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ControlAction"/>
+        <rdfs:comment xml:lang="en">The act of stopping or deactivating a device or application (e.g. stopping a timer or turning off a flashlight).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DeactivateAction"/>
+        <rdfs:label xml:lang="en">DeactivateAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DeleteAction -->
+
+    <owl:Class rdf:about="https://schema.org/DeleteAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/UpdateAction"/>
+        <rdfs:comment xml:lang="en">The act of editing a recipient by removing one of its objects.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DeleteAction"/>
+        <rdfs:label xml:lang="en">DeleteAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DepartAction -->
+
+    <owl:Class rdf:about="https://schema.org/DepartAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MoveAction"/>
+        <rdfs:comment xml:lang="en">The act of  departing from a place. An agent departs from a fromLocation for a destination, optionally with participants.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DepartAction"/>
+        <rdfs:label xml:lang="en">DepartAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DisagreeAction -->
+
+    <owl:Class rdf:about="https://schema.org/DisagreeAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ReactAction"/>
+        <rdfs:comment xml:lang="en">The act of expressing a difference of opinion with the object. An agent disagrees to/about an object (a proposition, topic or theme) with participants.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DisagreeAction"/>
+        <rdfs:label xml:lang="en">DisagreeAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DiscoverAction -->
+
+    <owl:Class rdf:about="https://schema.org/DiscoverAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/FindAction"/>
+        <rdfs:comment xml:lang="en">The act of discovering/finding an object.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DiscoverAction"/>
+        <rdfs:label xml:lang="en">DiscoverAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DislikeAction -->
+
+    <owl:Class rdf:about="https://schema.org/DislikeAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ReactAction"/>
+        <rdfs:comment xml:lang="en">The act of expressing a negative sentiment about the object. An agent dislikes an object (a proposition, topic or theme) with participants.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DislikeAction"/>
+        <rdfs:label xml:lang="en">DislikeAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DonateAction -->
+
+    <owl:Class rdf:about="https://schema.org/DonateAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TransferAction"/>
+        <rdfs:comment xml:lang="en">The act of providing goods, services, or money without compensation, often for philanthropic reasons.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DonateAction"/>
+        <rdfs:label xml:lang="en">DonateAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DownloadAction -->
+
+    <owl:Class rdf:about="https://schema.org/DownloadAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TransferAction"/>
+        <rdfs:comment xml:lang="en">The act of downloading an object.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DownloadAction"/>
+        <rdfs:label xml:lang="en">DownloadAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DrawAction -->
+
+    <owl:Class rdf:about="https://schema.org/DrawAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreateAction"/>
+        <rdfs:comment xml:lang="en">The act of producing a visual/graphical representation of an object, typically with a pen/pencil and paper as instruments.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DrawAction"/>
+        <rdfs:label xml:lang="en">DrawAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DrinkAction -->
+
+    <owl:Class rdf:about="https://schema.org/DrinkAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ConsumeAction"/>
+        <rdfs:comment xml:lang="en">The act of swallowing liquids.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DrinkAction"/>
+        <rdfs:label xml:lang="en">DrinkAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/EatAction -->
+
+    <owl:Class rdf:about="https://schema.org/EatAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ConsumeAction"/>
+        <rdfs:comment xml:lang="en">The act of swallowing solid objects.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/EatAction"/>
+        <rdfs:label xml:lang="en">EatAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/EndorseAction -->
+
+    <owl:Class rdf:about="https://schema.org/EndorseAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ReactAction"/>
+        <rdfs:comment xml:lang="en">An agent approves/certifies/likes/supports/sanctions an object.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/EndorseAction"/>
+        <rdfs:label xml:lang="en">EndorseAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ExerciseAction -->
+
+    <owl:Class rdf:about="https://schema.org/ExerciseAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/PlayAction"/>
+        <rdfs:comment xml:lang="en">The act of participating in exertive activity for the purposes of improving health and fitness.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ExerciseAction"/>
+        <rdfs:label xml:lang="en">ExerciseAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/FilmAction -->
+
+    <owl:Class rdf:about="https://schema.org/FilmAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreateAction"/>
+        <rdfs:comment xml:lang="en">The act of capturing sound and moving images on film, video, or digitally.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/FilmAction"/>
+        <rdfs:label xml:lang="en">FilmAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/FindAction -->
+
+    <owl:Class rdf:about="https://schema.org/FindAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">The act of finding an object.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/SearchAction&quot;&gt;SearchAction&lt;/a&gt;: FindAction is generally lead by a SearchAction, but not necessarily.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/FindAction"/>
+        <rdfs:label xml:lang="en">FindAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/FollowAction -->
+
+    <owl:Class rdf:about="https://schema.org/FollowAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/InteractAction"/>
+        <rdfs:comment xml:lang="en">The act of forming a personal connection with someone/something (object) unidirectionally/asymmetrically to get updates polled from.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/BefriendAction&quot;&gt;BefriendAction&lt;/a&gt;: Unlike BefriendAction, FollowAction implies that the connection is &lt;em&gt;not&lt;/em&gt; necessarily reciprocal.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/SubscribeAction&quot;&gt;SubscribeAction&lt;/a&gt;: Unlike SubscribeAction, FollowAction implies that the follower acts as an active agent constantly/actively polling for updates.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/RegisterAction&quot;&gt;RegisterAction&lt;/a&gt;: Unlike RegisterAction, FollowAction implies that the agent is interested in continuing receiving updates from the object.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/JoinAction&quot;&gt;JoinAction&lt;/a&gt;: Unlike JoinAction, FollowAction implies that the agent is interested in getting updates from the object.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/TrackAction&quot;&gt;TrackAction&lt;/a&gt;: Unlike TrackAction, FollowAction refers to the polling of updates of all aspects of animate objects rather than the location of inanimate objects (e.g. you track a package, but you don&apos;t follow it).&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/FollowAction"/>
+        <rdfs:label xml:lang="en">FollowAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/GiveAction -->
+
+    <owl:Class rdf:about="https://schema.org/GiveAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TransferAction"/>
+        <rdfs:comment xml:lang="en">The act of transferring ownership of an object to a destination. Reciprocal of TakeAction.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/TakeAction&quot;&gt;TakeAction&lt;/a&gt;: Reciprocal of GiveAction.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/SendAction&quot;&gt;SendAction&lt;/a&gt;: Unlike SendAction, GiveAction implies that ownership is being transferred (e.g. I may send my laptop to you, but that doesn&apos;t mean I&apos;m giving it to you).&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/GiveAction"/>
+        <rdfs:label xml:lang="en">GiveAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/IgnoreAction -->
+
+    <owl:Class rdf:about="https://schema.org/IgnoreAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AssessAction"/>
+        <rdfs:comment xml:lang="en">The act of intentionally disregarding the object. An agent ignores an object.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/IgnoreAction"/>
+        <rdfs:label xml:lang="en">IgnoreAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/InformAction -->
+
+    <owl:Class rdf:about="https://schema.org/InformAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CommunicateAction"/>
+        <rdfs:comment xml:lang="en">The act of notifying someone of information pertinent to them, with no expectation of a response.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/InformAction"/>
+        <rdfs:label xml:lang="en">InformAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/InsertAction -->
+
+    <owl:Class rdf:about="https://schema.org/InsertAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AddAction"/>
+        <rdfs:comment xml:lang="en">The act of adding at a specific location in an ordered collection.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/InsertAction"/>
+        <rdfs:label xml:lang="en">InsertAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/InstallAction -->
+
+    <owl:Class rdf:about="https://schema.org/InstallAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ConsumeAction"/>
+        <rdfs:comment xml:lang="en">The act of installing an application.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/InstallAction"/>
+        <rdfs:label xml:lang="en">InstallAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/InteractAction -->
+
+    <owl:Class rdf:about="https://schema.org/InteractAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">The act of interacting with another person or organization.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/InteractAction"/>
+        <rdfs:label xml:lang="en">InteractAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/InviteAction -->
+
+    <owl:Class rdf:about="https://schema.org/InviteAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CommunicateAction"/>
+        <rdfs:comment xml:lang="en">The act of asking someone to attend an event. Reciprocal of RsvpAction.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/InviteAction"/>
+        <rdfs:label xml:lang="en">InviteAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/JoinAction -->
+
+    <owl:Class rdf:about="https://schema.org/JoinAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/InteractAction"/>
+        <rdfs:comment xml:lang="en">An agent joins an event/group with participants/friends at a location.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/RegisterAction&quot;&gt;RegisterAction&lt;/a&gt;: Unlike RegisterAction, JoinAction refers to joining a group/team of people.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/SubscribeAction&quot;&gt;SubscribeAction&lt;/a&gt;: Unlike SubscribeAction, JoinAction does not imply that you&apos;ll be receiving updates.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/FollowAction&quot;&gt;FollowAction&lt;/a&gt;: Unlike FollowAction, JoinAction does not imply that you&apos;ll be polling for updates.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/JoinAction"/>
+        <rdfs:label xml:lang="en">JoinAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/LeaveAction -->
+
+    <owl:Class rdf:about="https://schema.org/LeaveAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/InteractAction"/>
+        <rdfs:comment xml:lang="en">An agent leaves an event / group with participants/friends at a location.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/JoinAction&quot;&gt;JoinAction&lt;/a&gt;: The antonym of LeaveAction.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/UnRegisterAction&quot;&gt;UnRegisterAction&lt;/a&gt;: Unlike UnRegisterAction, LeaveAction implies leaving a group/team of people rather than a service.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/LeaveAction"/>
+        <rdfs:label xml:lang="en">LeaveAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/LendAction -->
+
+    <owl:Class rdf:about="https://schema.org/LendAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TransferAction"/>
+        <rdfs:comment xml:lang="en">The act of providing an object under an agreement that it will be returned at a later date. Reciprocal of BorrowAction.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/BorrowAction&quot;&gt;BorrowAction&lt;/a&gt;: Reciprocal of LendAction.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/LendAction"/>
+        <rdfs:label xml:lang="en">LendAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/LikeAction -->
+
+    <owl:Class rdf:about="https://schema.org/LikeAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ReactAction"/>
+        <rdfs:comment xml:lang="en">The act of expressing a positive sentiment about the object. An agent likes an object (a proposition, topic or theme) with participants.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/LikeAction"/>
+        <rdfs:label xml:lang="en">LikeAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ListenAction -->
+
+    <owl:Class rdf:about="https://schema.org/ListenAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ConsumeAction"/>
+        <rdfs:comment xml:lang="en">The act of consuming audio content.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ListenAction"/>
+        <rdfs:label xml:lang="en">ListenAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/LoseAction -->
+
+    <owl:Class rdf:about="https://schema.org/LoseAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AchieveAction"/>
+        <rdfs:comment xml:lang="en">The act of being defeated in a competitive activity.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/LoseAction"/>
+        <rdfs:label xml:lang="en">LoseAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MarryAction -->
+
+    <owl:Class rdf:about="https://schema.org/MarryAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/InteractAction"/>
+        <rdfs:comment xml:lang="en">The act of marrying a person.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/MarryAction"/>
+        <rdfs:label xml:lang="en">MarryAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MoneyTransfer -->
+
+    <owl:Class rdf:about="https://schema.org/MoneyTransfer">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TransferAction"/>
+        <rdfs:comment xml:lang="en">The act of transferring money from one place to another place. This may occur electronically or physically.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/MoneyTransfer"/>
+        <rdfs:label xml:lang="en">MoneyTransfer</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MoveAction -->
+
+    <owl:Class rdf:about="https://schema.org/MoveAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">The act of an agent relocating to a place.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/TransferAction&quot;&gt;TransferAction&lt;/a&gt;: Unlike TransferAction, the subject of the move is a living Person or Organization rather than an inanimate object.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/MoveAction"/>
+        <rdfs:label xml:lang="en">MoveAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/OrderAction -->
+
+    <owl:Class rdf:about="https://schema.org/OrderAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TradeAction"/>
+        <rdfs:comment xml:lang="en">An agent orders an object/product/service to be delivered/sent.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/OrderAction"/>
+        <rdfs:label xml:lang="en">OrderAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/OrganizeAction -->
+
+    <owl:Class rdf:about="https://schema.org/OrganizeAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">The act of manipulating/administering/supervising/controlling one or more objects.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/OrganizeAction"/>
+        <rdfs:label xml:lang="en">OrganizeAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PaintAction -->
+
+    <owl:Class rdf:about="https://schema.org/PaintAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreateAction"/>
+        <rdfs:comment xml:lang="en">The act of producing a painting, typically with paint and canvas as instruments.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/PaintAction"/>
+        <rdfs:label xml:lang="en">PaintAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PayAction -->
+
+    <owl:Class rdf:about="https://schema.org/PayAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TradeAction"/>
+        <rdfs:comment xml:lang="en">An agent pays a price to a participant.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/PayAction"/>
+        <rdfs:label xml:lang="en">PayAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PerformAction -->
+
+    <owl:Class rdf:about="https://schema.org/PerformAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/PlayAction"/>
+        <rdfs:comment xml:lang="en">The act of participating in performance arts.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/PerformAction"/>
+        <rdfs:label xml:lang="en">PerformAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PhotographAction -->
+
+    <owl:Class rdf:about="https://schema.org/PhotographAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreateAction"/>
+        <rdfs:comment xml:lang="en">The act of capturing still images of objects using a camera.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/PhotographAction"/>
+        <rdfs:label xml:lang="en">PhotographAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PlanAction -->
+
+    <owl:Class rdf:about="https://schema.org/PlanAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/OrganizeAction"/>
+        <rdfs:comment xml:lang="en">The act of planning the execution of an event/task/action/reservation/plan to a future date.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/PlanAction"/>
+        <rdfs:label xml:lang="en">PlanAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PlayAction -->
+
+    <owl:Class rdf:about="https://schema.org/PlayAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">The act of playing/exercising/training/performing for enjoyment, leisure, recreation, competition or exercise.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/ListenAction&quot;&gt;ListenAction&lt;/a&gt;: Unlike ListenAction (which is under ConsumeAction), PlayAction refers to performing for an audience or at an event, rather than consuming music.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/WatchAction&quot;&gt;WatchAction&lt;/a&gt;: Unlike WatchAction (which is under ConsumeAction), PlayAction refers to showing/displaying for an audience or at an event, rather than consuming visual content.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/PlayAction"/>
+        <rdfs:label xml:lang="en">PlayAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PlayGameAction -->
+
+    <owl:Class rdf:about="https://schema.org/PlayGameAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ConsumeAction"/>
+        <rdfs:comment xml:lang="en">The act of playing a video game.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/PlayGameAction"/>
+        <rdfs:label xml:lang="en">PlayGameAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PreOrderAction -->
+
+    <owl:Class rdf:about="https://schema.org/PreOrderAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TradeAction"/>
+        <rdfs:comment xml:lang="en">An agent orders a (not yet released) object/product/service to be delivered/sent.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/PreOrderAction"/>
+        <rdfs:label xml:lang="en">PreOrderAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PrependAction -->
+
+    <owl:Class rdf:about="https://schema.org/PrependAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/InsertAction"/>
+        <rdfs:comment xml:lang="en">The act of inserting at the beginning if an ordered collection.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/PrependAction"/>
+        <rdfs:label xml:lang="en">PrependAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/QuoteAction -->
+
+    <owl:Class rdf:about="https://schema.org/QuoteAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TradeAction"/>
+        <rdfs:comment xml:lang="en">An agent quotes/estimates/appraises an object/product/service with a price at a location/store.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/QuoteAction"/>
+        <rdfs:label xml:lang="en">QuoteAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ReactAction -->
+
+    <owl:Class rdf:about="https://schema.org/ReactAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AssessAction"/>
+        <rdfs:comment xml:lang="en">The act of responding instinctively and emotionally to an object, expressing a sentiment.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ReactAction"/>
+        <rdfs:label xml:lang="en">ReactAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ReadAction -->
+
+    <owl:Class rdf:about="https://schema.org/ReadAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ConsumeAction"/>
+        <rdfs:comment xml:lang="en">The act of consuming written content.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ReadAction"/>
+        <rdfs:label xml:lang="en">ReadAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ReceiveAction -->
+
+    <owl:Class rdf:about="https://schema.org/ReceiveAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TransferAction"/>
+        <rdfs:comment xml:lang="en">The act of physically/electronically taking delivery of an object that has been transferred from an origin to a destination. Reciprocal of SendAction.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/SendAction&quot;&gt;SendAction&lt;/a&gt;: The reciprocal of ReceiveAction.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/TakeAction&quot;&gt;TakeAction&lt;/a&gt;: Unlike TakeAction, ReceiveAction does not imply that the ownership has been transferred (e.g. I can receive a package, but it does not mean the package is now mine).&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ReceiveAction"/>
+        <rdfs:label xml:lang="en">ReceiveAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/RegisterAction -->
+
+    <owl:Class rdf:about="https://schema.org/RegisterAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/InteractAction"/>
+        <rdfs:comment xml:lang="en">The act of registering to be a user of a service, product or web page.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/JoinAction&quot;&gt;JoinAction&lt;/a&gt;: Unlike JoinAction, RegisterAction implies you are registering to be a user of a service, &lt;em&gt;not&lt;/em&gt; a group/team of people.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/FollowAction&quot;&gt;FollowAction&lt;/a&gt;: Unlike FollowAction, RegisterAction doesn&apos;t imply that the agent is expecting to poll for updates from the object.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/SubscribeAction&quot;&gt;SubscribeAction&lt;/a&gt;: Unlike SubscribeAction, RegisterAction doesn&apos;t imply that the agent is expecting updates from the object.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/RegisterAction"/>
+        <rdfs:label xml:lang="en">RegisterAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/RejectAction -->
+
+    <owl:Class rdf:about="https://schema.org/RejectAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AllocateAction"/>
+        <rdfs:comment xml:lang="en">The act of rejecting to/adopting an object.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/AcceptAction&quot;&gt;AcceptAction&lt;/a&gt;: The antonym of RejectAction.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/RejectAction"/>
+        <rdfs:label xml:lang="en">RejectAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/RentAction -->
+
+    <owl:Class rdf:about="https://schema.org/RentAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TradeAction"/>
+        <rdfs:comment xml:lang="en">The act of giving money in return for temporary use, but not ownership, of an object such as a vehicle or property. For example, an agent rents a property from a landlord in exchange for a periodic payment.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/RentAction"/>
+        <rdfs:label xml:lang="en">RentAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ReplaceAction -->
+
+    <owl:Class rdf:about="https://schema.org/ReplaceAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/UpdateAction"/>
+        <rdfs:comment xml:lang="en">The act of editing a recipient by replacing an old object with a new object.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ReplaceAction"/>
+        <rdfs:label xml:lang="en">ReplaceAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ReplyAction -->
+
+    <owl:Class rdf:about="https://schema.org/ReplyAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CommunicateAction"/>
+        <rdfs:comment xml:lang="en">The act of responding to a question/message asked/sent by the object. Related to &lt;a class=&quot;localLink&quot; href=&quot;/AskAction&quot;&gt;AskAction&lt;/a&gt;.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/AskAction&quot;&gt;AskAction&lt;/a&gt;: Appears generally as an origin of a ReplyAction.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ReplyAction"/>
+        <rdfs:label xml:lang="en">ReplyAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ReserveAction -->
+
+    <owl:Class rdf:about="https://schema.org/ReserveAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/PlanAction"/>
+        <rdfs:comment xml:lang="en">Reserving a concrete object.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/ScheduleAction&quot;&gt;ScheduleAction&lt;/a&gt;: Unlike ScheduleAction, ReserveAction reserves concrete objects (e.g. a table, a hotel) towards a time slot / spatial allocation.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ReserveAction"/>
+        <rdfs:label xml:lang="en">ReserveAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ResumeAction -->
+
+    <owl:Class rdf:about="https://schema.org/ResumeAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ControlAction"/>
+        <rdfs:comment xml:lang="en">The act of resuming a device or application which was formerly paused (e.g. resume music playback or resume a timer).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ResumeAction"/>
+        <rdfs:label xml:lang="en">ResumeAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ReturnAction -->
+
+    <owl:Class rdf:about="https://schema.org/ReturnAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TransferAction"/>
+        <rdfs:comment xml:lang="en">The act of returning to the origin that which was previously received (concrete objects) or taken (ownership).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ReturnAction"/>
+        <rdfs:label xml:lang="en">ReturnAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ReviewAction -->
+
+    <owl:Class rdf:about="https://schema.org/ReviewAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AssessAction"/>
+        <rdfs:comment xml:lang="en">The act of producing a balanced opinion about the object for an audience. An agent reviews an object with participants resulting in a review.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ReviewAction"/>
+        <rdfs:label xml:lang="en">ReviewAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/RsvpAction -->
+
+    <owl:Class rdf:about="https://schema.org/RsvpAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/InformAction"/>
+        <rdfs:comment xml:lang="en">The act of notifying an event organizer as to whether you expect to attend the event.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/RsvpAction"/>
+        <rdfs:label xml:lang="en">RsvpAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ScheduleAction -->
+
+    <owl:Class rdf:about="https://schema.org/ScheduleAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/PlanAction"/>
+        <rdfs:comment xml:lang="en">Scheduling future actions, events, or tasks.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/ReserveAction&quot;&gt;ReserveAction&lt;/a&gt;: Unlike ReserveAction, ScheduleAction allocates future actions (e.g. an event, a task, etc) towards a time slot / spatial allocation.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ScheduleAction"/>
+        <rdfs:label xml:lang="en">ScheduleAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SearchAction -->
+
+    <owl:Class rdf:about="https://schema.org/SearchAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">The act of searching for an object.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/FindAction&quot;&gt;FindAction&lt;/a&gt;: SearchAction generally leads to a FindAction, but not necessarily.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/SearchAction"/>
+        <rdfs:label xml:lang="en">SearchAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SeekToAction -->
+
+    <owl:Class rdf:about="https://schema.org/SeekToAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">This is the &lt;a class=&quot;localLink&quot; href=&quot;/Action&quot;&gt;Action&lt;/a&gt; of navigating to a specific &lt;a class=&quot;localLink&quot; href=&quot;/startOffset&quot;&gt;startOffset&lt;/a&gt; timestamp within a &lt;a class=&quot;localLink&quot; href=&quot;/VideoObject&quot;&gt;VideoObject&lt;/a&gt;, typically represented with a URL template structure.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/SeekToAction"/>
+        <rdfs:label xml:lang="en">SeekToAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SellAction -->
+
+    <owl:Class rdf:about="https://schema.org/SellAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TradeAction"/>
+        <rdfs:comment xml:lang="en">The act of taking money from a buyer in exchange for goods or services rendered. An agent sells an object, product, or service to a buyer for a price. Reciprocal of BuyAction.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/SellAction"/>
+        <rdfs:label xml:lang="en">SellAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SendAction -->
+
+    <owl:Class rdf:about="https://schema.org/SendAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TransferAction"/>
+        <rdfs:comment xml:lang="en">The act of physically/electronically dispatching an object for transfer from an origin to a destination. Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/ReceiveAction&quot;&gt;ReceiveAction&lt;/a&gt;: The reciprocal of SendAction.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/GiveAction&quot;&gt;GiveAction&lt;/a&gt;: Unlike GiveAction, SendAction does not imply the transfer of ownership (e.g. I can send you my laptop, but I&apos;m not necessarily giving it to you).&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/SendAction"/>
+        <rdfs:label xml:lang="en">SendAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ShareAction -->
+
+    <owl:Class rdf:about="https://schema.org/ShareAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CommunicateAction"/>
+        <rdfs:comment xml:lang="en">The act of distributing content to people for their amusement or edification.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ShareAction"/>
+        <rdfs:label xml:lang="en">ShareAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SolveMathAction -->
+
+    <owl:Class rdf:about="https://schema.org/SolveMathAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">The action that takes in a math expression and directs users to a page potentially capable of solving/simplifying that expression.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/SolveMathAction"/>
+        <rdfs:label xml:lang="en">SolveMathAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SubscribeAction -->
+
+    <owl:Class rdf:about="https://schema.org/SubscribeAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/InteractAction"/>
+        <rdfs:comment xml:lang="en">The act of forming a personal connection with someone/something (object) unidirectionally/asymmetrically to get updates pushed to.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/FollowAction&quot;&gt;FollowAction&lt;/a&gt;: Unlike FollowAction, SubscribeAction implies that the subscriber acts as a passive agent being constantly/actively pushed for updates.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/RegisterAction&quot;&gt;RegisterAction&lt;/a&gt;: Unlike RegisterAction, SubscribeAction implies that the agent is interested in continuing receiving updates from the object.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/JoinAction&quot;&gt;JoinAction&lt;/a&gt;: Unlike JoinAction, SubscribeAction implies that the agent is interested in continuing receiving updates from the object.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/SubscribeAction"/>
+        <rdfs:label xml:lang="en">SubscribeAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SuspendAction -->
+
+    <owl:Class rdf:about="https://schema.org/SuspendAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ControlAction"/>
+        <rdfs:comment xml:lang="en">The act of momentarily pausing a device or application (e.g. pause music playback or pause a timer).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/SuspendAction"/>
+        <rdfs:label xml:lang="en">SuspendAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TakeAction -->
+
+    <owl:Class rdf:about="https://schema.org/TakeAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TransferAction"/>
+        <rdfs:comment xml:lang="en">The act of gaining ownership of an object from an origin. Reciprocal of GiveAction.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/GiveAction&quot;&gt;GiveAction&lt;/a&gt;: The reciprocal of TakeAction.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/ReceiveAction&quot;&gt;ReceiveAction&lt;/a&gt;: Unlike ReceiveAction, TakeAction implies that ownership has been transferred.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/TakeAction"/>
+        <rdfs:label xml:lang="en">TakeAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Thing -->
+
+    <owl:Class rdf:about="https://schema.org/Thing">
+        <rdfs:comment xml:lang="en">The most generic type of item.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Thing"/>
+        <rdfs:label xml:lang="en">Thing</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TieAction -->
+
+    <owl:Class rdf:about="https://schema.org/TieAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AchieveAction"/>
+        <rdfs:comment xml:lang="en">The act of reaching a draw in a competitive activity.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/TieAction"/>
+        <rdfs:label xml:lang="en">TieAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TipAction -->
+
+    <owl:Class rdf:about="https://schema.org/TipAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TradeAction"/>
+        <rdfs:comment xml:lang="en">The act of giving money voluntarily to a beneficiary in recognition of services rendered.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/TipAction"/>
+        <rdfs:label xml:lang="en">TipAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TrackAction -->
+
+    <owl:Class rdf:about="https://schema.org/TrackAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/FindAction"/>
+        <rdfs:comment xml:lang="en">An agent tracks an object for updates.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/FollowAction&quot;&gt;FollowAction&lt;/a&gt;: Unlike FollowAction, TrackAction refers to the interest on the location of innanimates objects.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/SubscribeAction&quot;&gt;SubscribeAction&lt;/a&gt;: Unlike SubscribeAction, TrackAction refers to  the interest on the location of innanimate objects.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/TrackAction"/>
+        <rdfs:label xml:lang="en">TrackAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TradeAction -->
+
+    <owl:Class rdf:about="https://schema.org/TradeAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">The act of participating in an exchange of goods and services for monetary compensation. An agent trades an object, product or service with a participant in exchange for a one time or periodic payment.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/TradeAction"/>
+        <rdfs:label xml:lang="en">TradeAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TransferAction -->
+
+    <owl:Class rdf:about="https://schema.org/TransferAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">The act of transferring/moving (abstract or concrete) animate or inanimate objects from one place to another.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/TransferAction"/>
+        <rdfs:label xml:lang="en">TransferAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TravelAction -->
+
+    <owl:Class rdf:about="https://schema.org/TravelAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MoveAction"/>
+        <rdfs:comment xml:lang="en">The act of traveling from a fromLocation to a destination by a specified mode of transport, optionally with participants.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/TravelAction"/>
+        <rdfs:label xml:lang="en">TravelAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/UnRegisterAction -->
+
+    <owl:Class rdf:about="https://schema.org/UnRegisterAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/InteractAction"/>
+        <rdfs:comment xml:lang="en">The act of un-registering from a service.&lt;br/&gt;&lt;br/&gt;
+
+Related actions:&lt;br/&gt;&lt;br/&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/RegisterAction&quot;&gt;RegisterAction&lt;/a&gt;: antonym of UnRegisterAction.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;localLink&quot; href=&quot;/LeaveAction&quot;&gt;LeaveAction&lt;/a&gt;: Unlike LeaveAction, UnRegisterAction implies that you are unregistering from a service you were previously registered, rather than leaving a team/group of people.&lt;/li&gt;
+&lt;/ul&gt;
+</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/UnRegisterAction"/>
+        <rdfs:label xml:lang="en">UnRegisterAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/UpdateAction -->
+
+    <owl:Class rdf:about="https://schema.org/UpdateAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Action"/>
+        <rdfs:comment xml:lang="en">The act of managing by changing/editing the state of the object.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/UpdateAction"/>
+        <rdfs:label xml:lang="en">UpdateAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/UseAction -->
+
+    <owl:Class rdf:about="https://schema.org/UseAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ConsumeAction"/>
+        <rdfs:comment xml:lang="en">The act of applying an object to its intended purpose.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/UseAction"/>
+        <rdfs:label xml:lang="en">UseAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ViewAction -->
+
+    <owl:Class rdf:about="https://schema.org/ViewAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ConsumeAction"/>
+        <rdfs:comment xml:lang="en">The act of consuming static visual content.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ViewAction"/>
+        <rdfs:label xml:lang="en">ViewAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/VoteAction -->
+
+    <owl:Class rdf:about="https://schema.org/VoteAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ChooseAction"/>
+        <rdfs:comment xml:lang="en">The act of expressing a preference from a fixed/finite/structured set of choices/options.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/VoteAction"/>
+        <rdfs:label xml:lang="en">VoteAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/WantAction -->
+
+    <owl:Class rdf:about="https://schema.org/WantAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ReactAction"/>
+        <rdfs:comment xml:lang="en">The act of expressing a desire about the object. An agent wants an object.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/WantAction"/>
+        <rdfs:label xml:lang="en">WantAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/WatchAction -->
+
+    <owl:Class rdf:about="https://schema.org/WatchAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ConsumeAction"/>
+        <rdfs:comment xml:lang="en">The act of consuming dynamic/moving visual content.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/WatchAction"/>
+        <rdfs:label xml:lang="en">WatchAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/WearAction -->
+
+    <owl:Class rdf:about="https://schema.org/WearAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/UseAction"/>
+        <rdfs:comment xml:lang="en">The act of dressing oneself in clothing.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/WearAction"/>
+        <rdfs:label xml:lang="en">WearAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/WinAction -->
+
+    <owl:Class rdf:about="https://schema.org/WinAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AchieveAction"/>
+        <rdfs:comment xml:lang="en">The act of achieving victory in a competitive activity.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/WinAction"/>
+        <rdfs:label xml:lang="en">WinAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/WriteAction -->
+
+    <owl:Class rdf:about="https://schema.org/WriteAction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreateAction"/>
+        <rdfs:comment xml:lang="en">The act of authoring written creative content.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/WriteAction"/>
+        <rdfs:label xml:lang="en">WriteAction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://schema.org/ActionStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/ActionStatusType"/>
+    
+
+
+    <!-- https://schema.org/BedType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/BedType"/>
+    
+
+
+    <!-- https://schema.org/BodyMeasurementTypeEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/BodyMeasurementTypeEnumeration"/>
+    
+
+
+    <!-- https://schema.org/DriveWheelConfigurationValue -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DriveWheelConfigurationValue"/>
+    
+
+
+    <!-- https://schema.org/DrugCostCategory -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DrugCostCategory"/>
+    
+
+
+    <!-- https://schema.org/DrugPregnancyCategory -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DrugPregnancyCategory"/>
+    
+
+
+    <!-- https://schema.org/DrugPrescriptionStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DrugPrescriptionStatus"/>
+    
+
+
+    <!-- https://schema.org/EUEnergyEfficiencyEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/EUEnergyEfficiencyEnumeration"/>
+    
+
+
+    <!-- https://schema.org/EnergyStarEnergyEfficiencyEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/EnergyStarEnergyEfficiencyEnumeration"/>
+    
+
+
+    <!-- https://schema.org/EventStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/EventStatusType"/>
+    
+
+
+    <!-- https://schema.org/False -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/False">
+        <rdfs:comment xml:lang="en">The boolean value false.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/False"/>
+        <rdfs:label xml:lang="en">False</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://schema.org/GameServerStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/GameServerStatus"/>
+    
+
+
+    <!-- https://schema.org/IPTCDigitalSourceEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/IPTCDigitalSourceEnumeration"/>
+    
+
+
+    <!-- https://schema.org/InfectiousAgentClass -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/InfectiousAgentClass"/>
+    
+
+
+    <!-- https://schema.org/LegalForceStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/LegalForceStatus"/>
+    
+
+
+    <!-- https://schema.org/MedicalAudienceType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalAudienceType"/>
+    
+
+
+    <!-- https://schema.org/MedicalDevicePurpose -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalDevicePurpose"/>
+    
+
+
+    <!-- https://schema.org/MedicalEvidenceLevel -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalEvidenceLevel"/>
+    
+
+
+    <!-- https://schema.org/MedicalImagingTechnique -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalImagingTechnique"/>
+    
+
+
+    <!-- https://schema.org/MedicalObservationalStudyDesign -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalObservationalStudyDesign"/>
+    
+
+
+    <!-- https://schema.org/MedicalProcedureType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalProcedureType"/>
+    
+
+
+    <!-- https://schema.org/MedicalSpecialty -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalSpecialty"/>
+    
+
+
+    <!-- https://schema.org/MedicalStudyStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalStudyStatus"/>
+    
+
+
+    <!-- https://schema.org/MedicalTrialDesign -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalTrialDesign"/>
+    
+
+
+    <!-- https://schema.org/MedicineSystem -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicineSystem"/>
+    
+
+
+    <!-- https://schema.org/NLNonprofitType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/NLNonprofitType"/>
+    
+
+
+    <!-- https://schema.org/OrderStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/OrderStatus"/>
+    
+
+
+    <!-- https://schema.org/PaymentStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/PaymentStatusType"/>
+    
+
+
+    <!-- https://schema.org/PhysicalExam -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/PhysicalExam"/>
+    
+
+
+    <!-- https://schema.org/ReservationStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/ReservationStatusType"/>
+    
+
+
+    <!-- https://schema.org/SizeSpecification -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/SizeSpecification"/>
+    
+
+
+    <!-- https://schema.org/SteeringPositionValue -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/SteeringPositionValue"/>
+    
+
+
+    <!-- https://schema.org/True -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/True">
+        <rdfs:comment xml:lang="en">The boolean value true.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/True"/>
+        <rdfs:label xml:lang="en">True</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://schema.org/UKNonprofitType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/UKNonprofitType"/>
+    
+
+
+    <!-- https://schema.org/USNonprofitType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/USNonprofitType"/>
+    
+
+
+    <!-- https://schema.org/WearableMeasurementTypeEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/WearableMeasurementTypeEnumeration"/>
+    
+
+
+    <!-- https://schema.org/WearableSizeGroupEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/WearableSizeGroupEnumeration"/>
+    
+
+
+    <!-- https://schema.org/WearableSizeSystemEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/WearableSizeSystemEnumeration"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+

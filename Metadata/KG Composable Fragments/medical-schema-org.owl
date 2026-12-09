@@ -1,0 +1,1041 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://schema.org/"
+     xml:base="https://schema.org/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:schema="https://schema.org/"
+     xmlns:dcterms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="https://schema.org/">
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-09-04</dcterms:modified>
+        <rdfs:label>Schema.org Vocabulary</rdfs:label>
+        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29.3</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- https://schema.org/name -->
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/name">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://schema.org/AnatomicalStructure -->
+
+    <owl:Class rdf:about="https://schema.org/AnatomicalStructure">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">Any part of the human body, typically a component of an anatomical system. Organs, tissues, and cells are all anatomical structures.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/AnatomicalStructure"/>
+        <rdfs:label xml:lang="en">AnatomicalStructure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AnatomicalSystem -->
+
+    <owl:Class rdf:about="https://schema.org/AnatomicalSystem">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">An anatomical system is a group of anatomical structures that work together to perform a certain task. Anatomical systems, such as organ systems, are one organizing principle of anatomy, and can include circulatory, digestive, endocrine, integumentary, immune, lymphatic, muscular, nervous, reproductive, respiratory, skeletal, urinary, vestibular, and other systems.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/AnatomicalSystem"/>
+        <rdfs:label xml:lang="en">AnatomicalSystem</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ApprovedIndication -->
+
+    <owl:Class rdf:about="https://schema.org/ApprovedIndication">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalIndication"/>
+        <rdfs:comment xml:lang="en">An indication for a medical therapy that has been formally specified or approved by a regulatory body that regulates use of the therapy; for example, the US FDA approves indications for most drugs in the US.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/ApprovedIndication"/>
+        <rdfs:label xml:lang="en">ApprovedIndication</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Artery -->
+
+    <owl:Class rdf:about="https://schema.org/Artery">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Vessel"/>
+        <rdfs:comment xml:lang="en">A type of blood vessel that specifically carries blood away from the heart.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/Artery"/>
+        <rdfs:label xml:lang="en">Artery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/BloodTest -->
+
+    <owl:Class rdf:about="https://schema.org/BloodTest">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalTest"/>
+        <rdfs:comment xml:lang="en">A medical test performed on a sample of a patient&apos;s blood.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/BloodTest"/>
+        <rdfs:label xml:lang="en">BloodTest</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Bone -->
+
+    <owl:Class rdf:about="https://schema.org/Bone">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AnatomicalStructure"/>
+        <rdfs:comment xml:lang="en">Rigid connective tissue that comprises up the skeletal structure of the human body.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/Bone"/>
+        <rdfs:label xml:lang="en">Bone</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/BrainStructure -->
+
+    <owl:Class rdf:about="https://schema.org/BrainStructure">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AnatomicalStructure"/>
+        <rdfs:comment xml:lang="en">Any anatomical structure which pertains to the soft nervous tissue functioning as the coordinating center of sensation and intellectual and nervous activity.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/BrainStructure"/>
+        <rdfs:label xml:lang="en">BrainStructure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DDxElement -->
+
+    <owl:Class rdf:about="https://schema.org/DDxElement">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalIntangible"/>
+        <rdfs:comment xml:lang="en">An alternative, closely-related condition typically considered later in the differential diagnosis process along with the signs that are used to distinguish it.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/DDxElement"/>
+        <rdfs:label xml:lang="en">DDxElement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DiagnosticProcedure -->
+
+    <owl:Class rdf:about="https://schema.org/DiagnosticProcedure">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalProcedure"/>
+        <rdfs:comment xml:lang="en">A medical procedure intended primarily for diagnostic, as opposed to therapeutic, purposes.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/DiagnosticProcedure"/>
+        <rdfs:label xml:lang="en">DiagnosticProcedure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DoseSchedule -->
+
+    <owl:Class rdf:about="https://schema.org/DoseSchedule">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalIntangible"/>
+        <rdfs:comment xml:lang="en">A specific dosing schedule for a drug or supplement.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/DoseSchedule"/>
+        <rdfs:label xml:lang="en">DoseSchedule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DrugClass -->
+
+    <owl:Class rdf:about="https://schema.org/DrugClass">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">A class of medical drugs, e.g., statins. Classes can represent general pharmacological class, common mechanisms of action, common physiological effects, etc.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/DrugClass"/>
+        <rdfs:label xml:lang="en">DrugClass</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DrugCost -->
+
+    <owl:Class rdf:about="https://schema.org/DrugCost">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">The cost per unit of a medical drug. Note that this type is not meant to represent the price in an offer of a drug for sale; see the Offer type for that. This type will typically be used to tag wholesale or average retail cost of a drug, or maximum reimbursable cost. Costs of medical drugs vary widely depending on how and where they are paid for, so while this type captures some of the variables, costs should be used with caution by consumers of this schema&apos;s markup.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/DrugCost"/>
+        <rdfs:label xml:lang="en">DrugCost</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DrugLegalStatus -->
+
+    <owl:Class rdf:about="https://schema.org/DrugLegalStatus">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalIntangible"/>
+        <rdfs:comment xml:lang="en">The legal availability status of a medical drug.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/DrugLegalStatus"/>
+        <rdfs:label xml:lang="en">DrugLegalStatus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DrugStrength -->
+
+    <owl:Class rdf:about="https://schema.org/DrugStrength">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalIntangible"/>
+        <rdfs:comment xml:lang="en">A specific strength in which a medical drug is available in a specific country.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/DrugStrength"/>
+        <rdfs:label xml:lang="en">DrugStrength</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ImagingTest -->
+
+    <owl:Class rdf:about="https://schema.org/ImagingTest">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalTest"/>
+        <rdfs:comment xml:lang="en">Any medical imaging modality typically used for diagnostic purposes.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/ImagingTest"/>
+        <rdfs:label xml:lang="en">ImagingTest</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/InfectiousDisease -->
+
+    <owl:Class rdf:about="https://schema.org/InfectiousDisease">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalCondition"/>
+        <rdfs:comment xml:lang="en">An infectious disease is a clinically evident human disease resulting from the presence of pathogenic microbial agents, like pathogenic viruses, pathogenic bacteria, fungi, protozoa, multicellular parasites, and prions. To be considered an infectious disease, such pathogens are known to be able to cause this disease.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/InfectiousDisease"/>
+        <rdfs:label xml:lang="en">InfectiousDisease</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Joint -->
+
+    <owl:Class rdf:about="https://schema.org/Joint">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AnatomicalStructure"/>
+        <rdfs:comment xml:lang="en">The anatomical location at which two or more bones make contact.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/Joint"/>
+        <rdfs:label xml:lang="en">Joint</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/LifestyleModification -->
+
+    <owl:Class rdf:about="https://schema.org/LifestyleModification">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">A process of care involving exercise, changes to diet, fitness routines, and other lifestyle changes aimed at improving a health condition.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/LifestyleModification"/>
+        <rdfs:label xml:lang="en">LifestyleModification</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Ligament -->
+
+    <owl:Class rdf:about="https://schema.org/Ligament">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AnatomicalStructure"/>
+        <rdfs:comment xml:lang="en">A short band of tough, flexible, fibrous connective tissue that functions to connect multiple bones, cartilages, and structurally support joints.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/Ligament"/>
+        <rdfs:label xml:lang="en">Ligament</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/LymphaticVessel -->
+
+    <owl:Class rdf:about="https://schema.org/LymphaticVessel">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Vessel"/>
+        <rdfs:comment xml:lang="en">A type of blood vessel that specifically carries lymph fluid unidirectionally toward the heart.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/LymphaticVessel"/>
+        <rdfs:label xml:lang="en">LymphaticVessel</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MaximumDoseSchedule -->
+
+    <owl:Class rdf:about="https://schema.org/MaximumDoseSchedule">
+        <rdfs:subClassOf rdf:resource="https://schema.org/DoseSchedule"/>
+        <rdfs:comment xml:lang="en">The maximum dosing schedule considered safe for a drug or supplement as recommended by an authority or by the drug/supplement&apos;s manufacturer. Capture the recommending authority in the recognizingAuthority property of MedicalEntity.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MaximumDoseSchedule"/>
+        <rdfs:label xml:lang="en">MaximumDoseSchedule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalCause -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalCause">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">The causative agent(s) that are responsible for the pathophysiologic process that eventually results in a medical condition, symptom or sign. In this schema, unless otherwise specified this is meant to be the proximate cause of the medical condition, symptom or sign. The proximate cause is defined as the causative agent that most directly results in the medical condition, symptom or sign. For example, the HIV virus could be considered a cause of AIDS. Or in a diagnostic context, if a patient fell and sustained a hip fracture and two days later sustained a pulmonary embolism which eventuated in a cardiac arrest, the cause of the cardiac arrest (the proximate cause) would be the pulmonary embolism and not the fall. Medical causes can include cardiovascular, chemical, dermatologic, endocrine, environmental, gastroenterologic, genetic, hematologic, gynecologic, iatrogenic, infectious, musculoskeletal, neurologic, nutritional, obstetric, oncologic, otolaryngologic, pharmacologic, psychiatric, pulmonary, renal, rheumatologic, toxic, traumatic, or urologic causes; medical conditions can be causes as well.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalCause"/>
+        <rdfs:label xml:lang="en">MedicalCause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalCondition -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalCondition">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">Any condition of the human body that affects the normal functioning of a person, whether physically or mentally. Includes diseases, injuries, disabilities, disorders, syndromes, etc.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalCondition"/>
+        <rdfs:label xml:lang="en">MedicalCondition</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalConditionStage -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalConditionStage">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalIntangible"/>
+        <rdfs:comment xml:lang="en">A stage of a medical condition, such as &apos;Stage IIIa&apos;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalConditionStage"/>
+        <rdfs:label xml:lang="en">MedicalConditionStage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalContraindication -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalContraindication">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">A condition or factor that serves as a reason to withhold a certain medical therapy. Contraindications can be absolute (there are no reasonable circumstances for undertaking a course of action) or relative (the patient is at higher risk of complications, but these risks may be outweighed by other considerations or mitigated by other measures).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalContraindication"/>
+        <rdfs:label xml:lang="en">MedicalContraindication</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalDevice -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalDevice">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">Any object used in a medical capacity, such as to diagnose or treat a patient.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalDevice"/>
+        <rdfs:label xml:lang="en">MedicalDevice</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalEntity -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalEntity">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Thing"/>
+        <rdfs:comment xml:lang="en">The most generic type of entity related to health and the practice of medicine.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalEntity"/>
+        <rdfs:label xml:lang="en">MedicalEntity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalGuideline -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalGuideline">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">Any recommendation made by a standard society (e.g. ACC/AHA) or consensus statement that denotes how to diagnose and treat a particular condition. Note: this type should be used to tag the actual guideline recommendation; if the guideline recommendation occurs in a larger scholarly article, use MedicalScholarlyArticle to tag the overall article, not this type. Note also: the organization making the recommendation should be captured in the recognizingAuthority base property of MedicalEntity.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalGuideline"/>
+        <rdfs:label xml:lang="en">MedicalGuideline</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalGuidelineContraindication -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalGuidelineContraindication">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalGuideline"/>
+        <rdfs:comment xml:lang="en">A guideline contraindication that designates a process as harmful and where quality of the data supporting the contraindication is sound.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalGuidelineContraindication"/>
+        <rdfs:label xml:lang="en">MedicalGuidelineContraindication</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalGuidelineRecommendation -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalGuidelineRecommendation">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalGuideline"/>
+        <rdfs:comment xml:lang="en">A guideline recommendation that is regarded as efficacious and where quality of the data supporting the recommendation is sound.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalGuidelineRecommendation"/>
+        <rdfs:label xml:lang="en">MedicalGuidelineRecommendation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalIndication -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalIndication">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">A condition or factor that indicates use of a medical therapy, including signs, symptoms, risk factors, anatomical states, etc.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalIndication"/>
+        <rdfs:label xml:lang="en">MedicalIndication</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalIntangible -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalIntangible">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">A utility class that serves as the umbrella for a number of &apos;intangible&apos; things in the medical space.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalIntangible"/>
+        <rdfs:label xml:lang="en">MedicalIntangible</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalObservationalStudy -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalObservationalStudy">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalStudy"/>
+        <rdfs:comment xml:lang="en">An observational study is a type of medical study that attempts to infer the possible effect of a treatment through observation of a cohort of subjects over a period of time. In an observational study, the assignment of subjects into treatment groups versus control groups is outside the control of the investigator. This is in contrast with controlled studies, such as the randomized controlled trials represented by MedicalTrial, where each subject is randomly assigned to a treatment group or a control group before the start of the treatment.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalObservationalStudy"/>
+        <rdfs:label xml:lang="en">MedicalObservationalStudy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalProcedure -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalProcedure">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">A process of care used in either a diagnostic, therapeutic, preventive or palliative capacity that relies on invasive (surgical), non-invasive, or other techniques.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalProcedure"/>
+        <rdfs:label xml:lang="en">MedicalProcedure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalRiskCalculator -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalRiskCalculator">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalRiskEstimator"/>
+        <rdfs:comment xml:lang="en">A complex mathematical calculation requiring an online calculator, used to assess prognosis. Note: use the url property of Thing to record any URLs for online calculators.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalRiskCalculator"/>
+        <rdfs:label xml:lang="en">MedicalRiskCalculator</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalRiskEstimator -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalRiskEstimator">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">Any rule set or interactive tool for estimating the risk of developing a complication or condition.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalRiskEstimator"/>
+        <rdfs:label xml:lang="en">MedicalRiskEstimator</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalRiskFactor -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalRiskFactor">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">A risk factor is anything that increases a person&apos;s likelihood of developing or contracting a disease, medical condition, or complication.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalRiskFactor"/>
+        <rdfs:label xml:lang="en">MedicalRiskFactor</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalRiskScore -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalRiskScore">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalRiskEstimator"/>
+        <rdfs:comment xml:lang="en">A simple system that adds up the number of risk factors to yield a score that is associated with prognosis, e.g. CHAD score, TIMI risk score.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalRiskScore"/>
+        <rdfs:label xml:lang="en">MedicalRiskScore</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalSign -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalSign">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalSignOrSymptom"/>
+        <rdfs:comment xml:lang="en">Any physical manifestation of a person&apos;s medical condition discoverable by objective diagnostic tests or physical examination.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalSign"/>
+        <rdfs:label xml:lang="en">MedicalSign</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalSignOrSymptom -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalSignOrSymptom">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalCondition"/>
+        <rdfs:comment xml:lang="en">Any feature associated or not with a medical condition. In medicine a symptom is generally subjective while a sign is objective.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalSignOrSymptom"/>
+        <rdfs:label xml:lang="en">MedicalSignOrSymptom</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalStudy -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalStudy">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">A medical study is an umbrella type covering all kinds of research studies relating to human medicine or health, including observational studies and interventional trials and registries, randomized, controlled or not. When the specific type of study is known, use one of the extensions of this type, such as MedicalTrial or MedicalObservationalStudy. Also, note that this type should be used to mark up data that describes the study itself; to tag an article that publishes the results of a study, use MedicalScholarlyArticle. Note: use the code property of MedicalEntity to store study IDs, e.g. clinicaltrials.gov ID.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalStudy"/>
+        <rdfs:label xml:lang="en">MedicalStudy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalSymptom -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalSymptom">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalSignOrSymptom"/>
+        <rdfs:comment xml:lang="en">Any complaint sensed and expressed by the patient (therefore defined as subjective)  like stomachache, lower-back pain, or fatigue.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalSymptom"/>
+        <rdfs:label xml:lang="en">MedicalSymptom</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalTest -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalTest">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">Any medical test, typically performed for diagnostic purposes.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalTest"/>
+        <rdfs:label xml:lang="en">MedicalTest</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalTestPanel -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalTestPanel">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalTest"/>
+        <rdfs:comment xml:lang="en">Any collection of tests commonly ordered together.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalTestPanel"/>
+        <rdfs:label xml:lang="en">MedicalTestPanel</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalTherapy -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalTherapy">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TherapeuticProcedure"/>
+        <rdfs:comment xml:lang="en">Any medical intervention designed to prevent, treat, and cure human diseases and medical conditions, including both curative and palliative therapies. Medical therapies are typically processes of care relying upon pharmacotherapy, behavioral therapy, supportive therapy (with fluid or nutrition for example), or detoxification (e.g. hemodialysis) aimed at improving or preventing a health condition.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalTherapy"/>
+        <rdfs:label xml:lang="en">MedicalTherapy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalTrial -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalTrial">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalStudy"/>
+        <rdfs:comment xml:lang="en">A medical trial is a type of medical study that uses a scientific process to compare the safety and efficacy of medical therapies or medical procedures. In general, medical trials are controlled and subjects are allocated at random to the different treatment and/or control groups.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalTrial"/>
+        <rdfs:label xml:lang="en">MedicalTrial</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Muscle -->
+
+    <owl:Class rdf:about="https://schema.org/Muscle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AnatomicalStructure"/>
+        <rdfs:comment xml:lang="en">A muscle is an anatomical structure consisting of a contractile form of tissue that animals use to effect movement.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/Muscle"/>
+        <rdfs:label xml:lang="en">Muscle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Nerve -->
+
+    <owl:Class rdf:about="https://schema.org/Nerve">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AnatomicalStructure"/>
+        <rdfs:comment xml:lang="en">A common pathway for the electrochemical nerve impulses that are transmitted along each of the axons.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/Nerve"/>
+        <rdfs:label xml:lang="en">Nerve</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/OccupationalTherapy -->
+
+    <owl:Class rdf:about="https://schema.org/OccupationalTherapy">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalTherapy"/>
+        <rdfs:comment xml:lang="en">A treatment of people with physical, emotional, or social problems, using purposeful activity to help them overcome or learn to deal with their problems.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/OccupationalTherapy"/>
+        <rdfs:label xml:lang="en">OccupationalTherapy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PalliativeProcedure -->
+
+    <owl:Class rdf:about="https://schema.org/PalliativeProcedure">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalProcedure"/>
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalTherapy"/>
+        <rdfs:comment xml:lang="en">A medical procedure intended primarily for palliative purposes, aimed at relieving the symptoms of an underlying health condition.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/PalliativeProcedure"/>
+        <rdfs:label xml:lang="en">PalliativeProcedure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PathologyTest -->
+
+    <owl:Class rdf:about="https://schema.org/PathologyTest">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalTest"/>
+        <rdfs:comment xml:lang="en">A medical test performed by a laboratory that typically involves examination of a tissue sample by a pathologist.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/PathologyTest"/>
+        <rdfs:label xml:lang="en">PathologyTest</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PhysicalActivity -->
+
+    <owl:Class rdf:about="https://schema.org/PhysicalActivity">
+        <rdfs:subClassOf rdf:resource="https://schema.org/LifestyleModification"/>
+        <rdfs:comment xml:lang="en">Any bodily activity that enhances or maintains physical fitness and overall health and wellness. Includes activity that is part of daily living and routine, structured exercise, and exercise prescribed as part of a medical treatment or recovery plan.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/PhysicalActivity"/>
+        <rdfs:label xml:lang="en">PhysicalActivity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PhysicalTherapy -->
+
+    <owl:Class rdf:about="https://schema.org/PhysicalTherapy">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalTherapy"/>
+        <rdfs:comment xml:lang="en">A process of progressive physical care and rehabilitation aimed at improving a health condition.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/PhysicalTherapy"/>
+        <rdfs:label xml:lang="en">PhysicalTherapy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PreventionIndication -->
+
+    <owl:Class rdf:about="https://schema.org/PreventionIndication">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalIndication"/>
+        <rdfs:comment xml:lang="en">An indication for preventing an underlying condition, symptom, etc.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/PreventionIndication"/>
+        <rdfs:label xml:lang="en">PreventionIndication</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PsychologicalTreatment -->
+
+    <owl:Class rdf:about="https://schema.org/PsychologicalTreatment">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TherapeuticProcedure"/>
+        <rdfs:comment xml:lang="en">A process of care relying upon counseling, dialogue and communication  aimed at improving a mental health condition without use of drugs.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/PsychologicalTreatment"/>
+        <rdfs:label xml:lang="en">PsychologicalTreatment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/RadiationTherapy -->
+
+    <owl:Class rdf:about="https://schema.org/RadiationTherapy">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalTherapy"/>
+        <rdfs:comment xml:lang="en">A process of care using radiation aimed at improving a health condition.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/RadiationTherapy"/>
+        <rdfs:label xml:lang="en">RadiationTherapy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/RecommendedDoseSchedule -->
+
+    <owl:Class rdf:about="https://schema.org/RecommendedDoseSchedule">
+        <rdfs:subClassOf rdf:resource="https://schema.org/DoseSchedule"/>
+        <rdfs:comment xml:lang="en">A recommended dosing schedule for a drug or supplement as prescribed or recommended by an authority or by the drug/supplement&apos;s manufacturer. Capture the recommending authority in the recognizingAuthority property of MedicalEntity.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/RecommendedDoseSchedule"/>
+        <rdfs:label xml:lang="en">RecommendedDoseSchedule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ReportedDoseSchedule -->
+
+    <owl:Class rdf:about="https://schema.org/ReportedDoseSchedule">
+        <rdfs:subClassOf rdf:resource="https://schema.org/DoseSchedule"/>
+        <rdfs:comment xml:lang="en">A patient-reported or observed dosing schedule for a drug or supplement.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/ReportedDoseSchedule"/>
+        <rdfs:label xml:lang="en">ReportedDoseSchedule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Substance -->
+
+    <owl:Class rdf:about="https://schema.org/Substance">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">Any matter of defined composition that has discrete existence, whose origin may be biological, mineral or chemical.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/Substance"/>
+        <rdfs:label xml:lang="en">Substance</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SuperficialAnatomy -->
+
+    <owl:Class rdf:about="https://schema.org/SuperficialAnatomy">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalEntity"/>
+        <rdfs:comment xml:lang="en">Anatomical features that can be observed by sight (without dissection), including the form and proportions of the human body as well as surface landmarks that correspond to deeper subcutaneous structures. Superficial anatomy plays an important role in sports medicine, phlebotomy, and other medical specialties as underlying anatomical structures can be identified through surface palpation. For example, during back surgery, superficial anatomy can be used to palpate and count vertebrae to find the site of incision. Or in phlebotomy, superficial anatomy can be used to locate an underlying vein; for example, the median cubital vein can be located by palpating the borders of the cubital fossa (such as the epicondyles of the humerus) and then looking for the superficial signs of the vein, such as size, prominence, ability to refill after depression, and feel of surrounding tissue support. As another example, in a subluxation (dislocation) of the glenohumeral joint, the bony structure becomes pronounced with the deltoid muscle failing to cover the glenohumeral joint allowing the edges of the scapula to be superficially visible. Here, the superficial anatomy is the visible edges of the scapula, implying the underlying dislocation of the joint (the related anatomical structure).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/SuperficialAnatomy"/>
+        <rdfs:label xml:lang="en">SuperficialAnatomy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SurgicalProcedure -->
+
+    <owl:Class rdf:about="https://schema.org/SurgicalProcedure">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalProcedure"/>
+        <rdfs:comment xml:lang="en">A medical procedure involving an incision with instruments; performed for diagnose, or therapeutic purposes.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/SurgicalProcedure"/>
+        <rdfs:label xml:lang="en">SurgicalProcedure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TherapeuticProcedure -->
+
+    <owl:Class rdf:about="https://schema.org/TherapeuticProcedure">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalProcedure"/>
+        <rdfs:comment xml:lang="en">A medical procedure intended primarily for therapeutic purposes, aimed at improving a health condition.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/TherapeuticProcedure"/>
+        <rdfs:label xml:lang="en">TherapeuticProcedure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Thing -->
+
+    <owl:Class rdf:about="https://schema.org/Thing">
+        <rdfs:comment xml:lang="en">The most generic type of item.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Thing"/>
+        <rdfs:label xml:lang="en">Thing</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TreatmentIndication -->
+
+    <owl:Class rdf:about="https://schema.org/TreatmentIndication">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalIndication"/>
+        <rdfs:comment xml:lang="en">An indication for treating an underlying condition, symptom, etc.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/TreatmentIndication"/>
+        <rdfs:label xml:lang="en">TreatmentIndication</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Vein -->
+
+    <owl:Class rdf:about="https://schema.org/Vein">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Vessel"/>
+        <rdfs:comment xml:lang="en">A type of blood vessel that specifically carries blood to the heart.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/Vein"/>
+        <rdfs:label xml:lang="en">Vein</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Vessel -->
+
+    <owl:Class rdf:about="https://schema.org/Vessel">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AnatomicalStructure"/>
+        <rdfs:comment xml:lang="en">A component of the human body circulatory system comprised of an intricate network of hollow tubes that transport blood throughout the entire body.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/Vessel"/>
+        <rdfs:label xml:lang="en">Vessel</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/VitalSign -->
+
+    <owl:Class rdf:about="https://schema.org/VitalSign">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MedicalSign"/>
+        <rdfs:comment xml:lang="en">Vital signs are measures of various physiological functions in order to assess the most basic body functions.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/VitalSign"/>
+        <rdfs:label xml:lang="en">VitalSign</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://schema.org/ActionStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/ActionStatusType"/>
+    
+
+
+    <!-- https://schema.org/BedType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/BedType"/>
+    
+
+
+    <!-- https://schema.org/BodyMeasurementTypeEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/BodyMeasurementTypeEnumeration"/>
+    
+
+
+    <!-- https://schema.org/DriveWheelConfigurationValue -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DriveWheelConfigurationValue"/>
+    
+
+
+    <!-- https://schema.org/DrugCostCategory -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DrugCostCategory"/>
+    
+
+
+    <!-- https://schema.org/DrugPregnancyCategory -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DrugPregnancyCategory"/>
+    
+
+
+    <!-- https://schema.org/DrugPrescriptionStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DrugPrescriptionStatus"/>
+    
+
+
+    <!-- https://schema.org/EUEnergyEfficiencyEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/EUEnergyEfficiencyEnumeration"/>
+    
+
+
+    <!-- https://schema.org/EnergyStarEnergyEfficiencyEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/EnergyStarEnergyEfficiencyEnumeration"/>
+    
+
+
+    <!-- https://schema.org/EventStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/EventStatusType"/>
+    
+
+
+    <!-- https://schema.org/False -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/False">
+        <rdfs:comment xml:lang="en">The boolean value false.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/False"/>
+        <rdfs:label xml:lang="en">False</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://schema.org/GameServerStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/GameServerStatus"/>
+    
+
+
+    <!-- https://schema.org/IPTCDigitalSourceEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/IPTCDigitalSourceEnumeration"/>
+    
+
+
+    <!-- https://schema.org/InfectiousAgentClass -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/InfectiousAgentClass"/>
+    
+
+
+    <!-- https://schema.org/LegalForceStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/LegalForceStatus"/>
+    
+
+
+    <!-- https://schema.org/MedicalAudienceType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalAudienceType"/>
+    
+
+
+    <!-- https://schema.org/MedicalDevicePurpose -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalDevicePurpose"/>
+    
+
+
+    <!-- https://schema.org/MedicalEvidenceLevel -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalEvidenceLevel"/>
+    
+
+
+    <!-- https://schema.org/MedicalImagingTechnique -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalImagingTechnique"/>
+    
+
+
+    <!-- https://schema.org/MedicalObservationalStudyDesign -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalObservationalStudyDesign"/>
+    
+
+
+    <!-- https://schema.org/MedicalProcedureType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalProcedureType"/>
+    
+
+
+    <!-- https://schema.org/MedicalSpecialty -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalSpecialty"/>
+    
+
+
+    <!-- https://schema.org/MedicalStudyStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalStudyStatus"/>
+    
+
+
+    <!-- https://schema.org/MedicalTrialDesign -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalTrialDesign"/>
+    
+
+
+    <!-- https://schema.org/MedicineSystem -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicineSystem"/>
+    
+
+
+    <!-- https://schema.org/NLNonprofitType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/NLNonprofitType"/>
+    
+
+
+    <!-- https://schema.org/OrderStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/OrderStatus"/>
+    
+
+
+    <!-- https://schema.org/PaymentStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/PaymentStatusType"/>
+    
+
+
+    <!-- https://schema.org/PhysicalExam -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/PhysicalExam"/>
+    
+
+
+    <!-- https://schema.org/ReservationStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/ReservationStatusType"/>
+    
+
+
+    <!-- https://schema.org/SizeSpecification -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/SizeSpecification"/>
+    
+
+
+    <!-- https://schema.org/SteeringPositionValue -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/SteeringPositionValue"/>
+    
+
+
+    <!-- https://schema.org/True -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/True">
+        <rdfs:comment xml:lang="en">The boolean value true.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/True"/>
+        <rdfs:label xml:lang="en">True</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://schema.org/UKNonprofitType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/UKNonprofitType"/>
+    
+
+
+    <!-- https://schema.org/USNonprofitType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/USNonprofitType"/>
+    
+
+
+    <!-- https://schema.org/WearableMeasurementTypeEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/WearableMeasurementTypeEnumeration"/>
+    
+
+
+    <!-- https://schema.org/WearableSizeGroupEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/WearableSizeGroupEnumeration"/>
+    
+
+
+    <!-- https://schema.org/WearableSizeSystemEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/WearableSizeSystemEnumeration"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+

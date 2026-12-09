@@ -1,0 +1,677 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://schema.org/"
+     xml:base="https://schema.org/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:schema="https://schema.org/"
+     xmlns:dcterms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="https://schema.org/">
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-09-04</dcterms:modified>
+        <rdfs:label>Schema.org Vocabulary</rdfs:label>
+        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29.3</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- https://schema.org/name -->
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/name">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://schema.org/BroadcastEvent -->
+
+    <owl:Class rdf:about="https://schema.org/BroadcastEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/PublicationEvent"/>
+        <rdfs:comment xml:lang="en">An over the air or online broadcast event.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/BroadcastEvent"/>
+        <rdfs:label xml:lang="en">BroadcastEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/BusinessEvent -->
+
+    <owl:Class rdf:about="https://schema.org/BusinessEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">Event type: Business event.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/BusinessEvent"/>
+        <rdfs:label xml:lang="en">BusinessEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ChildrensEvent -->
+
+    <owl:Class rdf:about="https://schema.org/ChildrensEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">Event type: Children&apos;s event.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ChildrensEvent"/>
+        <rdfs:label xml:lang="en">ChildrensEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ComedyEvent -->
+
+    <owl:Class rdf:about="https://schema.org/ComedyEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">Event type: Comedy event.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ComedyEvent"/>
+        <rdfs:label xml:lang="en">ComedyEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CourseInstance -->
+
+    <owl:Class rdf:about="https://schema.org/CourseInstance">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">An instance of a &lt;a class=&quot;localLink&quot; href=&quot;/Course&quot;&gt;Course&lt;/a&gt; which is distinct from other instances because it is offered at a different time or location or through different media or modes of study or to a specific section of students.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/CourseInstance"/>
+        <rdfs:label xml:lang="en">CourseInstance</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DanceEvent -->
+
+    <owl:Class rdf:about="https://schema.org/DanceEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">Event type: A social dance.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DanceEvent"/>
+        <rdfs:label xml:lang="en">DanceEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DeliveryEvent -->
+
+    <owl:Class rdf:about="https://schema.org/DeliveryEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">An event involving the delivery of an item.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DeliveryEvent"/>
+        <rdfs:label xml:lang="en">DeliveryEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/EducationEvent -->
+
+    <owl:Class rdf:about="https://schema.org/EducationEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">Event type: Education event.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/EducationEvent"/>
+        <rdfs:label xml:lang="en">EducationEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Event -->
+
+    <owl:Class rdf:about="https://schema.org/Event">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Thing"/>
+        <rdfs:comment xml:lang="en">An event happening at a certain time and location, such as a concert, lecture, or festival. Ticketing information may be added via the &lt;a class=&quot;localLink&quot; href=&quot;/offers&quot;&gt;offers&lt;/a&gt; property. Repeated events may be structured as separate Event objects.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Event"/>
+        <rdfs:label xml:lang="en">Event</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ExhibitionEvent -->
+
+    <owl:Class rdf:about="https://schema.org/ExhibitionEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">Event type: Exhibition event, e.g. at a museum, library, archive, tradeshow, ...</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ExhibitionEvent"/>
+        <rdfs:label xml:lang="en">ExhibitionEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Festival -->
+
+    <owl:Class rdf:about="https://schema.org/Festival">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">Event type: Festival.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Festival"/>
+        <rdfs:label xml:lang="en">Festival</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/FoodEvent -->
+
+    <owl:Class rdf:about="https://schema.org/FoodEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">Event type: Food event.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/FoodEvent"/>
+        <rdfs:label xml:lang="en">FoodEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Hackathon -->
+
+    <owl:Class rdf:about="https://schema.org/Hackathon">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">A &lt;a href=&quot;https://en.wikipedia.org/wiki/Hackathon&quot;&gt;hackathon&lt;/a&gt; event.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/Hackathon"/>
+        <rdfs:label xml:lang="en">Hackathon</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/LiteraryEvent -->
+
+    <owl:Class rdf:about="https://schema.org/LiteraryEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">Event type: Literary event.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/LiteraryEvent"/>
+        <rdfs:label xml:lang="en">LiteraryEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MusicEvent -->
+
+    <owl:Class rdf:about="https://schema.org/MusicEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">Event type: Music event.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/MusicEvent"/>
+        <rdfs:label xml:lang="en">MusicEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/OnDemandEvent -->
+
+    <owl:Class rdf:about="https://schema.org/OnDemandEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/PublicationEvent"/>
+        <rdfs:comment xml:lang="en">A publication event, e.g. catch-up TV or radio podcast, during which a program is available on-demand.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/OnDemandEvent"/>
+        <rdfs:label xml:lang="en">OnDemandEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PublicationEvent -->
+
+    <owl:Class rdf:about="https://schema.org/PublicationEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">A PublicationEvent corresponds indifferently to the event of publication for a CreativeWork of any type, e.g. a broadcast event, an on-demand event, a book/journal publication via a variety of delivery media.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/PublicationEvent"/>
+        <rdfs:label xml:lang="en">PublicationEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SaleEvent -->
+
+    <owl:Class rdf:about="https://schema.org/SaleEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">Event type: Sales event.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/SaleEvent"/>
+        <rdfs:label xml:lang="en">SaleEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ScreeningEvent -->
+
+    <owl:Class rdf:about="https://schema.org/ScreeningEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">A screening of a movie or other video.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ScreeningEvent"/>
+        <rdfs:label xml:lang="en">ScreeningEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SocialEvent -->
+
+    <owl:Class rdf:about="https://schema.org/SocialEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">Event type: Social event.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/SocialEvent"/>
+        <rdfs:label xml:lang="en">SocialEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SportsEvent -->
+
+    <owl:Class rdf:about="https://schema.org/SportsEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">Event type: Sports event.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/SportsEvent"/>
+        <rdfs:label xml:lang="en">SportsEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TheaterEvent -->
+
+    <owl:Class rdf:about="https://schema.org/TheaterEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">Event type: Theater performance.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/TheaterEvent"/>
+        <rdfs:label xml:lang="en">TheaterEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Thing -->
+
+    <owl:Class rdf:about="https://schema.org/Thing">
+        <rdfs:comment xml:lang="en">The most generic type of item.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Thing"/>
+        <rdfs:label xml:lang="en">Thing</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/UserBlocks -->
+
+    <owl:Class rdf:about="https://schema.org/UserBlocks">
+        <rdfs:subClassOf rdf:resource="https://schema.org/UserInteraction"/>
+        <rdfs:comment xml:lang="en">UserInteraction and its subtypes is an old way of talking about users interacting with pages. It is generally better to use &lt;a class=&quot;localLink&quot; href=&quot;/Action&quot;&gt;Action&lt;/a&gt;-based vocabulary, alongside types such as &lt;a class=&quot;localLink&quot; href=&quot;/Comment&quot;&gt;Comment&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/UserBlocks"/>
+        <rdfs:label xml:lang="en">UserBlocks</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/UserCheckins -->
+
+    <owl:Class rdf:about="https://schema.org/UserCheckins">
+        <rdfs:subClassOf rdf:resource="https://schema.org/UserInteraction"/>
+        <rdfs:comment xml:lang="en">UserInteraction and its subtypes is an old way of talking about users interacting with pages. It is generally better to use &lt;a class=&quot;localLink&quot; href=&quot;/Action&quot;&gt;Action&lt;/a&gt;-based vocabulary, alongside types such as &lt;a class=&quot;localLink&quot; href=&quot;/Comment&quot;&gt;Comment&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/UserCheckins"/>
+        <rdfs:label xml:lang="en">UserCheckins</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/UserComments -->
+
+    <owl:Class rdf:about="https://schema.org/UserComments">
+        <rdfs:subClassOf rdf:resource="https://schema.org/UserInteraction"/>
+        <rdfs:comment xml:lang="en">UserInteraction and its subtypes is an old way of talking about users interacting with pages. It is generally better to use &lt;a class=&quot;localLink&quot; href=&quot;/Action&quot;&gt;Action&lt;/a&gt;-based vocabulary, alongside types such as &lt;a class=&quot;localLink&quot; href=&quot;/Comment&quot;&gt;Comment&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/UserComments"/>
+        <rdfs:label xml:lang="en">UserComments</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/UserDownloads -->
+
+    <owl:Class rdf:about="https://schema.org/UserDownloads">
+        <rdfs:subClassOf rdf:resource="https://schema.org/UserInteraction"/>
+        <rdfs:comment xml:lang="en">UserInteraction and its subtypes is an old way of talking about users interacting with pages. It is generally better to use &lt;a class=&quot;localLink&quot; href=&quot;/Action&quot;&gt;Action&lt;/a&gt;-based vocabulary, alongside types such as &lt;a class=&quot;localLink&quot; href=&quot;/Comment&quot;&gt;Comment&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/UserDownloads"/>
+        <rdfs:label xml:lang="en">UserDownloads</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/UserInteraction -->
+
+    <owl:Class rdf:about="https://schema.org/UserInteraction">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">UserInteraction and its subtypes is an old way of talking about users interacting with pages. It is generally better to use &lt;a class=&quot;localLink&quot; href=&quot;/Action&quot;&gt;Action&lt;/a&gt;-based vocabulary, alongside types such as &lt;a class=&quot;localLink&quot; href=&quot;/Comment&quot;&gt;Comment&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/UserInteraction"/>
+        <rdfs:label xml:lang="en">UserInteraction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/UserLikes -->
+
+    <owl:Class rdf:about="https://schema.org/UserLikes">
+        <rdfs:subClassOf rdf:resource="https://schema.org/UserInteraction"/>
+        <rdfs:comment xml:lang="en">UserInteraction and its subtypes is an old way of talking about users interacting with pages. It is generally better to use &lt;a class=&quot;localLink&quot; href=&quot;/Action&quot;&gt;Action&lt;/a&gt;-based vocabulary, alongside types such as &lt;a class=&quot;localLink&quot; href=&quot;/Comment&quot;&gt;Comment&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/UserLikes"/>
+        <rdfs:label xml:lang="en">UserLikes</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/UserPageVisits -->
+
+    <owl:Class rdf:about="https://schema.org/UserPageVisits">
+        <rdfs:subClassOf rdf:resource="https://schema.org/UserInteraction"/>
+        <rdfs:comment xml:lang="en">UserInteraction and its subtypes is an old way of talking about users interacting with pages. It is generally better to use &lt;a class=&quot;localLink&quot; href=&quot;/Action&quot;&gt;Action&lt;/a&gt;-based vocabulary, alongside types such as &lt;a class=&quot;localLink&quot; href=&quot;/Comment&quot;&gt;Comment&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/UserPageVisits"/>
+        <rdfs:label xml:lang="en">UserPageVisits</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/UserPlays -->
+
+    <owl:Class rdf:about="https://schema.org/UserPlays">
+        <rdfs:subClassOf rdf:resource="https://schema.org/UserInteraction"/>
+        <rdfs:comment xml:lang="en">UserInteraction and its subtypes is an old way of talking about users interacting with pages. It is generally better to use &lt;a class=&quot;localLink&quot; href=&quot;/Action&quot;&gt;Action&lt;/a&gt;-based vocabulary, alongside types such as &lt;a class=&quot;localLink&quot; href=&quot;/Comment&quot;&gt;Comment&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/UserPlays"/>
+        <rdfs:label xml:lang="en">UserPlays</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/UserPlusOnes -->
+
+    <owl:Class rdf:about="https://schema.org/UserPlusOnes">
+        <rdfs:subClassOf rdf:resource="https://schema.org/UserInteraction"/>
+        <rdfs:comment xml:lang="en">UserInteraction and its subtypes is an old way of talking about users interacting with pages. It is generally better to use &lt;a class=&quot;localLink&quot; href=&quot;/Action&quot;&gt;Action&lt;/a&gt;-based vocabulary, alongside types such as &lt;a class=&quot;localLink&quot; href=&quot;/Comment&quot;&gt;Comment&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/UserPlusOnes"/>
+        <rdfs:label xml:lang="en">UserPlusOnes</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/UserTweets -->
+
+    <owl:Class rdf:about="https://schema.org/UserTweets">
+        <rdfs:subClassOf rdf:resource="https://schema.org/UserInteraction"/>
+        <rdfs:comment xml:lang="en">UserInteraction and its subtypes is an old way of talking about users interacting with pages. It is generally better to use &lt;a class=&quot;localLink&quot; href=&quot;/Action&quot;&gt;Action&lt;/a&gt;-based vocabulary, alongside types such as &lt;a class=&quot;localLink&quot; href=&quot;/Comment&quot;&gt;Comment&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/UserTweets"/>
+        <rdfs:label xml:lang="en">UserTweets</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/VisualArtsEvent -->
+
+    <owl:Class rdf:about="https://schema.org/VisualArtsEvent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Event"/>
+        <rdfs:comment xml:lang="en">Event type: Visual arts event.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/VisualArtsEvent"/>
+        <rdfs:label xml:lang="en">VisualArtsEvent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://schema.org/ActionStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/ActionStatusType"/>
+    
+
+
+    <!-- https://schema.org/BedType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/BedType"/>
+    
+
+
+    <!-- https://schema.org/BodyMeasurementTypeEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/BodyMeasurementTypeEnumeration"/>
+    
+
+
+    <!-- https://schema.org/DriveWheelConfigurationValue -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DriveWheelConfigurationValue"/>
+    
+
+
+    <!-- https://schema.org/DrugCostCategory -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DrugCostCategory"/>
+    
+
+
+    <!-- https://schema.org/DrugPregnancyCategory -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DrugPregnancyCategory"/>
+    
+
+
+    <!-- https://schema.org/DrugPrescriptionStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DrugPrescriptionStatus"/>
+    
+
+
+    <!-- https://schema.org/EUEnergyEfficiencyEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/EUEnergyEfficiencyEnumeration"/>
+    
+
+
+    <!-- https://schema.org/EnergyStarEnergyEfficiencyEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/EnergyStarEnergyEfficiencyEnumeration"/>
+    
+
+
+    <!-- https://schema.org/EventStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/EventStatusType"/>
+    
+
+
+    <!-- https://schema.org/False -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/False">
+        <rdfs:comment xml:lang="en">The boolean value false.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/False"/>
+        <rdfs:label xml:lang="en">False</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://schema.org/GameServerStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/GameServerStatus"/>
+    
+
+
+    <!-- https://schema.org/IPTCDigitalSourceEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/IPTCDigitalSourceEnumeration"/>
+    
+
+
+    <!-- https://schema.org/InfectiousAgentClass -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/InfectiousAgentClass"/>
+    
+
+
+    <!-- https://schema.org/LegalForceStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/LegalForceStatus"/>
+    
+
+
+    <!-- https://schema.org/MedicalAudienceType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalAudienceType"/>
+    
+
+
+    <!-- https://schema.org/MedicalDevicePurpose -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalDevicePurpose"/>
+    
+
+
+    <!-- https://schema.org/MedicalEvidenceLevel -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalEvidenceLevel"/>
+    
+
+
+    <!-- https://schema.org/MedicalImagingTechnique -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalImagingTechnique"/>
+    
+
+
+    <!-- https://schema.org/MedicalObservationalStudyDesign -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalObservationalStudyDesign"/>
+    
+
+
+    <!-- https://schema.org/MedicalProcedureType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalProcedureType"/>
+    
+
+
+    <!-- https://schema.org/MedicalSpecialty -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalSpecialty"/>
+    
+
+
+    <!-- https://schema.org/MedicalStudyStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalStudyStatus"/>
+    
+
+
+    <!-- https://schema.org/MedicalTrialDesign -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalTrialDesign"/>
+    
+
+
+    <!-- https://schema.org/MedicineSystem -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicineSystem"/>
+    
+
+
+    <!-- https://schema.org/NLNonprofitType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/NLNonprofitType"/>
+    
+
+
+    <!-- https://schema.org/OrderStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/OrderStatus"/>
+    
+
+
+    <!-- https://schema.org/PaymentStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/PaymentStatusType"/>
+    
+
+
+    <!-- https://schema.org/PhysicalExam -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/PhysicalExam"/>
+    
+
+
+    <!-- https://schema.org/ReservationStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/ReservationStatusType"/>
+    
+
+
+    <!-- https://schema.org/SizeSpecification -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/SizeSpecification"/>
+    
+
+
+    <!-- https://schema.org/SteeringPositionValue -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/SteeringPositionValue"/>
+    
+
+
+    <!-- https://schema.org/True -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/True">
+        <rdfs:comment xml:lang="en">The boolean value true.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/True"/>
+        <rdfs:label xml:lang="en">True</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://schema.org/UKNonprofitType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/UKNonprofitType"/>
+    
+
+
+    <!-- https://schema.org/USNonprofitType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/USNonprofitType"/>
+    
+
+
+    <!-- https://schema.org/WearableMeasurementTypeEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/WearableMeasurementTypeEnumeration"/>
+    
+
+
+    <!-- https://schema.org/WearableSizeGroupEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/WearableSizeGroupEnumeration"/>
+    
+
+
+    <!-- https://schema.org/WearableSizeSystemEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/WearableSizeSystemEnumeration"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+

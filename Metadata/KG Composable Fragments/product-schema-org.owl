@@ -1,0 +1,426 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://schema.org/"
+     xml:base="https://schema.org/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:schema="https://schema.org/"
+     xmlns:dcterms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="https://schema.org/">
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-09-04</dcterms:modified>
+        <rdfs:label>Schema.org Vocabulary</rdfs:label>
+        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29.3</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- https://schema.org/name -->
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/name">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://schema.org/BusOrCoach -->
+
+    <owl:Class rdf:about="https://schema.org/BusOrCoach">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Vehicle"/>
+        <rdfs:comment xml:lang="en">A bus (also omnibus or autobus) is a road vehicle designed to carry passengers. Coaches are luxury buses, usually in service for long distance travel.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://auto.schema.org/BusOrCoach"/>
+        <rdfs:label xml:lang="en">BusOrCoach</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Car -->
+
+    <owl:Class rdf:about="https://schema.org/Car">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Vehicle"/>
+        <rdfs:comment xml:lang="en">A car is a wheeled, self-powered motor vehicle used for transportation.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Car"/>
+        <rdfs:label xml:lang="en">Car</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/IndividualProduct -->
+
+    <owl:Class rdf:about="https://schema.org/IndividualProduct">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Product"/>
+        <rdfs:comment xml:lang="en">A single, identifiable product instance (e.g. a laptop with a particular serial number).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/IndividualProduct"/>
+        <rdfs:label xml:lang="en">IndividualProduct</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Motorcycle -->
+
+    <owl:Class rdf:about="https://schema.org/Motorcycle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Vehicle"/>
+        <rdfs:comment xml:lang="en">A motorcycle or motorbike is a single-track, two-wheeled motor vehicle.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://auto.schema.org/Motorcycle"/>
+        <rdfs:label xml:lang="en">Motorcycle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MotorizedBicycle -->
+
+    <owl:Class rdf:about="https://schema.org/MotorizedBicycle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Vehicle"/>
+        <rdfs:comment xml:lang="en">A motorized bicycle is a bicycle with an attached motor used to power the vehicle, or to assist with pedaling.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://auto.schema.org/MotorizedBicycle"/>
+        <rdfs:label xml:lang="en">MotorizedBicycle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Product -->
+
+    <owl:Class rdf:about="https://schema.org/Product">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Thing"/>
+        <rdfs:comment xml:lang="en">Any offered product or service. For example: a pair of shoes; a concert ticket; the rental of a car; a haircut; or an episode of a TV show streamed online.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Product"/>
+        <rdfs:label xml:lang="en">Product</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ProductGroup -->
+
+    <owl:Class rdf:about="https://schema.org/ProductGroup">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Product"/>
+        <rdfs:comment xml:lang="en">A ProductGroup represents a group of &lt;a class=&quot;localLink&quot; href=&quot;/Product&quot;&gt;Product&lt;/a&gt;s that vary only in certain well-described ways, such as by &lt;a class=&quot;localLink&quot; href=&quot;/size&quot;&gt;size&lt;/a&gt;, &lt;a class=&quot;localLink&quot; href=&quot;/color&quot;&gt;color&lt;/a&gt;, &lt;a class=&quot;localLink&quot; href=&quot;/material&quot;&gt;material&lt;/a&gt; etc.&lt;br/&gt;&lt;br/&gt;
+
+While a ProductGroup itself is not directly offered for sale, the various varying products that it represents can be. The ProductGroup serves as a prototype or template, standing in for all of the products who have an &lt;a class=&quot;localLink&quot; href=&quot;/isVariantOf&quot;&gt;isVariantOf&lt;/a&gt; relationship to it. As such, properties (including additional types) can be applied to the ProductGroup to represent characteristics shared by each of the (possibly very many) variants. Properties that reference a ProductGroup are not included in this mechanism; neither are the following specific properties &lt;a class=&quot;localLink&quot; href=&quot;/variesBy&quot;&gt;variesBy&lt;/a&gt;, &lt;a class=&quot;localLink&quot; href=&quot;/hasVariant&quot;&gt;hasVariant&lt;/a&gt;, &lt;a class=&quot;localLink&quot; href=&quot;/url&quot;&gt;url&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/ProductGroup"/>
+        <rdfs:label xml:lang="en">ProductGroup</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ProductModel -->
+
+    <owl:Class rdf:about="https://schema.org/ProductModel">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Product"/>
+        <rdfs:comment xml:lang="en">A datasheet or vendor specification of a product (in the sense of a prototypical description).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ProductModel"/>
+        <rdfs:label xml:lang="en">ProductModel</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SomeProducts -->
+
+    <owl:Class rdf:about="https://schema.org/SomeProducts">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Product"/>
+        <rdfs:comment xml:lang="en">A placeholder for multiple similar products of the same kind.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/SomeProducts"/>
+        <rdfs:label xml:lang="en">SomeProducts</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Thing -->
+
+    <owl:Class rdf:about="https://schema.org/Thing">
+        <rdfs:comment xml:lang="en">The most generic type of item.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Thing"/>
+        <rdfs:label xml:lang="en">Thing</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Vehicle -->
+
+    <owl:Class rdf:about="https://schema.org/Vehicle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Product"/>
+        <rdfs:comment xml:lang="en">A vehicle is a device that is designed or used to transport people or cargo over land, water, air, or through space.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Vehicle"/>
+        <rdfs:label xml:lang="en">Vehicle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://schema.org/ActionStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/ActionStatusType"/>
+    
+
+
+    <!-- https://schema.org/BedType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/BedType"/>
+    
+
+
+    <!-- https://schema.org/BodyMeasurementTypeEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/BodyMeasurementTypeEnumeration"/>
+    
+
+
+    <!-- https://schema.org/DriveWheelConfigurationValue -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DriveWheelConfigurationValue"/>
+    
+
+
+    <!-- https://schema.org/DrugCostCategory -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DrugCostCategory"/>
+    
+
+
+    <!-- https://schema.org/DrugPregnancyCategory -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DrugPregnancyCategory"/>
+    
+
+
+    <!-- https://schema.org/DrugPrescriptionStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DrugPrescriptionStatus"/>
+    
+
+
+    <!-- https://schema.org/EUEnergyEfficiencyEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/EUEnergyEfficiencyEnumeration"/>
+    
+
+
+    <!-- https://schema.org/EnergyStarEnergyEfficiencyEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/EnergyStarEnergyEfficiencyEnumeration"/>
+    
+
+
+    <!-- https://schema.org/EventStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/EventStatusType"/>
+    
+
+
+    <!-- https://schema.org/False -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/False">
+        <rdfs:comment xml:lang="en">The boolean value false.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/False"/>
+        <rdfs:label xml:lang="en">False</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://schema.org/GameServerStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/GameServerStatus"/>
+    
+
+
+    <!-- https://schema.org/IPTCDigitalSourceEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/IPTCDigitalSourceEnumeration"/>
+    
+
+
+    <!-- https://schema.org/InfectiousAgentClass -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/InfectiousAgentClass"/>
+    
+
+
+    <!-- https://schema.org/LegalForceStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/LegalForceStatus"/>
+    
+
+
+    <!-- https://schema.org/MedicalAudienceType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalAudienceType"/>
+    
+
+
+    <!-- https://schema.org/MedicalDevicePurpose -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalDevicePurpose"/>
+    
+
+
+    <!-- https://schema.org/MedicalEvidenceLevel -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalEvidenceLevel"/>
+    
+
+
+    <!-- https://schema.org/MedicalImagingTechnique -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalImagingTechnique"/>
+    
+
+
+    <!-- https://schema.org/MedicalObservationalStudyDesign -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalObservationalStudyDesign"/>
+    
+
+
+    <!-- https://schema.org/MedicalProcedureType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalProcedureType"/>
+    
+
+
+    <!-- https://schema.org/MedicalSpecialty -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalSpecialty"/>
+    
+
+
+    <!-- https://schema.org/MedicalStudyStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalStudyStatus"/>
+    
+
+
+    <!-- https://schema.org/MedicalTrialDesign -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalTrialDesign"/>
+    
+
+
+    <!-- https://schema.org/MedicineSystem -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicineSystem"/>
+    
+
+
+    <!-- https://schema.org/NLNonprofitType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/NLNonprofitType"/>
+    
+
+
+    <!-- https://schema.org/OrderStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/OrderStatus"/>
+    
+
+
+    <!-- https://schema.org/PaymentStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/PaymentStatusType"/>
+    
+
+
+    <!-- https://schema.org/PhysicalExam -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/PhysicalExam"/>
+    
+
+
+    <!-- https://schema.org/ReservationStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/ReservationStatusType"/>
+    
+
+
+    <!-- https://schema.org/SizeSpecification -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/SizeSpecification"/>
+    
+
+
+    <!-- https://schema.org/SteeringPositionValue -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/SteeringPositionValue"/>
+    
+
+
+    <!-- https://schema.org/True -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/True">
+        <rdfs:comment xml:lang="en">The boolean value true.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/True"/>
+        <rdfs:label xml:lang="en">True</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://schema.org/UKNonprofitType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/UKNonprofitType"/>
+    
+
+
+    <!-- https://schema.org/USNonprofitType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/USNonprofitType"/>
+    
+
+
+    <!-- https://schema.org/WearableMeasurementTypeEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/WearableMeasurementTypeEnumeration"/>
+    
+
+
+    <!-- https://schema.org/WearableSizeGroupEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/WearableSizeGroupEnumeration"/>
+    
+
+
+    <!-- https://schema.org/WearableSizeSystemEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/WearableSizeSystemEnumeration"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+

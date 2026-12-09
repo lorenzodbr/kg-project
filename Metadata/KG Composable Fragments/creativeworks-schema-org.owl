@@ -1,0 +1,2108 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://schema.org/"
+     xml:base="https://schema.org/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:schema="https://schema.org/"
+     xmlns:dcterms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="https://schema.org/">
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-09-04</dcterms:modified>
+        <rdfs:label>Schema.org Vocabulary</rdfs:label>
+        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29.3</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- https://schema.org/name -->
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/name">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://schema.org/APIReference -->
+
+    <owl:Class rdf:about="https://schema.org/APIReference">
+        <rdfs:subClassOf rdf:resource="https://schema.org/TechArticle"/>
+        <rdfs:comment xml:lang="en">Reference documentation for application programming interfaces (APIs).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/APIReference"/>
+        <rdfs:label xml:lang="en">APIReference</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AboutPage -->
+
+    <owl:Class rdf:about="https://schema.org/AboutPage">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPage"/>
+        <rdfs:comment xml:lang="en">Web page type: About page.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/AboutPage"/>
+        <rdfs:label xml:lang="en">AboutPage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AdvertiserContentArticle -->
+
+    <owl:Class rdf:about="https://schema.org/AdvertiserContentArticle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Article"/>
+        <rdfs:comment xml:lang="en">An &lt;a class=&quot;localLink&quot; href=&quot;/Article&quot;&gt;Article&lt;/a&gt; that an external entity has paid to place or to produce to its specifications. Includes &lt;a href=&quot;https://en.wikipedia.org/wiki/Advertorial&quot;&gt;advertorials&lt;/a&gt;, sponsored content, native advertising and other paid content.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/AdvertiserContentArticle"/>
+        <rdfs:label xml:lang="en">AdvertiserContentArticle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AmpStory -->
+
+    <owl:Class rdf:about="https://schema.org/AmpStory">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:subClassOf rdf:resource="https://schema.org/MediaObject"/>
+        <rdfs:comment xml:lang="en">A creative work with a visual storytelling format intended to be viewed online, particularly on mobile devices.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/AmpStory"/>
+        <rdfs:label xml:lang="en">AmpStory</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AnalysisNewsArticle -->
+
+    <owl:Class rdf:about="https://schema.org/AnalysisNewsArticle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/NewsArticle"/>
+        <rdfs:comment xml:lang="en">An AnalysisNewsArticle is a &lt;a class=&quot;localLink&quot; href=&quot;/NewsArticle&quot;&gt;NewsArticle&lt;/a&gt; that, while based on factual reporting, incorporates the expertise of the author/producer, offering interpretations and conclusions.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/AnalysisNewsArticle"/>
+        <rdfs:label xml:lang="en">AnalysisNewsArticle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Answer -->
+
+    <owl:Class rdf:about="https://schema.org/Answer">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Comment"/>
+        <rdfs:comment xml:lang="en">An answer offered to a question; perhaps correct, perhaps opinionated or wrong.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Answer"/>
+        <rdfs:label xml:lang="en">Answer</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ArchiveComponent -->
+
+    <owl:Class rdf:about="https://schema.org/ArchiveComponent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">An intangible type to be applied to any archive content, carrying with it a set of properties required to describe archival items and collections.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/ArchiveComponent"/>
+        <rdfs:label xml:lang="en">ArchiveComponent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Article -->
+
+    <owl:Class rdf:about="https://schema.org/Article">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">An article, such as a news article or piece of investigative report. Newspapers and magazines have articles of many different types and this is intended to cover them all.&lt;br/&gt;&lt;br/&gt;
+
+See also &lt;a href=&quot;https://blog.schema.org/2014/09/02/schema-org-support-for-bibliographic-relationships-and-periodicals/&quot;&gt;blog post&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Article"/>
+        <rdfs:label xml:lang="en">Article</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AskPublicNewsArticle -->
+
+    <owl:Class rdf:about="https://schema.org/AskPublicNewsArticle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/NewsArticle"/>
+        <rdfs:comment xml:lang="en">A &lt;a class=&quot;localLink&quot; href=&quot;/NewsArticle&quot;&gt;NewsArticle&lt;/a&gt; expressing an open call by a &lt;a class=&quot;localLink&quot; href=&quot;/NewsMediaOrganization&quot;&gt;NewsMediaOrganization&lt;/a&gt; asking the public for input, insights, clarifications, anecdotes, documentation, etc., on an issue, for reporting purposes.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/AskPublicNewsArticle"/>
+        <rdfs:label xml:lang="en">AskPublicNewsArticle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Atlas -->
+
+    <owl:Class rdf:about="https://schema.org/Atlas">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A collection or bound volume of maps, charts, plates or tables, physical or in media form illustrating any subject.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://bib.schema.org/Atlas"/>
+        <rdfs:label xml:lang="en">Atlas</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AudioObject -->
+
+    <owl:Class rdf:about="https://schema.org/AudioObject">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MediaObject"/>
+        <rdfs:comment xml:lang="en">An audio file.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/AudioObject"/>
+        <rdfs:label xml:lang="en">AudioObject</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AudioObjectSnapshot -->
+
+    <owl:Class rdf:about="https://schema.org/AudioObjectSnapshot">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AudioObject"/>
+        <rdfs:comment xml:lang="en">A specific and exact (byte-for-byte) version of an &lt;a class=&quot;localLink&quot; href=&quot;/AudioObject&quot;&gt;AudioObject&lt;/a&gt;. Two byte-for-byte identical files, for the purposes of this type, considered identical. If they have different embedded metadata the files will differ. Different external facts about the files, e.g. creator or dateCreated that aren&apos;t represented in their actual content, do not affect this notion of identity.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/AudioObjectSnapshot"/>
+        <rdfs:label xml:lang="en">AudioObjectSnapshot</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Audiobook -->
+
+    <owl:Class rdf:about="https://schema.org/Audiobook">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AudioObject"/>
+        <rdfs:subClassOf rdf:resource="https://schema.org/Book"/>
+        <rdfs:comment xml:lang="en">An audiobook.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://bib.schema.org/Audiobook"/>
+        <rdfs:label xml:lang="en">Audiobook</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/BackgroundNewsArticle -->
+
+    <owl:Class rdf:about="https://schema.org/BackgroundNewsArticle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/NewsArticle"/>
+        <rdfs:comment xml:lang="en">A &lt;a class=&quot;localLink&quot; href=&quot;/NewsArticle&quot;&gt;NewsArticle&lt;/a&gt; providing historical context, definition and detail on a specific topic (aka &quot;explainer&quot; or &quot;backgrounder&quot;). For example, an in-depth article or frequently-asked-questions (&lt;a href=&quot;https://en.wikipedia.org/wiki/FAQ&quot;&gt;FAQ&lt;/a&gt;) document on topics such as Climate Change or the European Union. Other kinds of background material from a non-news setting are often described using &lt;a class=&quot;localLink&quot; href=&quot;/Book&quot;&gt;Book&lt;/a&gt; or &lt;a class=&quot;localLink&quot; href=&quot;/Article&quot;&gt;Article&lt;/a&gt;, in particular &lt;a class=&quot;localLink&quot; href=&quot;/ScholarlyArticle&quot;&gt;ScholarlyArticle&lt;/a&gt;. See also &lt;a class=&quot;localLink&quot; href=&quot;/NewsArticle&quot;&gt;NewsArticle&lt;/a&gt; for related vocabulary from a learning/education perspective.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/BackgroundNewsArticle"/>
+        <rdfs:label xml:lang="en">BackgroundNewsArticle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Barcode -->
+
+    <owl:Class rdf:about="https://schema.org/Barcode">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ImageObject"/>
+        <rdfs:comment xml:lang="en">An image of a visual machine-readable code such as a barcode or QR code.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Barcode"/>
+        <rdfs:label xml:lang="en">Barcode</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Blog -->
+
+    <owl:Class rdf:about="https://schema.org/Blog">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A &lt;a href=&quot;https://en.wikipedia.org/wiki/Blog&quot;&gt;blog&lt;/a&gt;, sometimes known as a &quot;weblog&quot;. Note that the individual posts (&lt;a class=&quot;localLink&quot; href=&quot;/BlogPosting&quot;&gt;BlogPosting&lt;/a&gt;s) in a &lt;a class=&quot;localLink&quot; href=&quot;/Blog&quot;&gt;Blog&lt;/a&gt; are often colloquially referred to by the same term.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Blog"/>
+        <rdfs:label xml:lang="en">Blog</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/BlogPosting -->
+
+    <owl:Class rdf:about="https://schema.org/BlogPosting">
+        <rdfs:subClassOf rdf:resource="https://schema.org/SocialMediaPosting"/>
+        <rdfs:comment xml:lang="en">A blog post.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/BlogPosting"/>
+        <rdfs:label xml:lang="en">BlogPosting</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Book -->
+
+    <owl:Class rdf:about="https://schema.org/Book">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A book.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Book"/>
+        <rdfs:label xml:lang="en">Book</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CategoryCodeSet -->
+
+    <owl:Class rdf:about="https://schema.org/CategoryCodeSet">
+        <rdfs:subClassOf rdf:resource="https://schema.org/DefinedTermSet"/>
+        <rdfs:comment xml:lang="en">A set of Category Code values.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/CategoryCodeSet"/>
+        <rdfs:label xml:lang="en">CategoryCodeSet</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Certification -->
+
+    <owl:Class rdf:about="https://schema.org/Certification">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A Certification is an official and authoritative statement about a subject, for example a product, service, person, or organization. A certification is typically issued by an indendent certification body, for example a professional organization or government. It formally attests certain characteristics about the subject, for example Organizations can be ISO certified, Food products can be certified Organic or Vegan, a Person can be a certified professional, a Place can be certified for food processing. There are certifications for many domains: regulatory, organizational, recycling, food, efficiency, educational, ecological, etc. A certification is a form of credential, as are accreditations and licenses. Mapped from the &lt;a href=&quot;https://www.gs1.org/voc/CertificationDetails&quot;&gt;gs1:CertificationDetails&lt;/a&gt; class in the GS1 Web Vocabulary.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/Certification"/>
+        <rdfs:label xml:lang="en">Certification</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Chapter -->
+
+    <owl:Class rdf:about="https://schema.org/Chapter">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">One of the sections into which a book is divided. A chapter usually has a section number or a name.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://bib.schema.org/Chapter"/>
+        <rdfs:label xml:lang="en">Chapter</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CheckoutPage -->
+
+    <owl:Class rdf:about="https://schema.org/CheckoutPage">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPage"/>
+        <rdfs:comment xml:lang="en">Web page type: Checkout page.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/CheckoutPage"/>
+        <rdfs:label xml:lang="en">CheckoutPage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Claim -->
+
+    <owl:Class rdf:about="https://schema.org/Claim">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A &lt;a class=&quot;localLink&quot; href=&quot;/Claim&quot;&gt;Claim&lt;/a&gt; in Schema.org represents a specific, factually-oriented claim that could be the &lt;a class=&quot;localLink&quot; href=&quot;/itemReviewed&quot;&gt;itemReviewed&lt;/a&gt; in a &lt;a class=&quot;localLink&quot; href=&quot;/ClaimReview&quot;&gt;ClaimReview&lt;/a&gt;. The content of a claim can be summarized with the &lt;a class=&quot;localLink&quot; href=&quot;/text&quot;&gt;text&lt;/a&gt; property. Variations on well known claims can have their common identity indicated via &lt;a class=&quot;localLink&quot; href=&quot;/sameAs&quot;&gt;sameAs&lt;/a&gt; links, and summarized with a &lt;a class=&quot;localLink&quot; href=&quot;/name&quot;&gt;name&lt;/a&gt;. Ideally, a &lt;a class=&quot;localLink&quot; href=&quot;/Claim&quot;&gt;Claim&lt;/a&gt; description includes enough contextual information to minimize the risk of ambiguity or inclarity. In practice, many claims are better understood in the context in which they appear or the interpretations provided by claim reviews.&lt;br/&gt;&lt;br/&gt;
+
+Beyond &lt;a class=&quot;localLink&quot; href=&quot;/ClaimReview&quot;&gt;ClaimReview&lt;/a&gt;, the Claim type can be associated with related creative works - for example a &lt;a class=&quot;localLink&quot; href=&quot;/ScholarlyArticle&quot;&gt;ScholarlyArticle&lt;/a&gt; or &lt;a class=&quot;localLink&quot; href=&quot;/Question&quot;&gt;Question&lt;/a&gt; might be &lt;a class=&quot;localLink&quot; href=&quot;/about&quot;&gt;about&lt;/a&gt; some &lt;a class=&quot;localLink&quot; href=&quot;/Claim&quot;&gt;Claim&lt;/a&gt;.&lt;br/&gt;&lt;br/&gt;
+
+At this time, Schema.org does not define any types of relationship between claims. This is a natural area for future exploration.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/Claim"/>
+        <rdfs:label xml:lang="en">Claim</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ClaimReview -->
+
+    <owl:Class rdf:about="https://schema.org/ClaimReview">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Review"/>
+        <rdfs:comment xml:lang="en">A fact-checking review of claims made (or reported) in some creative work (referenced via itemReviewed).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ClaimReview"/>
+        <rdfs:label xml:lang="en">ClaimReview</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Clip -->
+
+    <owl:Class rdf:about="https://schema.org/Clip">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A short TV or radio program or a segment/part of a program.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Clip"/>
+        <rdfs:label xml:lang="en">Clip</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Code -->
+
+    <owl:Class rdf:about="https://schema.org/Code">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">Computer programming source code. Example: Full (compile ready) solutions, code snippet samples, scripts, templates.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Code"/>
+        <rdfs:label xml:lang="en">Code</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Collection -->
+
+    <owl:Class rdf:about="https://schema.org/Collection">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A collection of items, e.g. creative works or products.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://bib.schema.org/Collection"/>
+        <rdfs:label xml:lang="en">Collection</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CollectionPage -->
+
+    <owl:Class rdf:about="https://schema.org/CollectionPage">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPage"/>
+        <rdfs:comment xml:lang="en">Web page type: Collection page.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/CollectionPage"/>
+        <rdfs:label xml:lang="en">CollectionPage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ComicCoverArt -->
+
+    <owl:Class rdf:about="https://schema.org/ComicCoverArt">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ComicStory"/>
+        <rdfs:subClassOf rdf:resource="https://schema.org/CoverArt"/>
+        <rdfs:comment xml:lang="en">The artwork on the cover of a comic.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://bib.schema.org/ComicCoverArt"/>
+        <rdfs:label xml:lang="en">ComicCoverArt</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ComicIssue -->
+
+    <owl:Class rdf:about="https://schema.org/ComicIssue">
+        <rdfs:subClassOf rdf:resource="https://schema.org/PublicationIssue"/>
+        <rdfs:comment xml:lang="en">Individual comic issues are serially published as
+        part of a larger series. For the sake of consistency, even one-shot issues
+        belong to a series comprised of a single issue. All comic issues can be
+        uniquely identified by: the combination of the name and volume number of the
+        series to which the issue belongs; the issue number; and the variant
+        description of the issue (if any).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://bib.schema.org/ComicIssue"/>
+        <rdfs:label xml:lang="en">ComicIssue</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ComicStory -->
+
+    <owl:Class rdf:about="https://schema.org/ComicStory">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">The term &quot;story&quot; is any indivisible, re-printable
+        unit of a comic, including the interior stories, covers, and backmatter. Most
+        comics have at least two stories: a cover (ComicCoverArt) and an interior story.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://bib.schema.org/ComicStory"/>
+        <rdfs:label xml:lang="en">ComicStory</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Comment -->
+
+    <owl:Class rdf:about="https://schema.org/Comment">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A comment on an item - for example, a comment on a blog post. The comment&apos;s content is expressed via the &lt;a class=&quot;localLink&quot; href=&quot;/text&quot;&gt;text&lt;/a&gt; property, and its topic via &lt;a class=&quot;localLink&quot; href=&quot;/about&quot;&gt;about&lt;/a&gt;, properties shared with all CreativeWorks.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Comment"/>
+        <rdfs:label xml:lang="en">Comment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CompleteDataFeed -->
+
+    <owl:Class rdf:about="https://schema.org/CompleteDataFeed">
+        <rdfs:subClassOf rdf:resource="https://schema.org/DataFeed"/>
+        <rdfs:comment xml:lang="en">A &lt;a class=&quot;localLink&quot; href=&quot;/CompleteDataFeed&quot;&gt;CompleteDataFeed&lt;/a&gt; is a &lt;a class=&quot;localLink&quot; href=&quot;/DataFeed&quot;&gt;DataFeed&lt;/a&gt; whose standard representation includes content for every item currently in the feed.&lt;br/&gt;&lt;br/&gt;
+
+This is the equivalent of Atom&apos;s element as defined in Feed Paging and Archiving &lt;a href=&quot;https://tools.ietf.org/html/rfc5005&quot;&gt;RFC 5005&lt;/a&gt;, for example (and as defined for Atom), when using data from a feed that represents a collection of items that varies over time (e.g. &quot;Top Twenty Records&quot;) there is no need to have newer entries mixed in alongside older, obsolete entries. By marking this feed as a CompleteDataFeed, old entries can be safely discarded when the feed is refreshed, since we can assume the feed has provided descriptions for all current items.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/CompleteDataFeed"/>
+        <rdfs:label xml:lang="en">CompleteDataFeed</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ContactPage -->
+
+    <owl:Class rdf:about="https://schema.org/ContactPage">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPage"/>
+        <rdfs:comment xml:lang="en">Web page type: Contact page.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ContactPage"/>
+        <rdfs:label xml:lang="en">ContactPage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Conversation -->
+
+    <owl:Class rdf:about="https://schema.org/Conversation">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">One or more messages between organizations or people on a particular topic. Individual messages can be linked to the conversation with isPartOf or hasPart properties.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Conversation"/>
+        <rdfs:label xml:lang="en">Conversation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CorrectionComment -->
+
+    <owl:Class rdf:about="https://schema.org/CorrectionComment">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Comment"/>
+        <rdfs:comment xml:lang="en">A &lt;a class=&quot;localLink&quot; href=&quot;/comment&quot;&gt;comment&lt;/a&gt; that corrects &lt;a class=&quot;localLink&quot; href=&quot;/CreativeWork&quot;&gt;CreativeWork&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/CorrectionComment"/>
+        <rdfs:label xml:lang="en">CorrectionComment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Course -->
+
+    <owl:Class rdf:about="https://schema.org/Course">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:subClassOf rdf:resource="https://schema.org/LearningResource"/>
+        <rdfs:comment xml:lang="en">A description of an educational course which may be offered as distinct instances which take place at different times or take place at different locations, or be offered through different media or modes of study. An educational course is a sequence of one or more educational events and/or creative works which aims to build knowledge, competence or ability of learners.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Course"/>
+        <rdfs:label xml:lang="en">Course</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CoverArt -->
+
+    <owl:Class rdf:about="https://schema.org/CoverArt">
+        <rdfs:subClassOf rdf:resource="https://schema.org/VisualArtwork"/>
+        <rdfs:comment xml:lang="en">The artwork on the outer surface of a CreativeWork.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://bib.schema.org/CoverArt"/>
+        <rdfs:label xml:lang="en">CoverArt</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CreativeWork -->
+
+    <owl:Class rdf:about="https://schema.org/CreativeWork">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Thing"/>
+        <rdfs:comment xml:lang="en">The most generic kind of creative work, including books, movies, photographs, software programs, etc.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:label xml:lang="en">CreativeWork</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CreativeWorkSeason -->
+
+    <owl:Class rdf:about="https://schema.org/CreativeWorkSeason">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A media season, e.g. TV, radio, video game etc.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/CreativeWorkSeason"/>
+        <rdfs:label xml:lang="en">CreativeWorkSeason</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CriticReview -->
+
+    <owl:Class rdf:about="https://schema.org/CriticReview">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Review"/>
+        <rdfs:comment xml:lang="en">A &lt;a class=&quot;localLink&quot; href=&quot;/CriticReview&quot;&gt;CriticReview&lt;/a&gt; is a more specialized form of Review written or published by a source that is recognized for its reviewing activities. These can include online columns, travel and food guides, TV and radio shows, blogs and other independent Web sites. &lt;a class=&quot;localLink&quot; href=&quot;/CriticReview&quot;&gt;CriticReview&lt;/a&gt;s are typically more in-depth and professionally written. For simpler, casually written user/visitor/viewer/customer reviews, it is more appropriate to use the &lt;a class=&quot;localLink&quot; href=&quot;/UserReview&quot;&gt;UserReview&lt;/a&gt; type. Review aggregator sites such as Metacritic already separate out the site&apos;s user reviews from selected critic reviews that originate from third-party sources.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/CriticReview"/>
+        <rdfs:label xml:lang="en">CriticReview</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DataCatalog -->
+
+    <owl:Class rdf:about="https://schema.org/DataCatalog">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A collection of datasets.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DataCatalog"/>
+        <rdfs:label xml:lang="en">DataCatalog</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DataDownload -->
+
+    <owl:Class rdf:about="https://schema.org/DataDownload">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MediaObject"/>
+        <rdfs:comment xml:lang="en">All or part of a &lt;a class=&quot;localLink&quot; href=&quot;/Dataset&quot;&gt;Dataset&lt;/a&gt; in downloadable form.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DataDownload"/>
+        <rdfs:label xml:lang="en">DataDownload</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DataFeed -->
+
+    <owl:Class rdf:about="https://schema.org/DataFeed">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Dataset"/>
+        <rdfs:comment xml:lang="en">A single feed providing structured information about one or more entities or topics.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DataFeed"/>
+        <rdfs:label xml:lang="en">DataFeed</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Dataset -->
+
+    <owl:Class rdf:about="https://schema.org/Dataset">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A body of structured information describing some topic(s) of interest.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Dataset"/>
+        <rdfs:label xml:lang="en">Dataset</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DefinedTermSet -->
+
+    <owl:Class rdf:about="https://schema.org/DefinedTermSet">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A set of defined terms, for example a set of categories or a classification scheme, a glossary, dictionary or enumeration.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/DefinedTermSet"/>
+        <rdfs:label xml:lang="en">DefinedTermSet</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DigitalDocument -->
+
+    <owl:Class rdf:about="https://schema.org/DigitalDocument">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">An electronic file or document.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DigitalDocument"/>
+        <rdfs:label xml:lang="en">DigitalDocument</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/DiscussionForumPosting -->
+
+    <owl:Class rdf:about="https://schema.org/DiscussionForumPosting">
+        <rdfs:subClassOf rdf:resource="https://schema.org/SocialMediaPosting"/>
+        <rdfs:comment xml:lang="en">A posting to a discussion forum.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/DiscussionForumPosting"/>
+        <rdfs:label xml:lang="en">DiscussionForumPosting</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Drawing -->
+
+    <owl:Class rdf:about="https://schema.org/Drawing">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A picture or diagram made with a pencil, pen, or crayon rather than paint.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/Drawing"/>
+        <rdfs:label xml:lang="en">Drawing</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/EducationalOccupationalCredential -->
+
+    <owl:Class rdf:about="https://schema.org/EducationalOccupationalCredential">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">An educational or occupational credential. A diploma, academic degree, certification, qualification, badge, etc., that may be awarded to a person or other entity that meets the requirements defined by the credentialer.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/EducationalOccupationalCredential"/>
+        <rdfs:label xml:lang="en">EducationalOccupationalCredential</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/EmailMessage -->
+
+    <owl:Class rdf:about="https://schema.org/EmailMessage">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Message"/>
+        <rdfs:comment xml:lang="en">An email message.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/EmailMessage"/>
+        <rdfs:label xml:lang="en">EmailMessage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/EmployerReview -->
+
+    <owl:Class rdf:about="https://schema.org/EmployerReview">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Review"/>
+        <rdfs:comment xml:lang="en">An &lt;a class=&quot;localLink&quot; href=&quot;/EmployerReview&quot;&gt;EmployerReview&lt;/a&gt; is a review of an &lt;a class=&quot;localLink&quot; href=&quot;/Organization&quot;&gt;Organization&lt;/a&gt; regarding its role as an employer, written by a current or former employee of that organization.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/EmployerReview"/>
+        <rdfs:label xml:lang="en">EmployerReview</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Episode -->
+
+    <owl:Class rdf:about="https://schema.org/Episode">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A media episode (e.g. TV, radio, video game) which can be part of a series or season.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Episode"/>
+        <rdfs:label xml:lang="en">Episode</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/FAQPage -->
+
+    <owl:Class rdf:about="https://schema.org/FAQPage">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPage"/>
+        <rdfs:comment xml:lang="en">A &lt;a class=&quot;localLink&quot; href=&quot;/FAQPage&quot;&gt;FAQPage&lt;/a&gt; is a &lt;a class=&quot;localLink&quot; href=&quot;/WebPage&quot;&gt;WebPage&lt;/a&gt; presenting one or more &quot;&lt;a href=&quot;https://en.wikipedia.org/wiki/FAQ&quot;&gt;Frequently asked questions&lt;/a&gt;&quot; (see also &lt;a class=&quot;localLink&quot; href=&quot;/QAPage&quot;&gt;QAPage&lt;/a&gt;).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/FAQPage"/>
+        <rdfs:label xml:lang="en">FAQPage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Game -->
+
+    <owl:Class rdf:about="https://schema.org/Game">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">The Game type represents things which are games. These are typically rule-governed recreational activities, e.g. role-playing games in which players assume the role of characters in a fictional setting.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Game"/>
+        <rdfs:label xml:lang="en">Game</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Guide -->
+
+    <owl:Class rdf:about="https://schema.org/Guide">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">&lt;a class=&quot;localLink&quot; href=&quot;/Guide&quot;&gt;Guide&lt;/a&gt; is a page or article that recommends specific products or services, or aspects of a thing for a user to consider. A &lt;a class=&quot;localLink&quot; href=&quot;/Guide&quot;&gt;Guide&lt;/a&gt; may represent a Buying Guide and detail aspects of products or services for a user to consider. A &lt;a class=&quot;localLink&quot; href=&quot;/Guide&quot;&gt;Guide&lt;/a&gt; may represent a Product Guide and recommend specific products or services. A &lt;a class=&quot;localLink&quot; href=&quot;/Guide&quot;&gt;Guide&lt;/a&gt; may represent a Ranked List and recommend specific products or services with ranking.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/Guide"/>
+        <rdfs:label xml:lang="en">Guide</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/HealthTopicContent -->
+
+    <owl:Class rdf:about="https://schema.org/HealthTopicContent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebContent"/>
+        <rdfs:comment xml:lang="en">&lt;a class=&quot;localLink&quot; href=&quot;/HealthTopicContent&quot;&gt;HealthTopicContent&lt;/a&gt; is &lt;a class=&quot;localLink&quot; href=&quot;/WebContent&quot;&gt;WebContent&lt;/a&gt; that is about some aspect of a health topic, e.g. a condition, its symptoms or treatments. Such content may be comprised of several parts or sections and use different types of media. Multiple instances of &lt;a class=&quot;localLink&quot; href=&quot;/WebContent&quot;&gt;WebContent&lt;/a&gt; (and hence &lt;a class=&quot;localLink&quot; href=&quot;/HealthTopicContent&quot;&gt;HealthTopicContent&lt;/a&gt;) can be related using &lt;a class=&quot;localLink&quot; href=&quot;/hasPart&quot;&gt;hasPart&lt;/a&gt; / &lt;a class=&quot;localLink&quot; href=&quot;/isPartOf&quot;&gt;isPartOf&lt;/a&gt; where there is some kind of content hierarchy, and their content described with &lt;a class=&quot;localLink&quot; href=&quot;/about&quot;&gt;about&lt;/a&gt; and &lt;a class=&quot;localLink&quot; href=&quot;/mentions&quot;&gt;mentions&lt;/a&gt; e.g. building upon the existing &lt;a class=&quot;localLink&quot; href=&quot;/MedicalCondition&quot;&gt;MedicalCondition&lt;/a&gt; vocabulary.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/HealthTopicContent"/>
+        <rdfs:label xml:lang="en">HealthTopicContent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/HowTo -->
+
+    <owl:Class rdf:about="https://schema.org/HowTo">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">Instructions that explain how to achieve a result by performing a sequence of steps.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/HowTo"/>
+        <rdfs:label xml:lang="en">HowTo</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/HyperToc -->
+
+    <owl:Class rdf:about="https://schema.org/HyperToc">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A HyperToc represents a hypertext table of contents for complex media objects, such as &lt;a class=&quot;localLink&quot; href=&quot;/VideoObject&quot;&gt;VideoObject&lt;/a&gt;, &lt;a class=&quot;localLink&quot; href=&quot;/AudioObject&quot;&gt;AudioObject&lt;/a&gt;. Items in the table of contents are indicated using the &lt;a class=&quot;localLink&quot; href=&quot;/tocEntry&quot;&gt;tocEntry&lt;/a&gt; property, and typed &lt;a class=&quot;localLink&quot; href=&quot;/HyperTocEntry&quot;&gt;HyperTocEntry&lt;/a&gt;. For cases where the same larger work is split into multiple files, &lt;a class=&quot;localLink&quot; href=&quot;/associatedMedia&quot;&gt;associatedMedia&lt;/a&gt; can be used on individual &lt;a class=&quot;localLink&quot; href=&quot;/HyperTocEntry&quot;&gt;HyperTocEntry&lt;/a&gt; items.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/HyperToc"/>
+        <rdfs:label xml:lang="en">HyperToc</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/HyperTocEntry -->
+
+    <owl:Class rdf:about="https://schema.org/HyperTocEntry">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A HyperToEntry is an item within a &lt;a class=&quot;localLink&quot; href=&quot;/HyperToc&quot;&gt;HyperToc&lt;/a&gt;, which represents a hypertext table of contents for complex media objects, such as &lt;a class=&quot;localLink&quot; href=&quot;/VideoObject&quot;&gt;VideoObject&lt;/a&gt;, &lt;a class=&quot;localLink&quot; href=&quot;/AudioObject&quot;&gt;AudioObject&lt;/a&gt;. The media object itself is indicated using &lt;a class=&quot;localLink&quot; href=&quot;/associatedMedia&quot;&gt;associatedMedia&lt;/a&gt;. Each section of interest within that content can be described with a &lt;a class=&quot;localLink&quot; href=&quot;/HyperTocEntry&quot;&gt;HyperTocEntry&lt;/a&gt;, with associated &lt;a class=&quot;localLink&quot; href=&quot;/startOffset&quot;&gt;startOffset&lt;/a&gt; and &lt;a class=&quot;localLink&quot; href=&quot;/endOffset&quot;&gt;endOffset&lt;/a&gt;. When several entries are all from the same file, &lt;a class=&quot;localLink&quot; href=&quot;/associatedMedia&quot;&gt;associatedMedia&lt;/a&gt; is used on the overarching &lt;a class=&quot;localLink&quot; href=&quot;/HyperTocEntry&quot;&gt;HyperTocEntry&lt;/a&gt;; if the content has been split into multiple files, they can be referenced using &lt;a class=&quot;localLink&quot; href=&quot;/associatedMedia&quot;&gt;associatedMedia&lt;/a&gt; on each &lt;a class=&quot;localLink&quot; href=&quot;/HyperTocEntry&quot;&gt;HyperTocEntry&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/HyperTocEntry"/>
+        <rdfs:label xml:lang="en">HyperTocEntry</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ImageGallery -->
+
+    <owl:Class rdf:about="https://schema.org/ImageGallery">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MediaGallery"/>
+        <rdfs:comment xml:lang="en">Web page type: Image gallery page.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ImageGallery"/>
+        <rdfs:label xml:lang="en">ImageGallery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ImageObject -->
+
+    <owl:Class rdf:about="https://schema.org/ImageObject">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MediaObject"/>
+        <rdfs:comment xml:lang="en">An image file.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ImageObject"/>
+        <rdfs:label xml:lang="en">ImageObject</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ImageObjectSnapshot -->
+
+    <owl:Class rdf:about="https://schema.org/ImageObjectSnapshot">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ImageObject"/>
+        <rdfs:comment xml:lang="en">A specific and exact (byte-for-byte) version of an &lt;a class=&quot;localLink&quot; href=&quot;/ImageObject&quot;&gt;ImageObject&lt;/a&gt;. Two byte-for-byte identical files, for the purposes of this type, considered identical. If they have different embedded metadata (e.g. XMP, EXIF) the files will differ. Different external facts about the files, e.g. creator or dateCreated that aren&apos;t represented in their actual content, do not affect this notion of identity.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/ImageObjectSnapshot"/>
+        <rdfs:label xml:lang="en">ImageObjectSnapshot</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ItemPage -->
+
+    <owl:Class rdf:about="https://schema.org/ItemPage">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPage"/>
+        <rdfs:comment xml:lang="en">A page devoted to a single item, such as a particular product or hotel.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ItemPage"/>
+        <rdfs:label xml:lang="en">ItemPage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/LearningResource -->
+
+    <owl:Class rdf:about="https://schema.org/LearningResource">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">The LearningResource type can be used to indicate &lt;a class=&quot;localLink&quot; href=&quot;/CreativeWork&quot;&gt;CreativeWork&lt;/a&gt;s (whether physical or digital) that have a particular and explicit orientation towards learning, education, skill acquisition, and other educational purposes.&lt;br/&gt;&lt;br/&gt;
+
+&lt;a class=&quot;localLink&quot; href=&quot;/LearningResource&quot;&gt;LearningResource&lt;/a&gt; is expected to be used as an addition to a primary type such as &lt;a class=&quot;localLink&quot; href=&quot;/Book&quot;&gt;Book&lt;/a&gt;, &lt;a class=&quot;localLink&quot; href=&quot;/VideoObject&quot;&gt;VideoObject&lt;/a&gt;, &lt;a class=&quot;localLink&quot; href=&quot;/Product&quot;&gt;Product&lt;/a&gt; etc.&lt;br/&gt;&lt;br/&gt;
+
+&lt;a class=&quot;localLink&quot; href=&quot;/EducationEvent&quot;&gt;EducationEvent&lt;/a&gt; serves a similar purpose for event-like things (e.g. a &lt;a class=&quot;localLink&quot; href=&quot;/Trip&quot;&gt;Trip&lt;/a&gt;). A &lt;a class=&quot;localLink&quot; href=&quot;/LearningResource&quot;&gt;LearningResource&lt;/a&gt; may be created as a result of an &lt;a class=&quot;localLink&quot; href=&quot;/EducationEvent&quot;&gt;EducationEvent&lt;/a&gt;, for example by recording one.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/LearningResource"/>
+        <rdfs:label xml:lang="en">LearningResource</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Legislation -->
+
+    <owl:Class rdf:about="https://schema.org/Legislation">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A legal document such as an act, decree, bill, etc. (enforceable or not) or a component of a legal act (like an article).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/Legislation"/>
+        <rdfs:label xml:lang="en">Legislation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/LegislationObject -->
+
+    <owl:Class rdf:about="https://schema.org/LegislationObject">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Legislation"/>
+        <rdfs:subClassOf rdf:resource="https://schema.org/MediaObject"/>
+        <rdfs:comment xml:lang="en">A specific object or file containing a Legislation. Note that the same Legislation can be published in multiple files. For example, a digitally signed PDF, a plain PDF and an HTML version.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/LegislationObject"/>
+        <rdfs:label xml:lang="en">LegislationObject</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/LiveBlogPosting -->
+
+    <owl:Class rdf:about="https://schema.org/LiveBlogPosting">
+        <rdfs:subClassOf rdf:resource="https://schema.org/BlogPosting"/>
+        <rdfs:comment xml:lang="en">A &lt;a class=&quot;localLink&quot; href=&quot;/LiveBlogPosting&quot;&gt;LiveBlogPosting&lt;/a&gt; is a &lt;a class=&quot;localLink&quot; href=&quot;/BlogPosting&quot;&gt;BlogPosting&lt;/a&gt; intended to provide a rolling textual coverage of an ongoing event through continuous updates.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/LiveBlogPosting"/>
+        <rdfs:label xml:lang="en">LiveBlogPosting</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Manuscript -->
+
+    <owl:Class rdf:about="https://schema.org/Manuscript">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A book, document, or piece of music written by hand rather than typed or printed.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/Manuscript"/>
+        <rdfs:label xml:lang="en">Manuscript</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Map -->
+
+    <owl:Class rdf:about="https://schema.org/Map">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A map.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Map"/>
+        <rdfs:label xml:lang="en">Map</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MathSolver -->
+
+    <owl:Class rdf:about="https://schema.org/MathSolver">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A math solver which is capable of solving a subset of mathematical problems.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/MathSolver"/>
+        <rdfs:label xml:lang="en">MathSolver</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MediaGallery -->
+
+    <owl:Class rdf:about="https://schema.org/MediaGallery">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CollectionPage"/>
+        <rdfs:comment xml:lang="en">Web page type: Media gallery page. A mixed-media page that can contain media such as images, videos, and other multimedia.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/MediaGallery"/>
+        <rdfs:label xml:lang="en">MediaGallery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MediaObject -->
+
+    <owl:Class rdf:about="https://schema.org/MediaObject">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A media object, such as an image, video, audio, or text object embedded in a web page or a downloadable dataset i.e. DataDownload. Note that a creative work may have many media objects associated with it on the same web page. For example, a page about a single song (MusicRecording) may have a music video (VideoObject), and a high and low bandwidth audio stream (2 AudioObject&apos;s).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/MediaObject"/>
+        <rdfs:label xml:lang="en">MediaObject</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MediaReview -->
+
+    <owl:Class rdf:about="https://schema.org/MediaReview">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Review"/>
+        <rdfs:comment xml:lang="en">A &lt;a class=&quot;localLink&quot; href=&quot;/MediaReview&quot;&gt;MediaReview&lt;/a&gt; is a more specialized form of Review dedicated to the evaluation of media content online, typically in the context of fact-checking and misinformation.
+    For more general reviews of media in the broader sense, use &lt;a class=&quot;localLink&quot; href=&quot;/UserReview&quot;&gt;UserReview&lt;/a&gt;, &lt;a class=&quot;localLink&quot; href=&quot;/CriticReview&quot;&gt;CriticReview&lt;/a&gt; or other &lt;a class=&quot;localLink&quot; href=&quot;/Review&quot;&gt;Review&lt;/a&gt; types. This definition is
+    a work in progress. While the &lt;a class=&quot;localLink&quot; href=&quot;/MediaManipulationRatingEnumeration&quot;&gt;MediaManipulationRatingEnumeration&lt;/a&gt; list reflects significant community review amongst fact-checkers and others working
+    to combat misinformation, the specific structures for representing media objects, their versions and publication context, are still evolving. Similarly, best practices for the relationship between &lt;a class=&quot;localLink&quot; href=&quot;/MediaReview&quot;&gt;MediaReview&lt;/a&gt; and &lt;a class=&quot;localLink&quot; href=&quot;/ClaimReview&quot;&gt;ClaimReview&lt;/a&gt; markup have not yet been finalized.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/MediaReview"/>
+        <rdfs:label xml:lang="en">MediaReview</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MediaReviewItem -->
+
+    <owl:Class rdf:about="https://schema.org/MediaReviewItem">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">Represents an item or group of closely related items treated as a unit for the sake of evaluation in a &lt;a class=&quot;localLink&quot; href=&quot;/MediaReview&quot;&gt;MediaReview&lt;/a&gt;. Authorship etc. apply to the items rather than to the curation/grouping or reviewing party.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/MediaReviewItem"/>
+        <rdfs:label xml:lang="en">MediaReviewItem</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalScholarlyArticle -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalScholarlyArticle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/ScholarlyArticle"/>
+        <rdfs:comment xml:lang="en">A scholarly article in the medical domain.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalScholarlyArticle"/>
+        <rdfs:label xml:lang="en">MedicalScholarlyArticle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MedicalWebPage -->
+
+    <owl:Class rdf:about="https://schema.org/MedicalWebPage">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPage"/>
+        <rdfs:comment xml:lang="en">A web page that provides medical information.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://health-lifesci.schema.org/MedicalWebPage"/>
+        <rdfs:label xml:lang="en">MedicalWebPage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Menu -->
+
+    <owl:Class rdf:about="https://schema.org/Menu">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A structured representation of food or drink items available from a FoodEstablishment.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Menu"/>
+        <rdfs:label xml:lang="en">Menu</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MenuSection -->
+
+    <owl:Class rdf:about="https://schema.org/MenuSection">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A sub-grouping of food or drink items in a menu. E.g. courses (such as &apos;Dinner&apos;, &apos;Breakfast&apos;, etc.), specific type of dishes (such as &apos;Meat&apos;, &apos;Vegan&apos;, &apos;Drinks&apos;, etc.), or some other classification made by the menu provider.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/MenuSection"/>
+        <rdfs:label xml:lang="en">MenuSection</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Message -->
+
+    <owl:Class rdf:about="https://schema.org/Message">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A single message from a sender to one or more organizations or people.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Message"/>
+        <rdfs:label xml:lang="en">Message</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MobileApplication -->
+
+    <owl:Class rdf:about="https://schema.org/MobileApplication">
+        <rdfs:subClassOf rdf:resource="https://schema.org/SoftwareApplication"/>
+        <rdfs:comment xml:lang="en">A software application designed specifically to work well on a mobile device such as a telephone.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/MobileApplication"/>
+        <rdfs:label xml:lang="en">MobileApplication</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Movie -->
+
+    <owl:Class rdf:about="https://schema.org/Movie">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A movie.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Movie"/>
+        <rdfs:label xml:lang="en">Movie</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MovieClip -->
+
+    <owl:Class rdf:about="https://schema.org/MovieClip">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Clip"/>
+        <rdfs:comment xml:lang="en">A short segment/part of a movie.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/MovieClip"/>
+        <rdfs:label xml:lang="en">MovieClip</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MusicAlbum -->
+
+    <owl:Class rdf:about="https://schema.org/MusicAlbum">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MusicPlaylist"/>
+        <rdfs:comment xml:lang="en">A collection of music tracks.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/MusicAlbum"/>
+        <rdfs:label xml:lang="en">MusicAlbum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MusicComposition -->
+
+    <owl:Class rdf:about="https://schema.org/MusicComposition">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A musical composition.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/MusicComposition"/>
+        <rdfs:label xml:lang="en">MusicComposition</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MusicPlaylist -->
+
+    <owl:Class rdf:about="https://schema.org/MusicPlaylist">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A collection of music tracks in playlist form.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/MusicPlaylist"/>
+        <rdfs:label xml:lang="en">MusicPlaylist</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MusicRecording -->
+
+    <owl:Class rdf:about="https://schema.org/MusicRecording">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A music recording (track), usually a single song.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/MusicRecording"/>
+        <rdfs:label xml:lang="en">MusicRecording</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MusicRelease -->
+
+    <owl:Class rdf:about="https://schema.org/MusicRelease">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MusicPlaylist"/>
+        <rdfs:comment xml:lang="en">A MusicRelease is a specific release of a music album.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/MusicRelease"/>
+        <rdfs:label xml:lang="en">MusicRelease</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/MusicVideoObject -->
+
+    <owl:Class rdf:about="https://schema.org/MusicVideoObject">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MediaObject"/>
+        <rdfs:comment xml:lang="en">A music video file.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/MusicVideoObject"/>
+        <rdfs:label xml:lang="en">MusicVideoObject</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/NewsArticle -->
+
+    <owl:Class rdf:about="https://schema.org/NewsArticle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Article"/>
+        <rdfs:comment xml:lang="en">A NewsArticle is an article whose content reports news, or provides background context and supporting materials for understanding the news.&lt;br/&gt;&lt;br/&gt;
+
+A more detailed overview of &lt;a href=&quot;/docs/news.html&quot;&gt;schema.org News markup&lt;/a&gt; is also available.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/NewsArticle"/>
+        <rdfs:label xml:lang="en">NewsArticle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/NoteDigitalDocument -->
+
+    <owl:Class rdf:about="https://schema.org/NoteDigitalDocument">
+        <rdfs:subClassOf rdf:resource="https://schema.org/DigitalDocument"/>
+        <rdfs:comment xml:lang="en">A file containing a note, primarily for the author.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/NoteDigitalDocument"/>
+        <rdfs:label xml:lang="en">NoteDigitalDocument</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/OpinionNewsArticle -->
+
+    <owl:Class rdf:about="https://schema.org/OpinionNewsArticle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/NewsArticle"/>
+        <rdfs:comment xml:lang="en">An &lt;a class=&quot;localLink&quot; href=&quot;/OpinionNewsArticle&quot;&gt;OpinionNewsArticle&lt;/a&gt; is a &lt;a class=&quot;localLink&quot; href=&quot;/NewsArticle&quot;&gt;NewsArticle&lt;/a&gt; that primarily expresses opinions rather than journalistic reporting of news and events. For example, a &lt;a class=&quot;localLink&quot; href=&quot;/NewsArticle&quot;&gt;NewsArticle&lt;/a&gt; consisting of a column or &lt;a class=&quot;localLink&quot; href=&quot;/Blog&quot;&gt;Blog&lt;/a&gt;/&lt;a class=&quot;localLink&quot; href=&quot;/BlogPosting&quot;&gt;BlogPosting&lt;/a&gt; entry in the Opinions section of a news publication.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/OpinionNewsArticle"/>
+        <rdfs:label xml:lang="en">OpinionNewsArticle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Painting -->
+
+    <owl:Class rdf:about="https://schema.org/Painting">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A painting.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Painting"/>
+        <rdfs:label xml:lang="en">Painting</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Photograph -->
+
+    <owl:Class rdf:about="https://schema.org/Photograph">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A photograph.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Photograph"/>
+        <rdfs:label xml:lang="en">Photograph</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Play -->
+
+    <owl:Class rdf:about="https://schema.org/Play">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A play is a form of literature, usually consisting of dialogue between characters, intended for theatrical performance rather than just reading. Note: A performance of a Play would be a &lt;a class=&quot;localLink&quot; href=&quot;/TheaterEvent&quot;&gt;TheaterEvent&lt;/a&gt; or &lt;a class=&quot;localLink&quot; href=&quot;/BroadcastEvent&quot;&gt;BroadcastEvent&lt;/a&gt; - the &lt;em&gt;Play&lt;/em&gt; being the &lt;a class=&quot;localLink&quot; href=&quot;/workPerformed&quot;&gt;workPerformed&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/Play"/>
+        <rdfs:label xml:lang="en">Play</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PodcastEpisode -->
+
+    <owl:Class rdf:about="https://schema.org/PodcastEpisode">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Episode"/>
+        <rdfs:comment xml:lang="en">A single episode of a podcast series.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/PodcastEpisode"/>
+        <rdfs:label xml:lang="en">PodcastEpisode</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PodcastSeason -->
+
+    <owl:Class rdf:about="https://schema.org/PodcastSeason">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWorkSeason"/>
+        <rdfs:comment xml:lang="en">A single season of a podcast. Many podcasts do not break down into separate seasons. In that case, PodcastSeries should be used.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/PodcastSeason"/>
+        <rdfs:label xml:lang="en">PodcastSeason</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Poster -->
+
+    <owl:Class rdf:about="https://schema.org/Poster">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A large, usually printed placard, bill, or announcement, often illustrated, that is posted to advertise or publicize something.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/Poster"/>
+        <rdfs:label xml:lang="en">Poster</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PresentationDigitalDocument -->
+
+    <owl:Class rdf:about="https://schema.org/PresentationDigitalDocument">
+        <rdfs:subClassOf rdf:resource="https://schema.org/DigitalDocument"/>
+        <rdfs:comment xml:lang="en">A file containing slides or used for a presentation.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/PresentationDigitalDocument"/>
+        <rdfs:label xml:lang="en">PresentationDigitalDocument</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ProfilePage -->
+
+    <owl:Class rdf:about="https://schema.org/ProfilePage">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPage"/>
+        <rdfs:comment xml:lang="en">Web page type: Profile page.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ProfilePage"/>
+        <rdfs:label xml:lang="en">ProfilePage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PublicationIssue -->
+
+    <owl:Class rdf:about="https://schema.org/PublicationIssue">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A part of a successively published publication such as a periodical or publication volume, often numbered, usually containing a grouping of works such as articles.&lt;br/&gt;&lt;br/&gt;
+
+See also &lt;a href=&quot;https://blog-schema.org/2014/09/02/schema-org-support-for-bibliographic-relationships-and-periodicals/&quot;&gt;blog post&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/PublicationIssue"/>
+        <rdfs:label xml:lang="en">PublicationIssue</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/PublicationVolume -->
+
+    <owl:Class rdf:about="https://schema.org/PublicationVolume">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A part of a successively published publication such as a periodical or multi-volume work, often numbered. It may represent a time span, such as a year.&lt;br/&gt;&lt;br/&gt;
+
+See also &lt;a href=&quot;https://blog-schema.org/2014/09/02/schema-org-support-for-bibliographic-relationships-and-periodicals/&quot;&gt;blog post&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/PublicationVolume"/>
+        <rdfs:label xml:lang="en">PublicationVolume</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/QAPage -->
+
+    <owl:Class rdf:about="https://schema.org/QAPage">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPage"/>
+        <rdfs:comment xml:lang="en">A QAPage is a WebPage focussed on a specific Question and its Answer(s), e.g. in a question answering site or documenting Frequently Asked Questions (FAQs).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/QAPage"/>
+        <rdfs:label xml:lang="en">QAPage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Question -->
+
+    <owl:Class rdf:about="https://schema.org/Question">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Comment"/>
+        <rdfs:comment xml:lang="en">A specific question - e.g. from a user seeking answers online, or collected in a Frequently Asked Questions (FAQ) document.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Question"/>
+        <rdfs:label xml:lang="en">Question</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Quiz -->
+
+    <owl:Class rdf:about="https://schema.org/Quiz">
+        <rdfs:subClassOf rdf:resource="https://schema.org/LearningResource"/>
+        <rdfs:comment xml:lang="en">Quiz: A test of knowledge, skills and abilities.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/Quiz"/>
+        <rdfs:label xml:lang="en">Quiz</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Quotation -->
+
+    <owl:Class rdf:about="https://schema.org/Quotation">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A quotation. Often but not necessarily from some written work, attributable to a real world author and - if associated with a fictional character - to any fictional Person. Use &lt;a class=&quot;localLink&quot; href=&quot;/isBasedOn&quot;&gt;isBasedOn&lt;/a&gt; to link to source/origin. The &lt;a class=&quot;localLink&quot; href=&quot;/recordedIn&quot;&gt;recordedIn&lt;/a&gt; property can be used to reference a Quotation from an &lt;a class=&quot;localLink&quot; href=&quot;/Event&quot;&gt;Event&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/Quotation"/>
+        <rdfs:label xml:lang="en">Quotation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/RadioClip -->
+
+    <owl:Class rdf:about="https://schema.org/RadioClip">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Clip"/>
+        <rdfs:comment xml:lang="en">A short radio program or a segment/part of a radio program.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/RadioClip"/>
+        <rdfs:label xml:lang="en">RadioClip</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/RadioEpisode -->
+
+    <owl:Class rdf:about="https://schema.org/RadioEpisode">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Episode"/>
+        <rdfs:comment xml:lang="en">A radio episode which can be part of a series or season.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/RadioEpisode"/>
+        <rdfs:label xml:lang="en">RadioEpisode</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/RadioSeason -->
+
+    <owl:Class rdf:about="https://schema.org/RadioSeason">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWorkSeason"/>
+        <rdfs:comment xml:lang="en">Season dedicated to radio broadcast and associated online delivery.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/RadioSeason"/>
+        <rdfs:label xml:lang="en">RadioSeason</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/RealEstateListing -->
+
+    <owl:Class rdf:about="https://schema.org/RealEstateListing">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPage"/>
+        <rdfs:comment xml:lang="en">A &lt;a class=&quot;localLink&quot; href=&quot;/RealEstateListing&quot;&gt;RealEstateListing&lt;/a&gt; is a listing that describes one or more real-estate &lt;a class=&quot;localLink&quot; href=&quot;/Offer&quot;&gt;Offer&lt;/a&gt;s (whose &lt;a class=&quot;localLink&quot; href=&quot;/businessFunction&quot;&gt;businessFunction&lt;/a&gt; is typically to lease out, or to sell).
+  The &lt;a class=&quot;localLink&quot; href=&quot;/RealEstateListing&quot;&gt;RealEstateListing&lt;/a&gt; type itself represents the overall listing, as manifested in some &lt;a class=&quot;localLink&quot; href=&quot;/WebPage&quot;&gt;WebPage&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/RealEstateListing"/>
+        <rdfs:label xml:lang="en">RealEstateListing</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Recipe -->
+
+    <owl:Class rdf:about="https://schema.org/Recipe">
+        <rdfs:subClassOf rdf:resource="https://schema.org/HowTo"/>
+        <rdfs:comment xml:lang="en">A recipe. For dietary restrictions covered by the recipe, a few common restrictions are enumerated via &lt;a class=&quot;localLink&quot; href=&quot;/suitableForDiet&quot;&gt;suitableForDiet&lt;/a&gt;. The &lt;a class=&quot;localLink&quot; href=&quot;/keywords&quot;&gt;keywords&lt;/a&gt; property can also be used to add more detail.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Recipe"/>
+        <rdfs:label xml:lang="en">Recipe</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Recommendation -->
+
+    <owl:Class rdf:about="https://schema.org/Recommendation">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Review"/>
+        <rdfs:comment xml:lang="en">&lt;a class=&quot;localLink&quot; href=&quot;/Recommendation&quot;&gt;Recommendation&lt;/a&gt; is a type of &lt;a class=&quot;localLink&quot; href=&quot;/Review&quot;&gt;Review&lt;/a&gt; that suggests or proposes something as the best option or best course of action. Recommendations may be for products or services, or other concrete things, as in the case of a ranked list or product guide. A &lt;a class=&quot;localLink&quot; href=&quot;/Guide&quot;&gt;Guide&lt;/a&gt; may list multiple recommendations for different categories. For example, in a &lt;a class=&quot;localLink&quot; href=&quot;/Guide&quot;&gt;Guide&lt;/a&gt; about which TVs to buy, the author may have several &lt;a class=&quot;localLink&quot; href=&quot;/Recommendation&quot;&gt;Recommendation&lt;/a&gt;s.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/Recommendation"/>
+        <rdfs:label xml:lang="en">Recommendation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Report -->
+
+    <owl:Class rdf:about="https://schema.org/Report">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Article"/>
+        <rdfs:comment xml:lang="en">A Report generated by governmental or non-governmental organization.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Report"/>
+        <rdfs:label xml:lang="en">Report</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ReportageNewsArticle -->
+
+    <owl:Class rdf:about="https://schema.org/ReportageNewsArticle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/NewsArticle"/>
+        <rdfs:comment xml:lang="en">The &lt;a class=&quot;localLink&quot; href=&quot;/ReportageNewsArticle&quot;&gt;ReportageNewsArticle&lt;/a&gt; type is a subtype of &lt;a class=&quot;localLink&quot; href=&quot;/NewsArticle&quot;&gt;NewsArticle&lt;/a&gt; representing
+ news articles which are the result of journalistic news reporting conventions.&lt;br/&gt;&lt;br/&gt;
+
+In practice many news publishers produce a wide variety of article types, many of which might be considered a &lt;a class=&quot;localLink&quot; href=&quot;/NewsArticle&quot;&gt;NewsArticle&lt;/a&gt; but not a &lt;a class=&quot;localLink&quot; href=&quot;/ReportageNewsArticle&quot;&gt;ReportageNewsArticle&lt;/a&gt;. For example, opinion pieces, reviews, analysis, sponsored or satirical articles, or articles that combine several of these elements.&lt;br/&gt;&lt;br/&gt;
+
+The &lt;a class=&quot;localLink&quot; href=&quot;/ReportageNewsArticle&quot;&gt;ReportageNewsArticle&lt;/a&gt; type is based on a stricter ideal for &quot;news&quot; as a work of journalism, with articles based on factual information either observed or verified by the author, or reported and verified from knowledgeable sources.  This often includes perspectives from multiple viewpoints on a particular issue (distinguishing news reports from public relations or propaganda).  News reports in the &lt;a class=&quot;localLink&quot; href=&quot;/ReportageNewsArticle&quot;&gt;ReportageNewsArticle&lt;/a&gt; sense de-emphasize the opinion of the author, with commentary and value judgements typically expressed elsewhere.&lt;br/&gt;&lt;br/&gt;
+
+A &lt;a class=&quot;localLink&quot; href=&quot;/ReportageNewsArticle&quot;&gt;ReportageNewsArticle&lt;/a&gt; which goes deeper into analysis can also be marked with an additional type of &lt;a class=&quot;localLink&quot; href=&quot;/AnalysisNewsArticle&quot;&gt;AnalysisNewsArticle&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/ReportageNewsArticle"/>
+        <rdfs:label xml:lang="en">ReportageNewsArticle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Review -->
+
+    <owl:Class rdf:about="https://schema.org/Review">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A review of an item - for example, of a restaurant, movie, or store.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Review"/>
+        <rdfs:label xml:lang="en">Review</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ReviewNewsArticle -->
+
+    <owl:Class rdf:about="https://schema.org/ReviewNewsArticle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CriticReview"/>
+        <rdfs:subClassOf rdf:resource="https://schema.org/NewsArticle"/>
+        <rdfs:comment xml:lang="en">A &lt;a class=&quot;localLink&quot; href=&quot;/NewsArticle&quot;&gt;NewsArticle&lt;/a&gt; and &lt;a class=&quot;localLink&quot; href=&quot;/CriticReview&quot;&gt;CriticReview&lt;/a&gt; providing a professional critic&apos;s assessment of a service, product, performance, or artistic or literary work.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/ReviewNewsArticle"/>
+        <rdfs:label xml:lang="en">ReviewNewsArticle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SatiricalArticle -->
+
+    <owl:Class rdf:about="https://schema.org/SatiricalArticle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Article"/>
+        <rdfs:comment xml:lang="en">An &lt;a class=&quot;localLink&quot; href=&quot;/Article&quot;&gt;Article&lt;/a&gt; whose content is primarily &lt;a href=&quot;https://en.wikipedia.org/wiki/Satire&quot;&gt;[satirical]&lt;/a&gt; in nature, i.e. unlikely to be literally true. A satirical article is sometimes but not necessarily also a &lt;a class=&quot;localLink&quot; href=&quot;/NewsArticle&quot;&gt;NewsArticle&lt;/a&gt;. &lt;a class=&quot;localLink&quot; href=&quot;/ScholarlyArticle&quot;&gt;ScholarlyArticle&lt;/a&gt;s are also sometimes satirized.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/SatiricalArticle"/>
+        <rdfs:label xml:lang="en">SatiricalArticle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ScholarlyArticle -->
+
+    <owl:Class rdf:about="https://schema.org/ScholarlyArticle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Article"/>
+        <rdfs:comment xml:lang="en">A scholarly article.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/ScholarlyArticle"/>
+        <rdfs:label xml:lang="en">ScholarlyArticle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Sculpture -->
+
+    <owl:Class rdf:about="https://schema.org/Sculpture">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A piece of sculpture.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Sculpture"/>
+        <rdfs:label xml:lang="en">Sculpture</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SearchResultsPage -->
+
+    <owl:Class rdf:about="https://schema.org/SearchResultsPage">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPage"/>
+        <rdfs:comment xml:lang="en">Web page type: Search results page.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/SearchResultsPage"/>
+        <rdfs:label xml:lang="en">SearchResultsPage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Season -->
+
+    <owl:Class rdf:about="https://schema.org/Season">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A media season, e.g. TV, radio, video game etc.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Season"/>
+        <rdfs:label xml:lang="en">Season</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SheetMusic -->
+
+    <owl:Class rdf:about="https://schema.org/SheetMusic">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">Printed music, as opposed to performed or recorded music.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/SheetMusic"/>
+        <rdfs:label xml:lang="en">SheetMusic</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ShortStory -->
+
+    <owl:Class rdf:about="https://schema.org/ShortStory">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">Short story or tale. A brief work of literature, usually written in narrative prose.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/ShortStory"/>
+        <rdfs:label xml:lang="en">ShortStory</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SiteNavigationElement -->
+
+    <owl:Class rdf:about="https://schema.org/SiteNavigationElement">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPageElement"/>
+        <rdfs:comment xml:lang="en">A navigation element of the page.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/SiteNavigationElement"/>
+        <rdfs:label xml:lang="en">SiteNavigationElement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SocialMediaPosting -->
+
+    <owl:Class rdf:about="https://schema.org/SocialMediaPosting">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Article"/>
+        <rdfs:comment xml:lang="en">A post to a social media platform, including blog posts, tweets, Facebook posts, etc.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/SocialMediaPosting"/>
+        <rdfs:label xml:lang="en">SocialMediaPosting</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SoftwareApplication -->
+
+    <owl:Class rdf:about="https://schema.org/SoftwareApplication">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A software application.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/SoftwareApplication"/>
+        <rdfs:label xml:lang="en">SoftwareApplication</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SoftwareSourceCode -->
+
+    <owl:Class rdf:about="https://schema.org/SoftwareSourceCode">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">Computer programming source code. Example: Full (compile ready) solutions, code snippet samples, scripts, templates.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/SoftwareSourceCode"/>
+        <rdfs:label xml:lang="en">SoftwareSourceCode</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SpecialAnnouncement -->
+
+    <owl:Class rdf:about="https://schema.org/SpecialAnnouncement">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A SpecialAnnouncement combines a simple date-stamped textual information update
+      with contextualized Web links and other structured data.  It represents an information update made by a
+      locally-oriented organization, for example schools, pharmacies, healthcare providers,  community groups, police,
+      local government.&lt;br/&gt;&lt;br/&gt;
+
+For work in progress guidelines on Coronavirus-related markup see &lt;a href=&quot;https://docs.google.com/document/d/14ikaGCKxo50rRM7nvKSlbUpjyIk2WMQd3IkB1lItlrM/edit#&quot;&gt;this doc&lt;/a&gt;.&lt;br/&gt;&lt;br/&gt;
+
+The motivating scenario for SpecialAnnouncement is the &lt;a href=&quot;https://en.wikipedia.org/wiki/2019%E2%80%9320_coronavirus_pandemic&quot;&gt;Coronavirus pandemic&lt;/a&gt;, and the initial vocabulary is oriented to this urgent situation. Schema.org
+expect to improve the markup iteratively as it is deployed and as feedback emerges from use. In addition to our
+usual &lt;a href=&quot;https://github.com/schemaorg/schemaorg/issues/2490&quot;&gt;Github entry&lt;/a&gt;, feedback comments can also be provided in &lt;a href=&quot;https://docs.google.com/document/d/1fpdFFxk8s87CWwACs53SGkYv3aafSxz_DTtOQxMrBJQ/edit#&quot;&gt;this document&lt;/a&gt;.&lt;br/&gt;&lt;br/&gt;
+
+While this schema is designed to communicate urgent crisis-related information, it is not the same as an emergency warning technology like &lt;a href=&quot;https://en.wikipedia.org/wiki/Common_Alerting_Protocol&quot;&gt;CAP&lt;/a&gt;, although there may be overlaps. The intent is to cover
+the kinds of everyday practical information being posted to existing websites during an emergency situation.&lt;br/&gt;&lt;br/&gt;
+
+Several kinds of information can be provided:&lt;br/&gt;&lt;br/&gt;
+
+We encourage the provision of &quot;name&quot;, &quot;text&quot;, &quot;datePosted&quot;, &quot;expires&quot; (if appropriate), &quot;category&quot; and
+&quot;url&quot; as a simple baseline. It is important to provide a value for &quot;category&quot; where possible, most ideally as a well known
+URL from Wikipedia or Wikidata. In the case of the 2019-2020 Coronavirus pandemic, this should be &quot;https://en.wikipedia.org/w/index.php?title=2019-20_coronavirus_pandemic&quot; or &quot;https://www.wikidata.org/wiki/Q81068910&quot;.&lt;br/&gt;&lt;br/&gt;
+
+For many of the possible properties, values can either be simple links or an inline description, depending on whether a summary is available. For a link, provide just the URL of the appropriate page as the property&apos;s value. For an inline description, use a &lt;a class=&quot;localLink&quot; href=&quot;/WebContent&quot;&gt;WebContent&lt;/a&gt; type, and provide the url as a property of that, alongside at least a simple &quot;&lt;a class=&quot;localLink&quot; href=&quot;/text&quot;&gt;text&lt;/a&gt;&quot; summary of the page. It is
+unlikely that a single SpecialAnnouncement will need all of the possible properties simultaneously.&lt;br/&gt;&lt;br/&gt;
+
+We expect that in many cases the page referenced might contain more specialized structured data, e.g. contact info, &lt;a class=&quot;localLink&quot; href=&quot;/openingHours&quot;&gt;openingHours&lt;/a&gt;, &lt;a class=&quot;localLink&quot; href=&quot;/Event&quot;&gt;Event&lt;/a&gt;, &lt;a class=&quot;localLink&quot; href=&quot;/FAQPage&quot;&gt;FAQPage&lt;/a&gt; etc. By linking to those pages from a &lt;a class=&quot;localLink&quot; href=&quot;/SpecialAnnouncement&quot;&gt;SpecialAnnouncement&lt;/a&gt; you can help make it clearer that the events are related to the situation (e.g. Coronavirus) indicated by the &lt;a class=&quot;localLink&quot; href=&quot;/category&quot;&gt;category&lt;/a&gt; property of the &lt;a class=&quot;localLink&quot; href=&quot;/SpecialAnnouncement&quot;&gt;SpecialAnnouncement&lt;/a&gt;.&lt;br/&gt;&lt;br/&gt;
+
+Many &lt;a class=&quot;localLink&quot; href=&quot;/SpecialAnnouncement&quot;&gt;SpecialAnnouncement&lt;/a&gt;s will relate to particular regions and to identifiable local organizations. Use &lt;a class=&quot;localLink&quot; href=&quot;/spatialCoverage&quot;&gt;spatialCoverage&lt;/a&gt; for the region, and &lt;a class=&quot;localLink&quot; href=&quot;/announcementLocation&quot;&gt;announcementLocation&lt;/a&gt; to indicate specific &lt;a class=&quot;localLink&quot; href=&quot;/LocalBusiness&quot;&gt;LocalBusiness&lt;/a&gt;es and &lt;a class=&quot;localLink&quot; href=&quot;/CivicStructure&quot;&gt;CivicStructure&lt;/a&gt;s. If the announcement affects both a particular region and a specific location (for example, a library closure that serves an entire region), use both &lt;a class=&quot;localLink&quot; href=&quot;/spatialCoverage&quot;&gt;spatialCoverage&lt;/a&gt; and &lt;a class=&quot;localLink&quot; href=&quot;/announcementLocation&quot;&gt;announcementLocation&lt;/a&gt;.&lt;br/&gt;&lt;br/&gt;
+
+The &lt;a class=&quot;localLink&quot; href=&quot;/about&quot;&gt;about&lt;/a&gt; property can be used to indicate entities that are the focus of the announcement. We now recommend using &lt;a class=&quot;localLink&quot; href=&quot;/about&quot;&gt;about&lt;/a&gt; only
+for representing non-location entities (e.g. a &lt;a class=&quot;localLink&quot; href=&quot;/Course&quot;&gt;Course&lt;/a&gt; or a &lt;a class=&quot;localLink&quot; href=&quot;/RadioStation&quot;&gt;RadioStation&lt;/a&gt;). For places, use &lt;a class=&quot;localLink&quot; href=&quot;/announcementLocation&quot;&gt;announcementLocation&lt;/a&gt; and &lt;a class=&quot;localLink&quot; href=&quot;/spatialCoverage&quot;&gt;spatialCoverage&lt;/a&gt;. Consumers of this markup should be aware that the initial design encouraged the use of &lt;a class=&quot;localLink&quot; href=&quot;/about&quot;&gt;about&lt;/a&gt; for locations too.&lt;br/&gt;&lt;br/&gt;
+
+The basic content of &lt;a class=&quot;localLink&quot; href=&quot;/SpecialAnnouncement&quot;&gt;SpecialAnnouncement&lt;/a&gt; is similar to that of an &lt;a href=&quot;https://en.wikipedia.org/wiki/RSS&quot;&gt;RSS&lt;/a&gt; or &lt;a href=&quot;https://en.wikipedia.org/wiki/Atom_(Web_standard)&quot;&gt;Atom&lt;/a&gt; feed. For publishers without such feeds, basic feed-like information can be shared by posting
+&lt;a class=&quot;localLink&quot; href=&quot;/SpecialAnnouncement&quot;&gt;SpecialAnnouncement&lt;/a&gt; updates in a page, e.g. using JSON-LD. For sites with Atom/RSS functionality, you can point to a feed
+with the &lt;a class=&quot;localLink&quot; href=&quot;/webFeed&quot;&gt;webFeed&lt;/a&gt; property. This can be a simple URL, or an inline &lt;a class=&quot;localLink&quot; href=&quot;/DataFeed&quot;&gt;DataFeed&lt;/a&gt; object, with &lt;a class=&quot;localLink&quot; href=&quot;/encodingFormat&quot;&gt;encodingFormat&lt;/a&gt; providing
+media type information, e.g. &quot;application/rss+xml&quot; or &quot;application/atom+xml&quot;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/SpecialAnnouncement"/>
+        <rdfs:label xml:lang="en">SpecialAnnouncement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/SpreadsheetDigitalDocument -->
+
+    <owl:Class rdf:about="https://schema.org/SpreadsheetDigitalDocument">
+        <rdfs:subClassOf rdf:resource="https://schema.org/DigitalDocument"/>
+        <rdfs:comment xml:lang="en">A spreadsheet file.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/SpreadsheetDigitalDocument"/>
+        <rdfs:label xml:lang="en">SpreadsheetDigitalDocument</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Statement -->
+
+    <owl:Class rdf:about="https://schema.org/Statement">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A statement about something, for example a fun or interesting fact. If known, the main entity this statement is about can be indicated using mainEntity. For more formal claims (e.g. in Fact Checking), consider using &lt;a class=&quot;localLink&quot; href=&quot;/Claim&quot;&gt;Claim&lt;/a&gt; instead. Use the &lt;a class=&quot;localLink&quot; href=&quot;/text&quot;&gt;text&lt;/a&gt; property to capture the text of the statement.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/Statement"/>
+        <rdfs:label xml:lang="en">Statement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Syllabus -->
+
+    <owl:Class rdf:about="https://schema.org/Syllabus">
+        <rdfs:subClassOf rdf:resource="https://schema.org/LearningResource"/>
+        <rdfs:comment xml:lang="en">A syllabus that describes the material covered in a course, often with several such sections per &lt;a class=&quot;localLink&quot; href=&quot;/Course&quot;&gt;Course&lt;/a&gt; so that a distinct &lt;a class=&quot;localLink&quot; href=&quot;/timeRequired&quot;&gt;timeRequired&lt;/a&gt; can be provided for that section of the &lt;a class=&quot;localLink&quot; href=&quot;/Course&quot;&gt;Course&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/Syllabus"/>
+        <rdfs:label xml:lang="en">Syllabus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TVClip -->
+
+    <owl:Class rdf:about="https://schema.org/TVClip">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Clip"/>
+        <rdfs:comment xml:lang="en">A short TV program or a segment/part of a TV program.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/TVClip"/>
+        <rdfs:label xml:lang="en">TVClip</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TVEpisode -->
+
+    <owl:Class rdf:about="https://schema.org/TVEpisode">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Episode"/>
+        <rdfs:comment xml:lang="en">A TV episode which can be part of a series or season.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/TVEpisode"/>
+        <rdfs:label xml:lang="en">TVEpisode</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TVSeason -->
+
+    <owl:Class rdf:about="https://schema.org/TVSeason">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWorkSeason"/>
+        <rdfs:comment xml:lang="en">Season dedicated to TV broadcast and associated online delivery.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/TVSeason"/>
+        <rdfs:label xml:lang="en">TVSeason</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Table -->
+
+    <owl:Class rdf:about="https://schema.org/Table">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPageElement"/>
+        <rdfs:comment xml:lang="en">A table on a Web page.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Table"/>
+        <rdfs:label xml:lang="en">Table</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TechArticle -->
+
+    <owl:Class rdf:about="https://schema.org/TechArticle">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Article"/>
+        <rdfs:comment xml:lang="en">A technical article - Example: How-to (task) topics, step-by-step, procedural troubleshooting, specifications, etc.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/TechArticle"/>
+        <rdfs:label xml:lang="en">TechArticle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TextDigitalDocument -->
+
+    <owl:Class rdf:about="https://schema.org/TextDigitalDocument">
+        <rdfs:subClassOf rdf:resource="https://schema.org/DigitalDocument"/>
+        <rdfs:comment xml:lang="en">A file composed primarily of text.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/TextDigitalDocument"/>
+        <rdfs:label xml:lang="en">TextDigitalDocument</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/TextObject -->
+
+    <owl:Class rdf:about="https://schema.org/TextObject">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MediaObject"/>
+        <rdfs:comment xml:lang="en">A text file. The text can be unformatted or contain markup, html, etc.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/TextObject"/>
+        <rdfs:label xml:lang="en">TextObject</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Thesis -->
+
+    <owl:Class rdf:about="https://schema.org/Thesis">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A thesis or dissertation document submitted in support of candidature for an academic degree or professional qualification.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://bib.schema.org/Thesis"/>
+        <rdfs:label xml:lang="en">Thesis</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Thing -->
+
+    <owl:Class rdf:about="https://schema.org/Thing">
+        <rdfs:comment xml:lang="en">The most generic type of item.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/Thing"/>
+        <rdfs:label xml:lang="en">Thing</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/UserReview -->
+
+    <owl:Class rdf:about="https://schema.org/UserReview">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Review"/>
+        <rdfs:comment xml:lang="en">A review created by an end-user (e.g. consumer, purchaser, attendee etc.), in contrast with &lt;a class=&quot;localLink&quot; href=&quot;/CriticReview&quot;&gt;CriticReview&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/UserReview"/>
+        <rdfs:label xml:lang="en">UserReview</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/VideoGallery -->
+
+    <owl:Class rdf:about="https://schema.org/VideoGallery">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MediaGallery"/>
+        <rdfs:comment xml:lang="en">Web page type: Video gallery page.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/VideoGallery"/>
+        <rdfs:label xml:lang="en">VideoGallery</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/VideoGame -->
+
+    <owl:Class rdf:about="https://schema.org/VideoGame">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Game"/>
+        <rdfs:subClassOf rdf:resource="https://schema.org/SoftwareApplication"/>
+        <rdfs:comment xml:lang="en">A video game is an electronic game that involves human interaction with a user interface to generate visual feedback on a video device.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/VideoGame"/>
+        <rdfs:label xml:lang="en">VideoGame</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/VideoGameClip -->
+
+    <owl:Class rdf:about="https://schema.org/VideoGameClip">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Clip"/>
+        <rdfs:comment xml:lang="en">A short segment/part of a video game.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/VideoGameClip"/>
+        <rdfs:label xml:lang="en">VideoGameClip</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/VideoObject -->
+
+    <owl:Class rdf:about="https://schema.org/VideoObject">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MediaObject"/>
+        <rdfs:comment xml:lang="en">A video file.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/VideoObject"/>
+        <rdfs:label xml:lang="en">VideoObject</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/VideoObjectSnapshot -->
+
+    <owl:Class rdf:about="https://schema.org/VideoObjectSnapshot">
+        <rdfs:subClassOf rdf:resource="https://schema.org/VideoObject"/>
+        <rdfs:comment xml:lang="en">A specific and exact (byte-for-byte) version of a &lt;a class=&quot;localLink&quot; href=&quot;/VideoObject&quot;&gt;VideoObject&lt;/a&gt;. Two byte-for-byte identical files, for the purposes of this type, considered identical. If they have different embedded metadata the files will differ. Different external facts about the files, e.g. creator or dateCreated that aren&apos;t represented in their actual content, do not affect this notion of identity.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/VideoObjectSnapshot"/>
+        <rdfs:label xml:lang="en">VideoObjectSnapshot</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/VisualArtwork -->
+
+    <owl:Class rdf:about="https://schema.org/VisualArtwork">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A work of art that is primarily visual in character.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/VisualArtwork"/>
+        <rdfs:label xml:lang="en">VisualArtwork</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/WPAdBlock -->
+
+    <owl:Class rdf:about="https://schema.org/WPAdBlock">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPageElement"/>
+        <rdfs:comment xml:lang="en">An advertising section of the page.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/WPAdBlock"/>
+        <rdfs:label xml:lang="en">WPAdBlock</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/WPFooter -->
+
+    <owl:Class rdf:about="https://schema.org/WPFooter">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPageElement"/>
+        <rdfs:comment xml:lang="en">The footer section of the page.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/WPFooter"/>
+        <rdfs:label xml:lang="en">WPFooter</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/WPHeader -->
+
+    <owl:Class rdf:about="https://schema.org/WPHeader">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPageElement"/>
+        <rdfs:comment xml:lang="en">The header section of the page.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/WPHeader"/>
+        <rdfs:label xml:lang="en">WPHeader</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/WPSideBar -->
+
+    <owl:Class rdf:about="https://schema.org/WPSideBar">
+        <rdfs:subClassOf rdf:resource="https://schema.org/WebPageElement"/>
+        <rdfs:comment xml:lang="en">A sidebar section of the page.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/WPSideBar"/>
+        <rdfs:label xml:lang="en">WPSideBar</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/WebApplication -->
+
+    <owl:Class rdf:about="https://schema.org/WebApplication">
+        <rdfs:subClassOf rdf:resource="https://schema.org/SoftwareApplication"/>
+        <rdfs:comment xml:lang="en">Web applications.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/WebApplication"/>
+        <rdfs:label xml:lang="en">WebApplication</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/WebContent -->
+
+    <owl:Class rdf:about="https://schema.org/WebContent">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">WebContent is a type representing all &lt;a class=&quot;localLink&quot; href=&quot;/WebPage&quot;&gt;WebPage&lt;/a&gt;, &lt;a class=&quot;localLink&quot; href=&quot;/WebSite&quot;&gt;WebSite&lt;/a&gt; and &lt;a class=&quot;localLink&quot; href=&quot;/WebPageElement&quot;&gt;WebPageElement&lt;/a&gt; content. It is sometimes the case that detailed distinctions between Web pages, sites and their parts are not always important or obvious. The  &lt;a class=&quot;localLink&quot; href=&quot;/WebContent&quot;&gt;WebContent&lt;/a&gt; type makes it easier to describe Web-addressable content without requiring such distinctions to always be stated. (The intent is that the existing types &lt;a class=&quot;localLink&quot; href=&quot;/WebPage&quot;&gt;WebPage&lt;/a&gt;, &lt;a class=&quot;localLink&quot; href=&quot;/WebSite&quot;&gt;WebSite&lt;/a&gt; and &lt;a class=&quot;localLink&quot; href=&quot;/WebPageElement&quot;&gt;WebPageElement&lt;/a&gt; will eventually be declared as subtypes of &lt;a class=&quot;localLink&quot; href=&quot;/WebContent&quot;&gt;WebContent&lt;/a&gt;.)</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/WebContent"/>
+        <rdfs:label xml:lang="en">WebContent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/WebPage -->
+
+    <owl:Class rdf:about="https://schema.org/WebPage">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A web page. Every web page is implicitly assumed to be declared to be of type WebPage, so the various properties about that webpage, such as &lt;code&gt;breadcrumb&lt;/code&gt; may be used. We recommend explicit declaration if these properties are specified, but if they are found outside of an itemscope, they will be assumed to be about the page.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/WebPage"/>
+        <rdfs:label xml:lang="en">WebPage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/WebPageElement -->
+
+    <owl:Class rdf:about="https://schema.org/WebPageElement">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A web page element, like a table or an image.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/WebPageElement"/>
+        <rdfs:label xml:lang="en">WebPageElement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/WebSite -->
+
+    <owl:Class rdf:about="https://schema.org/WebSite">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CreativeWork"/>
+        <rdfs:comment xml:lang="en">A WebSite is a set of related web pages and other items typically served from a single web domain and accessible via URLs.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/WebSite"/>
+        <rdfs:label xml:lang="en">WebSite</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/3DModel -->
+
+    <owl:Class rdf:about="https://schema.org/3DModel">
+        <rdfs:subClassOf rdf:resource="https://schema.org/MediaObject"/>
+        <rdfs:comment xml:lang="en">A 3D model represents some kind of 3D content, which may have &lt;a class=&quot;localLink&quot; href=&quot;/encoding&quot;&gt;encoding&lt;/a&gt;s in one or more &lt;a class=&quot;localLink&quot; href=&quot;/MediaObject&quot;&gt;MediaObject&lt;/a&gt;s. Many 3D formats are available (e.g. see &lt;a href=&quot;https://en.wikipedia.org/wiki/Category:3D_graphics_file_formats&quot;&gt;Wikipedia&lt;/a&gt;); specific encoding formats can be represented using the &lt;a class=&quot;localLink&quot; href=&quot;/encodingFormat&quot;&gt;encodingFormat&lt;/a&gt; property applied to the relevant &lt;a class=&quot;localLink&quot; href=&quot;/MediaObject&quot;&gt;MediaObject&lt;/a&gt;. For the
+case of a single file published after Zip compression, the convention of appending &apos;+zip&apos; to the &lt;a class=&quot;localLink&quot; href=&quot;/encodingFormat&quot;&gt;encodingFormat&lt;/a&gt; can be used. Geospatial, AR/VR, artistic/animation, gaming, engineering and scientific content can all be represented using &lt;a class=&quot;localLink&quot; href=&quot;/3DModel&quot;&gt;3DModel&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://pending.schema.org/3DModel"/>
+        <rdfs:label xml:lang="en">3DModel</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://schema.org/ActionStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/ActionStatusType"/>
+    
+
+
+    <!-- https://schema.org/BedType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/BedType"/>
+    
+
+
+    <!-- https://schema.org/BodyMeasurementTypeEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/BodyMeasurementTypeEnumeration"/>
+    
+
+
+    <!-- https://schema.org/DriveWheelConfigurationValue -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DriveWheelConfigurationValue"/>
+    
+
+
+    <!-- https://schema.org/DrugCostCategory -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DrugCostCategory"/>
+    
+
+
+    <!-- https://schema.org/DrugPregnancyCategory -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DrugPregnancyCategory"/>
+    
+
+
+    <!-- https://schema.org/DrugPrescriptionStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/DrugPrescriptionStatus"/>
+    
+
+
+    <!-- https://schema.org/EUEnergyEfficiencyEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/EUEnergyEfficiencyEnumeration"/>
+    
+
+
+    <!-- https://schema.org/EnergyStarEnergyEfficiencyEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/EnergyStarEnergyEfficiencyEnumeration"/>
+    
+
+
+    <!-- https://schema.org/EventStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/EventStatusType"/>
+    
+
+
+    <!-- https://schema.org/False -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/False">
+        <rdfs:comment xml:lang="en">The boolean value false.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/False"/>
+        <rdfs:label xml:lang="en">False</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://schema.org/GameServerStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/GameServerStatus"/>
+    
+
+
+    <!-- https://schema.org/IPTCDigitalSourceEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/IPTCDigitalSourceEnumeration"/>
+    
+
+
+    <!-- https://schema.org/InfectiousAgentClass -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/InfectiousAgentClass"/>
+    
+
+
+    <!-- https://schema.org/LegalForceStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/LegalForceStatus"/>
+    
+
+
+    <!-- https://schema.org/MedicalAudienceType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalAudienceType"/>
+    
+
+
+    <!-- https://schema.org/MedicalDevicePurpose -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalDevicePurpose"/>
+    
+
+
+    <!-- https://schema.org/MedicalEvidenceLevel -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalEvidenceLevel"/>
+    
+
+
+    <!-- https://schema.org/MedicalImagingTechnique -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalImagingTechnique"/>
+    
+
+
+    <!-- https://schema.org/MedicalObservationalStudyDesign -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalObservationalStudyDesign"/>
+    
+
+
+    <!-- https://schema.org/MedicalProcedureType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalProcedureType"/>
+    
+
+
+    <!-- https://schema.org/MedicalSpecialty -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalSpecialty"/>
+    
+
+
+    <!-- https://schema.org/MedicalStudyStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalStudyStatus"/>
+    
+
+
+    <!-- https://schema.org/MedicalTrialDesign -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicalTrialDesign"/>
+    
+
+
+    <!-- https://schema.org/MedicineSystem -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/MedicineSystem"/>
+    
+
+
+    <!-- https://schema.org/NLNonprofitType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/NLNonprofitType"/>
+    
+
+
+    <!-- https://schema.org/OrderStatus -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/OrderStatus"/>
+    
+
+
+    <!-- https://schema.org/PaymentStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/PaymentStatusType"/>
+    
+
+
+    <!-- https://schema.org/PhysicalExam -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/PhysicalExam"/>
+    
+
+
+    <!-- https://schema.org/ReservationStatusType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/ReservationStatusType"/>
+    
+
+
+    <!-- https://schema.org/SizeSpecification -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/SizeSpecification"/>
+    
+
+
+    <!-- https://schema.org/SteeringPositionValue -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/SteeringPositionValue"/>
+    
+
+
+    <!-- https://schema.org/True -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/True">
+        <rdfs:comment xml:lang="en">The boolean value true.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/True"/>
+        <rdfs:label xml:lang="en">True</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://schema.org/UKNonprofitType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/UKNonprofitType"/>
+    
+
+
+    <!-- https://schema.org/USNonprofitType -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/USNonprofitType"/>
+    
+
+
+    <!-- https://schema.org/WearableMeasurementTypeEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/WearableMeasurementTypeEnumeration"/>
+    
+
+
+    <!-- https://schema.org/WearableSizeGroupEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/WearableSizeGroupEnumeration"/>
+    
+
+
+    <!-- https://schema.org/WearableSizeSystemEnumeration -->
+
+    <owl:NamedIndividual rdf:about="https://schema.org/WearableSizeSystemEnumeration"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+
