@@ -4995,7 +4995,7 @@ Typical unit code(s): LTR for liters, GLL of US gallons, GLI for UK / imperial g
     <!-- https://schema.org/geoRadius -->
 
     <owl:ObjectProperty rdf:about="https://schema.org/geoRadius">
-        <rdfs:comment xml:lang="en">Indicates the approximate radius of a GeoCircle (metres unless indicated otherwise via Distance notation).</rdfs:comment>
+        <rdfs:comment xml:lang="en">Indicates the approximate radius of a GeoCircle (meters unless indicated otherwise via Distance notation).</rdfs:comment>
         <rdfs:isDefinedBy rdf:resource="https://schema.org/geoRadius"/>
         <rdfs:label xml:lang="en">geoRadius</rdfs:label>
     </owl:ObjectProperty>
@@ -12491,7 +12491,7 @@ Typical unit code(s): KGM for kilogram, LBR for pound&lt;br/&gt;&lt;br/&gt;
     <owl:ObjectProperty rdf:about="https://schema.org/torque">
         <rdfs:comment xml:lang="en">The torque (turning force) of the vehicle&apos;s engine.&lt;br/&gt;&lt;br/&gt;
 
-Typical unit code(s): NU for newton metre (N m), F17 for pound-force per foot, or F48 for pound-force per inch&lt;br/&gt;&lt;br/&gt;
+Typical unit code(s): NU for newton meter (N m), F17 for pound-force per foot, or F48 for pound-force per inch&lt;br/&gt;&lt;br/&gt;
 
 &lt;ul&gt;
 &lt;li&gt;Note 1: You can link to information about how the given value has been determined (e.g. reference RPM) using the &lt;a class=&quot;localLink&quot; href=&quot;/valueReference&quot;&gt;valueReference&lt;/a&gt; property.&lt;/li&gt;

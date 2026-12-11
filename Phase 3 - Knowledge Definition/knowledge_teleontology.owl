@@ -102,13 +102,13 @@
         <rdfs:range rdf:resource="#Stop"/>
     </owl:ObjectProperty>
     <owl:ObjectProperty rdf:about="#nearStopWithin300m">
-        <rdfs:label xml:lang="en">near stop within 300 metres</rdfs:label>
+        <rdfs:label xml:lang="en">near stop within 300 meters</rdfs:label>
         <rdfs:subPropertyOf rdf:resource="#nearStop"/>
         <rdfs:domain rdf:resource="#HealthcareFacility"/>
         <rdfs:range rdf:resource="#Stop"/>
     </owl:ObjectProperty>
     <owl:ObjectProperty rdf:about="#nearStopWithin500m">
-        <rdfs:label xml:lang="en">near stop within 500 metres</rdfs:label>
+        <rdfs:label xml:lang="en">near stop within 500 meters</rdfs:label>
         <rdfs:subPropertyOf rdf:resource="#nearStop"/>
         <rdfs:domain rdf:resource="#HealthcareFacility"/>
         <rdfs:range rdf:resource="#Stop"/>

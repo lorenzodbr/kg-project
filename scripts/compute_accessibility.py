@@ -49,7 +49,7 @@ def parse_args():
         type=float,
         action="append",
         dest="thresholds",
-        help="Distance threshold in metres; may be supplied more than once.",
+        help="Distance threshold in meters; may be supplied more than once.",
     )
     return parser.parse_args()
 
@@ -81,7 +81,7 @@ def coordinate(row, path, row_number):
 
 
 def utm32n(longitude, latitude):
-    """Project WGS84 coordinates to UTM zone 32N, returning metres.
+    """Project WGS84 coordinates to UTM zone 32N, returning meters.
 
     This is the standard UTM Transverse Mercator calculation for EPSG:32632.
     Milan lies within UTM zone 32N, so Euclidean distances in this projection

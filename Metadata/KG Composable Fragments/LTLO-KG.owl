@@ -198,7 +198,7 @@ VARCHAR type since shape files don&apos;t support long integers.</rdfs:comment>
 
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#width">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
-        <rdfs:comment xml:lang="en">Width of the waterway in metres</rdfs:comment>
+        <rdfs:comment xml:lang="en">Width of the waterway in meters</rdfs:comment>
         <rdfs:label xml:lang="en">width</rdfs:label>
     </owl:DatatypeProperty>
     
