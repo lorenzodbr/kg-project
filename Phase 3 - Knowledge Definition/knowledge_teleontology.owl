@@ -234,8 +234,24 @@
         <rdfs:domain rdf:resource="#Municipio"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
     </owl:DatatypeProperty>
-    <owl:DatatypeProperty rdf:about="#authorityCode">
+    <owl:DatatypeProperty rdf:about="#healthAuthorityCode">
         <rdfs:domain rdf:resource="#HealthAuthority"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#healthAuthorityTypeCode">
+        <rdfs:domain rdf:resource="#HealthAuthority"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#localHealthAuthorityCode">
+        <rdfs:domain rdf:resource="#PublicHealthCentre"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#operatorCode">
+        <rdfs:domain rdf:resource="#PublicHealthCentre"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#operatorName">
+        <rdfs:domain rdf:resource="#PublicHealthCentre"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
     </owl:DatatypeProperty>
     <owl:DatatypeProperty rdf:about="#specialtyCode">
@@ -243,6 +259,10 @@
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
     </owl:DatatypeProperty>
     <owl:DatatypeProperty rdf:about="#specialtyName">
+        <rdfs:domain rdf:resource="#MedicalSpecialty"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="#disciplineType">
         <rdfs:domain rdf:resource="#MedicalSpecialty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
     </owl:DatatypeProperty>
@@ -274,7 +294,7 @@
         <rdfs:domain rdf:resource="#Route"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
     </owl:DatatypeProperty>
-    <owl:DatatypeProperty rdf:about="#routeMode">
+    <owl:DatatypeProperty rdf:about="#routeType">
         <rdfs:domain rdf:resource="#Route"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
     </owl:DatatypeProperty>

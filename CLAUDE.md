@@ -71,7 +71,7 @@ Inheritance (is-a):
 - Stop -> BusStop, TramStop, MetroStation (probably overlapping; decide and justify)
 - AdministrativeArea -> Neighbourhood (NIL), Municipio, City (disjoint, total)
 
-Other ETypes: Route (transport mode is the attribute routeMode, not an EType), TransportOperator (ATM),
+Other ETypes: Route (transport mode is the attribute routeType, not an EType), TransportOperator (ATM),
 MedicalSpecialty (from "disciplina"), HealthAuthority (ASST, from Codice/Tipo Azienda).
 
 Categories: Core = HealthcareFacility, Hospital, Pharmacy, NursingHome, Stop and subtypes, Route.

@@ -1,5 +1,5 @@
 {
-  "entity_triples": 64883,
+  "entity_triples": 65001,
   "entities_by_class": {
     "City": 1,
     "HealthAuthority": 16,

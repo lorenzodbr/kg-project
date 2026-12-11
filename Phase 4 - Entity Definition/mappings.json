@@ -24,7 +24,12 @@
       "bedsPayingStay",
       "bedsDayHospital",
       "bedsDaySurgery",
-      "bedsTotal"
+      "bedsTotal",
+      "healthAuthorityCode",
+      "healthAuthorityTypeCode",
+      "specialtyCode",
+      "specialtyName",
+      "disciplineType"
     ],
     "object_properties": [
       "locatedIn",
@@ -68,7 +73,10 @@
       "nilId",
       "nilName",
       "latitude",
-      "longitude"
+      "longitude",
+      "localHealthAuthorityCode",
+      "operatorCode",
+      "operatorName"
     ],
     "object_properties": [
       "locatedIn"
@@ -120,6 +128,7 @@
       "agency_id"
     ],
     "data_properties": [
+      "agencyId",
       "agencyName",
       "agencyURL",
       "agencyTimezone"
@@ -133,9 +142,10 @@
       "route_id"
     ],
     "data_properties": [
+      "routeId",
       "routeShortName",
       "routeLongName",
-      "routeMode",
+      "routeType",
       "routeColor"
     ],
     "object_properties": [

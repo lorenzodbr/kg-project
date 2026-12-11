@@ -110,7 +110,9 @@ def source_mappings():
                 "facilityCode", "facilitySubcode", "facilityName", "address", "postcode", "municipio", "nilId",
                 "nilName", "latitude", "longitude", "facilityType",
                 "year", "numWards", "bedsOrdinaryStay", "bedsPayingStay",
-                "bedsDayHospital", "bedsDaySurgery", "bedsTotal"
+                "bedsDayHospital", "bedsDaySurgery", "bedsTotal",
+                "healthAuthorityCode", "healthAuthorityTypeCode",
+                "specialtyCode", "specialtyName", "disciplineType"
             ],
             "object_properties": ["locatedIn", "managedBy", "hasSpecialty"],
         },
@@ -125,7 +127,10 @@ def source_mappings():
             "source": "PublicHealthCentres_translated.csv",
             "target_entity": "PublicHealthCentre",
             "identifier": ["facility_code"],
-            "data_properties": ["facilityCode", "facilityName", "address", "postcode", "municipio", "nilId", "nilName", "latitude", "longitude"],
+            "data_properties": [
+                "facilityCode", "facilityName", "address", "postcode", "municipio", "nilId", "nilName",
+                "latitude", "longitude", "localHealthAuthorityCode", "operatorCode", "operatorName"
+            ],
             "object_properties": ["locatedIn"],
         },
         {
@@ -146,14 +151,14 @@ def source_mappings():
             "source": "agency.txt",
             "target_entity": "TransportOperator",
             "identifier": ["agency_id"],
-            "data_properties": ["agencyName", "agencyURL", "agencyTimezone"],
+            "data_properties": ["agencyId", "agencyName", "agencyURL", "agencyTimezone"],
             "object_properties": [],
         },
         {
             "source": "routes.txt",
             "target_entity": "Route",
             "identifier": ["route_id"],
-            "data_properties": ["routeShortName", "routeLongName", "routeMode", "routeColor"],
+            "data_properties": ["routeId", "routeShortName", "routeLongName", "routeType", "routeColor"],
             "object_properties": ["operatedBy"],
         },
         {
@@ -293,6 +298,11 @@ def main():
             add_triple(triples, specialty, "a", iri("MedicalSpecialty"))
             add_triple(triples, specialty, iri("specialtyCode"), typed(specialty_code))
             add_triple(triples, specialty, iri("specialtyName"), typed(row["discipline"]))
+            if row.get("discipline_type", "").strip():
+                add_triple(
+                    triples, specialty, iri("disciplineType"),
+                    typed(row["discipline_type"].strip())
+                )
             add_triple(triples, subject, iri("hasSpecialty"), specialty)
 
         authority_code = row["health_authority_code"].strip()
@@ -300,7 +310,10 @@ def main():
             authority = iri("HealthAuthority", authority_code)
             authorities[authority_code] = authority
             add_triple(triples, authority, "a", iri("HealthAuthority"))
-            add_triple(triples, authority, iri("authorityCode"), typed(authority_code))
+            add_triple(triples, authority, iri("healthAuthorityCode"), typed(authority_code))
+            authority_type = row.get("health_authority_type_code", "").strip()
+            if authority_type:
+                add_triple(triples, authority, iri("healthAuthorityTypeCode"), typed(authority_type))
             add_triple(triples, subject, iri("managedBy"), authority)
 
     # Aggregate repeated hospital rows for the latest year.
@@ -367,7 +380,19 @@ def main():
             facility_iris[key] = subject
 
     population("Pharmacy_translated.csv", ",", "Pharmacy", "pharmacy_code", "pharmacy_name")
-    population("PublicHealthCentres_translated.csv", ",", "PublicHealthCentre", "facility_code", "facility_name")
+    def public_health_extra(triples, subject, row):
+        for source, predicate in [
+            ("local_health_authority_code", "localHealthAuthorityCode"),
+            ("operator_code", "operatorCode"),
+            ("operator_name", "operatorName"),
+        ]:
+            value = row.get(source, "").strip()
+            if value:
+                add_triple(triples, subject, iri(predicate), typed(value))
+    population(
+        "PublicHealthCentres_translated.csv", ",", "PublicHealthCentre",
+        "facility_code", "facility_name", public_health_extra
+    )
     def rsa_extra(triples, subject, row):
         for source, predicate in [
             ("authorised_places", "authorisedPlaces"),
@@ -413,7 +438,7 @@ def main():
         add_triple(triples, subject, iri("routeId"), typed(route_id))
         add_triple(triples, subject, iri("routeShortName"), typed(row["route_short_name"]))
         add_triple(triples, subject, iri("routeLongName"), typed(row["route_long_name"]))
-        add_triple(triples, subject, iri("routeMode"), typed(route_modes.get(row["route_type"], "unknown")))
+        add_triple(triples, subject, iri("routeType"), typed(route_modes.get(row["route_type"], "unknown")))
         add_triple(triples, subject, iri("routeColor"), typed(row["route_color"]))
         agency_id = row["agency_id"].strip()
         if agency_id in agency_subjects:
