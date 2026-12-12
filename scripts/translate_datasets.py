@@ -5,7 +5,7 @@ Reads the raw CSVs in Datasets/ (never modifies them) and writes
 
 What is translated:
   - column names (to English snake_case, shared names across datasets)
-  - Italian categorical values (facility type, discipline, discipline type,
+  - Italian categorical values (facility type, specialty, specialty type,
     centre type, RSA programme/type, legal form, ONLUS flag)
 What is NOT translated (kept as in the source):
   - proper nouns: facility names, operator names, addresses, NIL names
@@ -45,9 +45,9 @@ BEDS_COLS = {
     "Indirizzo": "address",
     "Codice tipo struttura": "facility_type_code",
     "Descrizione tipo struttura": "facility_type",
-    "Codice disciplina": "discipline_code",
-    "Descrizione disciplina": "discipline",
-    "Tipo di Disciplina": "discipline_type",
+    "Codice disciplina": "specialty_code",
+    "Descrizione disciplina": "specialty",
+    "Tipo di Disciplina": "specialty_type",
     "N Reparti": "num_wards",
     "Posti letto degenza ordinaria": "beds_ordinary_stay",
     "Posti letto degenza a pagamento": "beds_paying_stay",
@@ -145,13 +145,13 @@ FACILITY_TYPE = {
         "Classified or equivalent hospital (Law 132/1968, art. 1, last paragraph)",
 }
 
-DISCIPLINE_TYPE = {
+SPECIALTY_TYPE = {
     "ACUTI": "ACUTE CARE",
     "LUNGODEGENZA": "LONG-TERM CARE",
     "RIABILITAZIONE": "REHABILITATION",
 }
 
-DISCIPLINE = {
+SPECIALTY = {
     "ALLERGOLOGIA": "ALLERGOLOGY",
     "ANGIOLOGIA": "ANGIOLOGY",
     "ASTANTERIA": "EMERGENCY OBSERVATION WARD",
@@ -237,8 +237,8 @@ DATASETS = [
     # (input file, delimiter, column map, {source column: value map})
     ("beds.csv", ";", BEDS_COLS, {
         "Descrizione tipo struttura": FACILITY_TYPE,
-        "Descrizione disciplina": DISCIPLINE,
-        "Tipo di Disciplina": DISCIPLINE_TYPE,
+        "Descrizione disciplina": SPECIALTY,
+        "Tipo di Disciplina": SPECIALTY_TYPE,
     }),
     ("Pharmacy.csv", ",", PHARMACY_COLS, {}),
     ("PublicHealthCentres.csv", ";", PHC_COLS, {

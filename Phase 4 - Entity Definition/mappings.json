@@ -29,7 +29,7 @@
       "healthAuthorityTypeCode",
       "specialtyCode",
       "specialtyName",
-      "disciplineType"
+      "specialtyType"
     ],
     "object_properties": [
       "locatedIn",

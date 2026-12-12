@@ -28,7 +28,7 @@ doing any work in this folder.
 
 | Dataset | Source | Format | Notes |
 |---|---|---|---|
-| Hospitals and case di cura, beds and disciplines (ds683) | dati.comune.milano.it, dataset `ds683-sanita-posti-letto-delle-strutture-ospedaliere-e-case-di-cura-2010-avanti`, resource `7632c319-4a2a-4ab5-a39d-74d6ecc7323d` | CSV | Columns seen in data dictionary: Codice struttura, Denominazione Struttura/Stabilimento, Descrizione tipo struttura, Descrizione disciplina, Indirizzo, CAP, MUNICIPIO, NIL, ID_NIL, LONG_X_4326, LAT_Y_4326, Location, bed counts (ordinaria, a pagamento, Day Hospital, Day Surgery, Totale), N Reparti, Anno, Codice Azienda, Tipo Azienda. Multiple years, filter to latest. Licence IODL 2.0 / CC BY. |
+| Hospitals and case di cura, beds and specialties (ds683) | dati.comune.milano.it, dataset `ds683-sanita-posti-letto-delle-strutture-ospedaliere-e-case-di-cura-2010-avanti`, resource `7632c319-4a2a-4ab5-a39d-74d6ecc7323d` | CSV | Columns seen in data dictionary: Codice struttura, Denominazione Struttura/Stabilimento, Descrizione tipo struttura, Descrizione disciplina, Indirizzo, CAP, MUNICIPIO, NIL, ID_NIL, LONG_X_4326, LAT_Y_4326, Location, bed counts (ordinaria, a pagamento, Day Hospital, Day Surgery, Totale), N Reparti, Anno, Codice Azienda, Tipo Azienda. Multiple years, filter to latest. Licence IODL 2.0 / CC BY. |
 | Pharmacies (ds501) | dati.comune.milano.it, dataset `ds501_farmacie-nel-comune-di-milano`, resource `0c9f45b3-373e-4528-ac40-c8e474aad605` | CSV (already downloaded by the user) | WGS84 coordinates likely present (page has a map). NIL is given as TEXT, not ID: map it to ID_NIL (spatial join preferred, name normalisation as fallback). |
 | ATM public transport timetable (GTFS) | dati.comune.milano.it ds929 "Orari del trasporto pubblico locale nel comune di Milano in formato GTFS"; also Mobility Database feed `mdb-2666` | ZIP of CSV .txt files | Use stops.txt, routes.txt, agency.txt; trips.txt and stop_times.txt only to compute aggregates (frequency). route_type: 0 tram, 1 metro, 3 bus. |
 | NIL neighbourhoods (ds61) | dati.comune.milano.it `ds61_infogeo_nil_localizzazione_`, resource `4888f702-3b5a-4908-b80e-f51a64402936` | GeoJSON preferred | Needed for area and point-in-polygon joins. |
@@ -72,7 +72,7 @@ Inheritance (is-a):
 - AdministrativeArea -> Neighbourhood (NIL), Municipio, City (disjoint, total)
 
 Other ETypes: Route (transport mode is the attribute routeType, not an EType), TransportOperator (ATM),
-MedicalSpecialty (from "disciplina"), HealthAuthority (ASST, from Codice/Tipo Azienda).
+MedicalSpecialty (from the source column "Descrizione disciplina"), HealthAuthority (ASST, from Codice/Tipo Azienda).
 
 Categories: Core = HealthcareFacility, Hospital, Pharmacy, NursingHome, Stop and subtypes, Route.
 Common = City, TransportOperator, HealthAuthority. Contextual = MedicalSpecialty, Neighbourhood, Municipio.

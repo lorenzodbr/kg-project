@@ -262,7 +262,7 @@
         <rdfs:domain rdf:resource="#MedicalSpecialty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
     </owl:DatatypeProperty>
-    <owl:DatatypeProperty rdf:about="#disciplineType">
+    <owl:DatatypeProperty rdf:about="#specialtyType">
         <rdfs:domain rdf:resource="#MedicalSpecialty"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
     </owl:DatatypeProperty>

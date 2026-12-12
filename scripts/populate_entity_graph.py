@@ -112,7 +112,7 @@ def source_mappings():
                 "year", "numWards", "bedsOrdinaryStay", "bedsPayingStay",
                 "bedsDayHospital", "bedsDaySurgery", "bedsTotal",
                 "healthAuthorityCode", "healthAuthorityTypeCode",
-                "specialtyCode", "specialtyName", "disciplineType"
+                "specialtyCode", "specialtyName", "specialtyType"
             ],
             "object_properties": ["locatedIn", "managedBy", "hasSpecialty"],
         },
@@ -257,7 +257,6 @@ def main():
     hospital_rows = read_csv(DATA_DIR / "beds_translated.csv")
     latest_year = max(int(row["year"]) for row in hospital_rows if row["year"])
     hospitals = {}
-    specialties = {}
     authorities = {}
     for row in hospital_rows:
         if row["year"] != str(latest_year):
@@ -291,17 +290,16 @@ def main():
             if row["municipio"].strip():
                 municipality_by_nil.setdefault(nil_id, set()).add(row["municipio"].strip())
 
-        specialty_code = row["discipline_code"].strip()
+        specialty_code = row["specialty_code"].strip()
         if specialty_code:
             specialty = iri("MedicalSpecialty", specialty_code)
-            specialties[specialty_code] = specialty
             add_triple(triples, specialty, "a", iri("MedicalSpecialty"))
             add_triple(triples, specialty, iri("specialtyCode"), typed(specialty_code))
-            add_triple(triples, specialty, iri("specialtyName"), typed(row["discipline"]))
-            if row.get("discipline_type", "").strip():
+            add_triple(triples, specialty, iri("specialtyName"), typed(row["specialty"]))
+            if row.get("specialty_type", "").strip():
                 add_triple(
-                    triples, specialty, iri("disciplineType"),
-                    typed(row["discipline_type"].strip())
+                    triples, specialty, iri("specialtyType"),
+                    typed(row["specialty_type"].strip())
                 )
             add_triple(triples, subject, iri("hasSpecialty"), specialty)
 

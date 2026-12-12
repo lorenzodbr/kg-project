@@ -2442,209 +2442,209 @@
 <http://example.org/milan-health-mobility/Hospital/30950> <http://example.org/milan-health-mobility/postcode> "20127"^^xsd:string .
 <http://example.org/milan-health-mobility/Hospital/30950> <http://example.org/milan-health-mobility/year> "2023"^^xsd:gYear .
 <http://example.org/milan-health-mobility/MedicalSpecialty/1> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/1> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/1> <http://example.org/milan-health-mobility/specialtyCode> "1"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/1> <http://example.org/milan-health-mobility/specialtyName> "ALLERGOLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/1> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/10> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/10> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/10> <http://example.org/milan-health-mobility/specialtyCode> "10"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/10> <http://example.org/milan-health-mobility/specialtyName> "MAXILLOFACIAL SURGERY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/10> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/11> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/11> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/11> <http://example.org/milan-health-mobility/specialtyCode> "11"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/11> <http://example.org/milan-health-mobility/specialtyName> "PAEDIATRIC SURGERY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/11> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/12> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/12> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/12> <http://example.org/milan-health-mobility/specialtyCode> "12"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/12> <http://example.org/milan-health-mobility/specialtyName> "PLASTIC SURGERY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/12> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/13> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/13> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/13> <http://example.org/milan-health-mobility/specialtyCode> "13"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/13> <http://example.org/milan-health-mobility/specialtyName> "THORACIC SURGERY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/13> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/14> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/14> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/14> <http://example.org/milan-health-mobility/specialtyCode> "14"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/14> <http://example.org/milan-health-mobility/specialtyName> "VASCULAR SURGERY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/14> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/18> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/18> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/18> <http://example.org/milan-health-mobility/specialtyCode> "18"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/18> <http://example.org/milan-health-mobility/specialtyName> "HAEMATOLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/18> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/19> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/19> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/19> <http://example.org/milan-health-mobility/specialtyCode> "19"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/19> <http://example.org/milan-health-mobility/specialtyName> "ENDOCRINE, METABOLIC AND NUTRITIONAL DISEASES"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/19> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/2> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/2> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/2> <http://example.org/milan-health-mobility/specialtyCode> "2"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/2> <http://example.org/milan-health-mobility/specialtyName> "DAY HOSPITAL"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/2> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/20> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/20> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/20> <http://example.org/milan-health-mobility/specialtyCode> "20"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/20> <http://example.org/milan-health-mobility/specialtyName> "IMMUNOLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/20> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/21> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/21> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/21> <http://example.org/milan-health-mobility/specialtyCode> "21"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/21> <http://example.org/milan-health-mobility/specialtyName> "GERIATRICS"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/21> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/24> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/24> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/24> <http://example.org/milan-health-mobility/specialtyCode> "24"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/24> <http://example.org/milan-health-mobility/specialtyName> "INFECTIOUS AND TROPICAL DISEASES"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/24> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/25> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/25> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/25> <http://example.org/milan-health-mobility/specialtyCode> "25"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/25> <http://example.org/milan-health-mobility/specialtyName> "OCCUPATIONAL MEDICINE"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/25> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/26> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/26> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/26> <http://example.org/milan-health-mobility/specialtyCode> "26"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/26> <http://example.org/milan-health-mobility/specialtyName> "GENERAL MEDICINE"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/26> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/28> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/28> <http://example.org/milan-health-mobility/disciplineType> "REHABILITATION"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/28> <http://example.org/milan-health-mobility/specialtyCode> "28"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/28> <http://example.org/milan-health-mobility/specialtyName> "SPINAL UNIT"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/28> <http://example.org/milan-health-mobility/specialtyType> "REHABILITATION"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/29> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/29> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/29> <http://example.org/milan-health-mobility/specialtyCode> "29"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/29> <http://example.org/milan-health-mobility/specialtyName> "NEPHROLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/29> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/30> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/30> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/30> <http://example.org/milan-health-mobility/specialtyCode> "30"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/30> <http://example.org/milan-health-mobility/specialtyName> "NEUROSURGERY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/30> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/32> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/32> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/32> <http://example.org/milan-health-mobility/specialtyCode> "32"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/32> <http://example.org/milan-health-mobility/specialtyName> "NEUROLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/32> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/33> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/33> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/33> <http://example.org/milan-health-mobility/specialtyCode> "33"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/33> <http://example.org/milan-health-mobility/specialtyName> "CHILD NEUROPSYCHIATRY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/33> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/34> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/34> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/34> <http://example.org/milan-health-mobility/specialtyCode> "34"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/34> <http://example.org/milan-health-mobility/specialtyName> "OPHTHALMOLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/34> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/35> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/35> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/35> <http://example.org/milan-health-mobility/specialtyCode> "35"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/35> <http://example.org/milan-health-mobility/specialtyName> "DENTISTRY AND STOMATOLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/35> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/36> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/36> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/36> <http://example.org/milan-health-mobility/specialtyCode> "36"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/36> <http://example.org/milan-health-mobility/specialtyName> "ORTHOPAEDICS AND TRAUMATOLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/36> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/37> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/37> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/37> <http://example.org/milan-health-mobility/specialtyCode> "37"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/37> <http://example.org/milan-health-mobility/specialtyName> "OBSTETRICS AND GYNAECOLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/37> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/38> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/38> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/38> <http://example.org/milan-health-mobility/specialtyCode> "38"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/38> <http://example.org/milan-health-mobility/specialtyName> "OTORHINOLARYNGOLOGY (ENT)"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/38> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/39> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/39> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/39> <http://example.org/milan-health-mobility/specialtyCode> "39"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/39> <http://example.org/milan-health-mobility/specialtyName> "PAEDIATRICS"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/39> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/40> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/40> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/40> <http://example.org/milan-health-mobility/specialtyCode> "40"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/40> <http://example.org/milan-health-mobility/specialtyName> "PSYCHIATRY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/40> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/43> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/43> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/43> <http://example.org/milan-health-mobility/specialtyCode> "43"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/43> <http://example.org/milan-health-mobility/specialtyName> "UROLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/43> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/47> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/47> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/47> <http://example.org/milan-health-mobility/specialtyCode> "47"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/47> <http://example.org/milan-health-mobility/specialtyName> "SEVERE BURNS UNIT"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/47> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/48> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/48> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/48> <http://example.org/milan-health-mobility/specialtyCode> "48"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/48> <http://example.org/milan-health-mobility/specialtyName> "NEPHROLOGY (KIDNEY TRANSPLANT CERTIFIED)"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/48> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/49> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/49> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/49> <http://example.org/milan-health-mobility/specialtyCode> "49"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/49> <http://example.org/milan-health-mobility/specialtyName> "INTENSIVE CARE"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/49> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/50> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/50> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/50> <http://example.org/milan-health-mobility/specialtyCode> "50"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/50> <http://example.org/milan-health-mobility/specialtyName> "CORONARY CARE UNIT"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/50> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/51> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/51> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/51> <http://example.org/milan-health-mobility/specialtyCode> "51"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/51> <http://example.org/milan-health-mobility/specialtyName> "EMERGENCY OBSERVATION WARD"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/51> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/52> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/52> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/52> <http://example.org/milan-health-mobility/specialtyCode> "52"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/52> <http://example.org/milan-health-mobility/specialtyName> "DERMATOLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/52> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/56> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/56> <http://example.org/milan-health-mobility/disciplineType> "REHABILITATION"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/56> <http://example.org/milan-health-mobility/specialtyCode> "56"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/56> <http://example.org/milan-health-mobility/specialtyName> "RECOVERY AND REHABILITATION"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/56> <http://example.org/milan-health-mobility/specialtyType> "REHABILITATION"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/58> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/58> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/58> <http://example.org/milan-health-mobility/specialtyCode> "58"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/58> <http://example.org/milan-health-mobility/specialtyName> "GASTROENTEROLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/58> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/60> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/60> <http://example.org/milan-health-mobility/disciplineType> "LONG-TERM CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/60> <http://example.org/milan-health-mobility/specialtyCode> "60"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/60> <http://example.org/milan-health-mobility/specialtyName> "LONG-TERM CARE PATIENTS"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/60> <http://example.org/milan-health-mobility/specialtyType> "LONG-TERM CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/61> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/61> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/61> <http://example.org/milan-health-mobility/specialtyCode> "61"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/61> <http://example.org/milan-health-mobility/specialtyName> "NUCLEAR MEDICINE"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/61> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/62> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/62> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/62> <http://example.org/milan-health-mobility/specialtyCode> "62"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/62> <http://example.org/milan-health-mobility/specialtyName> "NEONATOLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/62> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/64> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/64> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/64> <http://example.org/milan-health-mobility/specialtyCode> "64"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/64> <http://example.org/milan-health-mobility/specialtyName> "ONCOLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/64> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/66> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/66> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/66> <http://example.org/milan-health-mobility/specialtyCode> "66"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/66> <http://example.org/milan-health-mobility/specialtyName> "ONCO-HAEMATOLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/66> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/67> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/67> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/67> <http://example.org/milan-health-mobility/specialtyCode> "67"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/67> <http://example.org/milan-health-mobility/specialtyName> "PRIVATE PAYING PATIENTS"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/67> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/68> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/68> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/68> <http://example.org/milan-health-mobility/specialtyCode> "68"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/68> <http://example.org/milan-health-mobility/specialtyName> "PULMONOLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/68> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/69> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/69> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/69> <http://example.org/milan-health-mobility/specialtyCode> "69"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/69> <http://example.org/milan-health-mobility/specialtyName> "RADIOLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/69> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/7> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/7> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/7> <http://example.org/milan-health-mobility/specialtyCode> "7"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/7> <http://example.org/milan-health-mobility/specialtyName> "CARDIAC SURGERY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/7> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/70> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/70> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/70> <http://example.org/milan-health-mobility/specialtyCode> "70"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/70> <http://example.org/milan-health-mobility/specialtyName> "RADIOTHERAPY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/70> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/71> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/71> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/71> <http://example.org/milan-health-mobility/specialtyCode> "71"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/71> <http://example.org/milan-health-mobility/specialtyName> "RHEUMATOLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/71> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/73> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/73> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/73> <http://example.org/milan-health-mobility/specialtyCode> "73"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/73> <http://example.org/milan-health-mobility/specialtyName> "NEONATAL INTENSIVE CARE"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/73> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/75> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/75> <http://example.org/milan-health-mobility/disciplineType> "REHABILITATION"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/75> <http://example.org/milan-health-mobility/specialtyCode> "75"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/75> <http://example.org/milan-health-mobility/specialtyName> "NEUROREHABILITATION"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/75> <http://example.org/milan-health-mobility/specialtyType> "REHABILITATION"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/8> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/8> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/8> <http://example.org/milan-health-mobility/specialtyCode> "8"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/8> <http://example.org/milan-health-mobility/specialtyName> "CARDIOLOGY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/8> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/9> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/9> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/9> <http://example.org/milan-health-mobility/specialtyCode> "9"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/9> <http://example.org/milan-health-mobility/specialtyName> "GENERAL SURGERY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/9> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/98> a <http://example.org/milan-health-mobility/MedicalSpecialty> .
-<http://example.org/milan-health-mobility/MedicalSpecialty/98> <http://example.org/milan-health-mobility/disciplineType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/98> <http://example.org/milan-health-mobility/specialtyCode> "98"^^xsd:string .
 <http://example.org/milan-health-mobility/MedicalSpecialty/98> <http://example.org/milan-health-mobility/specialtyName> "DAY SURGERY"^^xsd:string .
+<http://example.org/milan-health-mobility/MedicalSpecialty/98> <http://example.org/milan-health-mobility/specialtyType> "ACUTE CARE"^^xsd:string .
 <http://example.org/milan-health-mobility/Municipio/1> a <http://example.org/milan-health-mobility/Municipio> .
 <http://example.org/milan-health-mobility/Municipio/1> <http://example.org/milan-health-mobility/municipioNumber> "1"^^xsd:string .
 <http://example.org/milan-health-mobility/Municipio/1> <http://example.org/milan-health-mobility/partOf> <http://example.org/milan-health-mobility/City/Milano> .
