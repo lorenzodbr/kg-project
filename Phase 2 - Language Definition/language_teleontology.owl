@@ -1,0 +1,240 @@
+<?xml version="1.0"?>
+<rdf:RDF
+    xmlns="http://knowdive.disi.unitn.it/etype#"
+    xml:base="http://knowdive.disi.unitn.it/etype"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+    xmlns:etype="http://knowdive.disi.unitn.it/etype#"
+    xmlns:ltlo="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#"
+    xmlns:go="http://www.co-ode.org/ontologies/ont.owl#">
+
+    <owl:Ontology rdf:about="http://knowdive.disi.unitn.it/etype#">
+        <rdfs:label xml:lang="en">Milan Healthcare and Public Transport Language Teleontology</rdfs:label>
+        <rdfs:comment xml:lang="en">Purpose-specific OWL formalization of the terms fixed in the Language Definition phase. The KnowDive etype convention is used for term IRIs and annotations. Candidate alignments are documented with rdfs subClassOf/subPropertyOf and isDefinedBy links; no external ontology is imported and no equivalence axioms are asserted.</rdfs:comment>
+        <owl:versionInfo>1.0</owl:versionInfo>
+    </owl:Ontology>
+
+    <!-- Annotation properties -->
+    <owl:AnnotationProperty rdf:about="http://knowdive.disi.unitn.it/etype#comment"/>
+    <owl:AnnotationProperty rdf:about="http://knowdive.disi.unitn.it/etype#isDefinedBy"/>
+    <owl:AnnotationProperty rdf:about="http://knowdive.disi.unitn.it/etype#label"/>
+
+    <!-- Entity types -->
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#GeoLocatedEntity">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">GeoLocatedEntity</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Abstract entity type for healthcare facilities and public transport stops with geographic coordinates.</etype:comment>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#HealthcareFacility">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">HealthcareFacility</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">A geo-located facility that provides healthcare services.</etype:comment>
+        <rdfs:subClassOf rdf:resource="ltlo:health"/>
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#GeoLocatedEntity"/>
+        <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#health"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Hospital">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Hospital</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">A public or accredited private facility providing inpatient, day-hospital, or day-surgery care.</etype:comment>
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#HealthcareFacility"/>
+        <rdfs:subClassOf rdf:resource="ltlo:hospital"/>
+        <rdfs:isDefinedBy rdf:resource="ltlo:hospital"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Pharmacy">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Pharmacy</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">A licensed facility where medicines and basic health services are provided.</etype:comment>
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#HealthcareFacility"/>
+        <rdfs:subClassOf rdf:resource="ltlo:pharmacy"/>
+        <rdfs:isDefinedBy rdf:resource="ltlo:pharmacy"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#PublicHealthCentre">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">PublicHealthCentre</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">A publicly managed facility providing primary or specialist community health services.</etype:comment>
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#HealthcareFacility"/>
+        <rdfs:subClassOf rdf:resource="ltlo:clinic"/>
+        <rdfs:isDefinedBy rdf:resource="ltlo:clinic"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#NursingHome">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">NursingHome</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#   ">A residential care facility providing places to elderly or disabled residents.</etype:comment>
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#HealthcareFacility"/>
+        <rdfs:subClassOf rdf:resource="ltlo:nursing_home"/>
+        <rdfs:isDefinedBy rdf:resource="ltlo:nursing_home"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Stop">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Stop</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">A point where passengers board or leave an ATM bus, tram, or metro service.</etype:comment>
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#GeoLocatedEntity"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#BusStop">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">BusStop</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">A public transport stop served by a bus route.</etype:comment>
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Stop"/>
+        <rdfs:subClassOf rdf:resource="ltlo:bus_stop"/>
+        <rdfs:isDefinedBy rdf:resource="ltlo:bus_stop"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#TramStop">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">TramStop</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">A public transport stop served by a tram route.</etype:comment>
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Stop"/>
+        <rdfs:subClassOf rdf:resource="ltlo:tram_stop"/>
+        <rdfs:isDefinedBy rdf:resource="ltlo:tram_stop"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#MetroStation">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">MetroStation</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">A public transport metro station.</etype:comment>
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Stop"/>
+        <rdfs:isDefinedBy rdf:resource="go:GO_6000028"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Route">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Route</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">A public transport service represented by a GTFS route.</etype:comment>
+        <rdfs:isDefinedBy rdf:resource="go:GO_6000041"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#TransportOperator">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">TransportOperator</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">An organisation operating one or more routes in the public transport network.</etype:comment>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#MedicalSpecialty">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">MedicalSpecialty</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">A medical specialty or hospital ward type offered by a facility.</etype:comment>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#HealthAuthority">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">HealthAuthority</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">A public or private health authority managing one or more healthcare facilities.</etype:comment>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#AdministrativeArea">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">AdministrativeArea</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">An administrative spatial area used to organise locations and entities.</etype:comment>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Neighbourhood">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Neighbourhood</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">One of the 88 official Nuclei di Identita Locale of Milan.</etype:comment>
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeArea"/>
+        <rdfs:subClassOf rdf:resource="ltlo:suburb"/>
+        <rdfs:isDefinedBy rdf:resource="ltlo:suburb"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Municipio">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Municipio</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">One of Milan's nine administrative districts.</etype:comment>
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeArea"/>
+        <rdfs:subClassOf rdf:resource="ltlo:suburb"/>
+        <rdfs:isDefinedBy rdf:resource="ltlo:suburb"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#City">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">City</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">The Municipality of Milan, used as the spatial boundary of the project.</etype:comment>
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeArea"/>
+        <rdfs:subClassOf rdf:resource="ltlo:city"/>
+        <rdfs:isDefinedBy rdf:resource="ltlo:city"/>
+    </owl:Class>
+
+    <!-- Object properties -->
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_hasSpecialty">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">hasSpecialty</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Associates a hospital with a medical specialty or ward type.</etype:comment>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Hospital"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#MedicalSpecialty"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_managedBy">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">managedBy</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Associates a hospital with the health authority responsible for operating it.</etype:comment>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Hospital"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#HealthAuthority"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_operatedBy">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">operatedBy</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Associates a route with the transport operator running it.</etype:comment>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Route"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#TransportOperator"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_servesStop">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">servesStop</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Associates a route with a stop served by that route.</etype:comment>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Route"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Stop"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_locatedIn">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">locatedIn</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Associates a facility or stop with the NIL neighbourhood containing it.</etype:comment>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#GeoLocatedEntity"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Neighbourhood"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_nearStop">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">nearStop</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Associates a healthcare facility with an ATM stop derived by a metric distance calculation.</etype:comment>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthcareFacility"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Stop"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_nearStopWithin300m">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">nearStopWithin300m</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Near-stop relationship for a facility-stop pair within 300 metres.</etype:comment>
+        <rdfs:subPropertyOf rdf:resource="http://knowdive.disi.unitn.it/etype#has_nearStop"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthcareFacility"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Stop"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_nearStopWithin500m">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">nearStopWithin500m</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Near-stop relationship for a facility-stop pair within 500 metres.</etype:comment>
+        <rdfs:subPropertyOf rdf:resource="http://knowdive.disi.unitn.it/etype#has_nearStop"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthcareFacility"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Stop"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_partOf">
+        <etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">partOf</etype:label>
+        <etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Associates an administrative area with a higher administrative area.</etype:comment>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeArea"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#AdministrativeArea"/>
+    </owl:ObjectProperty>
+
+    <!-- Data properties -->
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_facilityCode"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">facilityCode</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Source identifier: facility_code or pharmacy_code.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthcareFacility"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_facilitySubcode"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">facilitySubcode</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Hospital source subcode.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Hospital"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_facilityName"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">facilityName</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Source name: facility_name or pharmacy_name.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthcareFacility"/><rdfs:range rdf:resource="xsd:string"/><rdfs:subPropertyOf rdf:resource="ltlo:name"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_facilityType"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">facilityType</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Hospital source facility category.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Hospital"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_address"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">address</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Healthcare facility address.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthcareFacility"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_postcode"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">postcode</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Healthcare facility postal code.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthcareFacility"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_municipio"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">municipio</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Milan administrative district name or code.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthcareFacility"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_nilId"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">nilId</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Source identifier: nil_id or ID_NIL.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#GeoLocatedEntity"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_nilName"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">nilName</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">NIL neighbourhood name: nil_name or NIL.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#GeoLocatedEntity"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_latitude"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">latitude</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">WGS84 latitude coordinate.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#GeoLocatedEntity"/><rdfs:range rdf:resource="xsd:decimal"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_longitude"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">longitude</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">WGS84 longitude coordinate.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#GeoLocatedEntity"/><rdfs:range rdf:resource="xsd:decimal"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_year"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">year</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Year associated with a hospital observation.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Hospital"/><rdfs:range rdf:resource="xsd:gYear"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_specialtyCode"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">specialtyCode</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Medical specialty code.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#MedicalSpecialty"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_specialtyName"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">specialtyName</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Medical specialty label.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#MedicalSpecialty"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_specialtyType"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">specialtyType</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Medical specialty type.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#MedicalSpecialty"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_numWards"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">numWards</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Number of hospital wards.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Hospital"/><rdfs:range rdf:resource="xsd:integer"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_bedsOrdinaryStay"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">bedsOrdinaryStay</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Hospital"/><rdfs:range rdf:resource="xsd:integer"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_bedsPayingStay"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">bedsPayingStay</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Hospital"/><rdfs:range rdf:resource="xsd:integer"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_bedsDayHospital"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">bedsDayHospital</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Hospital"/><rdfs:range rdf:resource="xsd:integer"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_bedsDaySurgery"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">bedsDaySurgery</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Hospital"/><rdfs:range rdf:resource="xsd:integer"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_bedsTotal"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">bedsTotal</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Total operational hospital beds.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Hospital"/><rdfs:range rdf:resource="xsd:integer"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_authorisedPlaces"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">authorisedPlaces</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#NursingHome"/><rdfs:range rdf:resource="xsd:integer"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_accreditedNonContractedPlaces"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">accreditedNonContractedPlaces</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#NursingHome"/><rdfs:range rdf:resource="xsd:integer"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_healthAuthorityCode"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">healthAuthorityCode</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthAuthority"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_healthAuthorityTypeCode"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">healthAuthorityTypeCode</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthAuthority"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_localHealthAuthorityCode"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">localHealthAuthorityCode</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthAuthority"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_operatorCode"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">operatorCode</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthAuthority"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_operatorName"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">operatorName</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthAuthority"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_stopId"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">stopId</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Stop"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_stopCode"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">stopCode</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Stop"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_stopName"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">stopName</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">GTFS stop name.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Stop"/><rdfs:range rdf:resource="xsd:string"/><rdfs:subPropertyOf rdf:resource="ltlo:name"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_stopLat"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">stopLat</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Stop"/><rdfs:range rdf:resource="xsd:decimal"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_stopLon"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">stopLon</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Stop"/><rdfs:range rdf:resource="xsd:decimal"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_wheelchairBoarding"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">wheelchairBoarding</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Stop"/><rdfs:range rdf:resource="xsd:integer"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_parentStation"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">parentStation</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Stop"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_routeId"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">routeId</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Route"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_routeShortName"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">routeShortName</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Route"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_routeLongName"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">routeLongName</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Route"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_routeType"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">routeType</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Route"/><rdfs:range rdf:resource="xsd:integer"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_routeColor"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">routeColor</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Route"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_agencyId"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">agencyId</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#TransportOperator"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_agencyName"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">agencyName</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#TransportOperator"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_agencyURL"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">agencyURL</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#TransportOperator"/><rdfs:range rdf:resource="xsd:anyURI"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_agencyTimezone"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">agencyTimezone</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#TransportOperator"/><rdfs:range rdf:resource="xsd:string"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_shapeLength"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">shapeLength</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Neighbourhood"/><rdfs:range rdf:resource="xsd:decimal"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_shapeArea"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">shapeArea</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Neighbourhood"/><rdfs:range rdf:resource="xsd:decimal"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_distanceToNearestStop"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">distanceToNearestStop</etype:label><etype:comment rdf:datatype="http://knowdive.disi.unitn.it/etype#string">Source/computed field: nearest_stop_distance_m.</etype:comment><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthcareFacility"/><rdfs:range rdf:resource="xsd:decimal"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_stopWithin300m"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">stopWithin300m</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthcareFacility"/><rdfs:range rdf:resource="xsd:boolean"/></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_stopWithin500m"><etype:label rdf:datatype="http://knowdive.disi.unitn.it/etype#string">stopWithin500m</etype:label><rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HealthcareFacility"/><rdfs:range rdf:resource="xsd:boolean"/></owl:DatatypeProperty>
+</rdf:RDF>
