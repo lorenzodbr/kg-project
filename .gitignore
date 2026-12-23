@@ -1,1 +1,3 @@
 __pycache__/
+.DS_Store
+Datasets/AziendaTransportMilanesi/stop_times.txt
