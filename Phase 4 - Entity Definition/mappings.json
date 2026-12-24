@@ -7,33 +7,17 @@
       "facility_subcode"
     ],
     "data_properties": [
-      "facilityCode",
-      "facilitySubcode",
       "facilityName",
-      "address",
-      "postcode",
-      "municipio",
-      "nilId",
-      "nilName",
       "latitude",
       "longitude",
-      "facilityType",
       "year",
-      "numWards",
-      "bedsOrdinaryStay",
-      "bedsPayingStay",
-      "bedsDayHospital",
-      "bedsDaySurgery",
       "bedsTotal",
-      "healthAuthorityCode",
-      "healthAuthorityTypeCode",
       "specialtyCode",
       "specialtyName",
       "specialtyType"
     ],
     "object_properties": [
       "locatedIn",
-      "managedBy",
       "hasSpecialty"
     ]
   },
@@ -44,13 +28,7 @@
       "pharmacy_code"
     ],
     "data_properties": [
-      "pharmacyCode",
       "facilityName",
-      "address",
-      "postcode",
-      "municipio",
-      "nilId",
-      "nilName",
       "latitude",
       "longitude"
     ],
@@ -65,18 +43,9 @@
       "facility_code"
     ],
     "data_properties": [
-      "facilityCode",
       "facilityName",
-      "address",
-      "postcode",
-      "municipio",
-      "nilId",
-      "nilName",
       "latitude",
-      "longitude",
-      "localHealthAuthorityCode",
-      "operatorCode",
-      "operatorName"
+      "longitude"
     ],
     "object_properties": [
       "locatedIn"
@@ -89,17 +58,9 @@
       "facility_code"
     ],
     "data_properties": [
-      "facilityCode",
       "facilityName",
-      "address",
-      "postcode",
-      "municipio",
-      "nilId",
-      "nilName",
       "latitude",
-      "longitude",
-      "authorisedPlaces",
-      "accreditedNonContractedPlaces"
+      "longitude"
     ],
     "object_properties": [
       "locatedIn"
@@ -114,7 +75,6 @@
     "data_properties": [
       "nilId",
       "nilName",
-      "shapeLength",
       "shapeArea"
     ],
     "object_properties": [
@@ -129,9 +89,7 @@
     ],
     "data_properties": [
       "agencyId",
-      "agencyName",
-      "agencyURL",
-      "agencyTimezone"
+      "agencyName"
     ],
     "object_properties": []
   },
@@ -145,8 +103,7 @@
       "routeId",
       "routeShortName",
       "routeLongName",
-      "routeType",
-      "routeColor"
+      "routeType"
     ],
     "object_properties": [
       "operatedBy"
@@ -160,11 +117,9 @@
     ],
     "data_properties": [
       "stopName",
-      "stopCode",
       "latitude",
       "longitude",
-      "wheelchairBoarding",
-      "parentStation"
+      "wheelchairBoarding"
     ],
     "object_properties": [
       "locatedIn"
@@ -182,7 +137,19 @@
       "distanceToNearestStop"
     ],
     "object_properties": [
-      "nearStop",
+      "nearStop"
+    ]
+  },
+  {
+    "source": "Computed/near_stop.csv",
+    "target_entity": "HealthcareFacility",
+    "identifier": [
+      "entity_type",
+      "entity_id",
+      "entity_subcode"
+    ],
+    "data_properties": [],
+    "object_properties": [
       "nearStopWithin300m",
       "nearStopWithin500m"
     ]

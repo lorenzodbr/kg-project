@@ -101,71 +101,65 @@ def add_triple(triples, subject, predicate, value):
 
 
 def source_mappings():
+    """Return the CQ-facing subset of generated source-to-graph mappings."""
     return [
         {
             "source": "beds_translated.csv",
             "target_entity": "Hospital",
             "identifier": ["facility_code", "facility_subcode"],
             "data_properties": [
-                "facilityCode", "facilitySubcode", "facilityName", "address", "postcode", "municipio", "nilId",
-                "nilName", "latitude", "longitude", "facilityType",
-                "year", "numWards", "bedsOrdinaryStay", "bedsPayingStay",
-                "bedsDayHospital", "bedsDaySurgery", "bedsTotal",
-                "healthAuthorityCode", "healthAuthorityTypeCode",
+                "facilityName", "latitude", "longitude", "year", "bedsTotal",
                 "specialtyCode", "specialtyName", "specialtyType"
             ],
-            "object_properties": ["locatedIn", "managedBy", "hasSpecialty"],
+            "object_properties": ["locatedIn", "hasSpecialty"],
         },
         {
             "source": "Pharmacy_translated.csv",
             "target_entity": "Pharmacy",
             "identifier": ["pharmacy_code"],
-            "data_properties": ["pharmacyCode", "facilityName", "address", "postcode", "municipio", "nilId", "nilName", "latitude", "longitude"],
+            "data_properties": ["facilityName", "latitude", "longitude"],
             "object_properties": ["locatedIn"],
         },
         {
             "source": "PublicHealthCentres_translated.csv",
             "target_entity": "PublicHealthCentre",
             "identifier": ["facility_code"],
-            "data_properties": [
-                "facilityCode", "facilityName", "address", "postcode", "municipio", "nilId", "nilName",
-                "latitude", "longitude", "localHealthAuthorityCode", "operatorCode", "operatorName"
-            ],
+            "data_properties": ["facilityName", "latitude", "longitude"],
             "object_properties": ["locatedIn"],
         },
         {
             "source": "rsa_translated.csv",
             "target_entity": "NursingHome",
             "identifier": ["facility_code"],
-            "data_properties": ["facilityCode", "facilityName", "address", "postcode", "municipio", "nilId", "nilName", "latitude", "longitude", "authorisedPlaces", "accreditedNonContractedPlaces"],
+            "data_properties": ["facilityName", "latitude", "longitude"],
             "object_properties": ["locatedIn"],
         },
         {
             "source": "NIL.csv",
             "target_entity": "Neighbourhood",
             "identifier": ["ID_NIL"],
-            "data_properties": ["nilId", "nilName", "shapeLength", "shapeArea"],
+            "data_properties": ["nilId", "nilName", "shapeArea"],
             "object_properties": ["partOf"],
         },
         {
             "source": "agency.txt",
             "target_entity": "TransportOperator",
             "identifier": ["agency_id"],
-            "data_properties": ["agencyId", "agencyName", "agencyURL", "agencyTimezone"],
+            "data_properties": ["agencyId", "agencyName"],
             "object_properties": [],
         },
         {
             "source": "routes.txt",
             "target_entity": "Route",
             "identifier": ["route_id"],
-            "data_properties": ["routeId", "routeShortName", "routeLongName", "routeType", "routeColor"],
+            "data_properties": ["routeId", "routeShortName", "routeLongName", "routeType"],
             "object_properties": ["operatedBy"],
         },
         {
             "source": "stops.txt",
             "target_entity": "Stop",
             "identifier": ["stop_id"],
-            "data_properties": ["stopName", "stopCode", "latitude", "longitude", "wheelchairBoarding", "parentStation"],
+            "data_properties": ["stopName", "latitude", "longitude", "wheelchairBoarding"],
             "object_properties": ["locatedIn"],
         },
         {
@@ -173,9 +167,14 @@ def source_mappings():
             "target_entity": "HealthcareFacility",
             "identifier": ["entity_type", "entity_id", "entity_subcode"],
             "data_properties": ["distanceToNearestStop"],
-            "object_properties": [
-                "nearStop", "nearStopWithin300m", "nearStopWithin500m"
-            ],
+            "object_properties": ["nearStop"],
+        },
+        {
+            "source": "Computed/near_stop.csv",
+            "target_entity": "HealthcareFacility",
+            "identifier": ["entity_type", "entity_id", "entity_subcode"],
+            "data_properties": [],
+            "object_properties": ["nearStopWithin300m", "nearStopWithin500m"],
         },
     ]
 

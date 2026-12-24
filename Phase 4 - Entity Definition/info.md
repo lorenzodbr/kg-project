@@ -1,1 +1,1 @@
-In this directory you have store all the material considered and created for the entity definition phase
+This directory stores the material created for the entity definition phase. `mappings.json` lists the source properties needed to support the competency questions; the generated graph may retain additional properties not listed here. Computed distance and threshold relationships are mapped to their respective CSV outputs.
