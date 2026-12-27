@@ -1,7 +1,7 @@
 """Make English translated copies of the healthcare datasets.
 
-Reads the raw CSVs in Datasets/ (never modifies them) and writes
-<name>_translated.csv next to them.
+Reads the raw CSVs in Datasets/Raw/ (never modifies them) and writes
+<name>_translated.csv in Datasets/Translated/.
 
 What is translated:
   - column names (to English snake_case, shared names across datasets)
@@ -23,7 +23,9 @@ import csv
 import sys
 from pathlib import Path
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "Datasets"
+DATASET_DIR = Path(__file__).resolve().parent.parent / "Datasets"
+RAW_DIR = DATASET_DIR / "Raw"
+TRANSLATED_DIR = DATASET_DIR / "Translated"
 
 # ---------------------------------------------------------------- columns
 
@@ -254,8 +256,8 @@ DATASETS = [
 
 
 def translate(fname, delim, col_map, value_maps):
-    src = DATA_DIR / fname
-    dst = DATA_DIR / f"{src.stem}_translated.csv"
+    src = RAW_DIR / fname
+    dst = TRANSLATED_DIR / f"{src.stem}_translated.csv"
 
     with open(src, encoding="utf-8-sig", newline="") as f:
         reader = csv.DictReader(f, delimiter=delim)
@@ -286,5 +288,6 @@ def translate(fname, delim, col_map, value_maps):
 
 
 if __name__ == "__main__":
+    TRANSLATED_DIR.mkdir(parents=True, exist_ok=True)
     for args in DATASETS:
         translate(*args)

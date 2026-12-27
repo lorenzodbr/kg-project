@@ -41,8 +41,9 @@ own Python example is Python 2; use `requests`.
 
 ## Data handling rules
 
-- Never edit raw files. Raw data goes in `Phase 1/raw/` (dated snapshot, e.g. `pharmacies_2026-11-11.csv`),
-  cleaned data in a separate `clean/` folder. All cleaning in scripts that can be rerun.
+- Never edit raw files. Store source data under `Datasets/Raw/`, translated copies under
+  `Datasets/Translated/`, and cleaned datasets under `Datasets/Cleaned/`. Keep cleaning in
+  scripts that can be rerun.
 - Italian CSV quirks: separator often `;`, encoding `utf-8-sig` or `latin-1`, decimal commas.
 - Drop the CKAN `_id` column.
 - Log row counts before and after every cleaning step and every transformation. The report's

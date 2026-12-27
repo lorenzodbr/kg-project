@@ -1,6 +1,6 @@
 [
   {
-    "source": "beds_translated.csv",
+    "source": "Translated/beds_translated.csv",
     "target_entity": "Hospital",
     "identifier": [
       "facility_code",
@@ -22,7 +22,7 @@
     ]
   },
   {
-    "source": "Pharmacy_translated.csv",
+    "source": "Translated/Pharmacy_translated.csv",
     "target_entity": "Pharmacy",
     "identifier": [
       "pharmacy_code"
@@ -37,7 +37,7 @@
     ]
   },
   {
-    "source": "PublicHealthCentres_translated.csv",
+    "source": "Translated/PublicHealthCentres_translated.csv",
     "target_entity": "PublicHealthCentre",
     "identifier": [
       "facility_code"
@@ -52,7 +52,7 @@
     ]
   },
   {
-    "source": "rsa_translated.csv",
+    "source": "Translated/rsa_translated.csv",
     "target_entity": "NursingHome",
     "identifier": [
       "facility_code"
@@ -67,7 +67,7 @@
     ]
   },
   {
-    "source": "NIL.csv",
+    "source": "Raw/NIL.csv",
     "target_entity": "Neighbourhood",
     "identifier": [
       "ID_NIL"
@@ -82,7 +82,7 @@
     ]
   },
   {
-    "source": "agency.txt",
+    "source": "Raw/AziendaTransportMilanesi/agency.txt",
     "target_entity": "TransportOperator",
     "identifier": [
       "agency_id"
@@ -94,7 +94,7 @@
     "object_properties": []
   },
   {
-    "source": "routes.txt",
+    "source": "Raw/AziendaTransportMilanesi/routes.txt",
     "target_entity": "Route",
     "identifier": [
       "route_id"
@@ -110,7 +110,7 @@
     ]
   },
   {
-    "source": "stops.txt",
+    "source": "Raw/AziendaTransportMilanesi/stops.txt",
     "target_entity": "Stop",
     "identifier": [
       "stop_id"

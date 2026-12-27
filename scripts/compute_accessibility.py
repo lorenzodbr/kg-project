@@ -19,20 +19,21 @@ import math
 from pathlib import Path
 
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "Datasets"
+DATASET_DIR = Path(__file__).resolve().parent.parent / "Datasets"
+GTFS_DIR = DATASET_DIR / "Raw" / "AziendaTransportMilanesi"
 DEFAULT_OUTPUT_DIR = Path(__file__).resolve().parent.parent / "Computed"
 
 
 FACILITY_SOURCES = (
-    ("Hospital", "beds_translated.csv", "facility_code", "facility_name"),
-    ("Pharmacy", "Pharmacy_translated.csv", "pharmacy_code", "pharmacy_name"),
+    ("Hospital", "Translated/beds_translated.csv", "facility_code", "facility_name"),
+    ("Pharmacy", "Translated/Pharmacy_translated.csv", "pharmacy_code", "pharmacy_name"),
     (
         "PublicHealthCentre",
-        "PublicHealthCentres_translated.csv",
+        "Translated/PublicHealthCentres_translated.csv",
         "facility_code",
         "facility_name",
     ),
-    ("NursingHome", "rsa_translated.csv", "facility_code", "facility_name"),
+    ("NursingHome", "Translated/rsa_translated.csv", "facility_code", "facility_name"),
 )
 
 
@@ -150,7 +151,7 @@ def read_facilities():
     facilities = []
     skipped = []
     for entity_type, filename, identifier_column, name_column in FACILITY_SOURCES:
-        path = DATA_DIR / filename
+        path = DATASET_DIR / filename
         rows = read_csv(path)
         require_columns(
             path,
@@ -207,7 +208,7 @@ def read_facilities():
 
 
 def read_stops():
-    path = DATA_DIR / "AziendaTransportMilanesi" / "stops.txt"
+    path = GTFS_DIR / "stops.txt"
     rows = read_csv(path)
     required = ["stop_id", "stop_name", "stop_lon", "stop_lat"]
     require_columns(path, rows, required)

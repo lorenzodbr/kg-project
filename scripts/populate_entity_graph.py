@@ -20,7 +20,10 @@ from urllib.parse import quote
 
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
-DATA_DIR = PROJECT_DIR / "Datasets"
+DATASET_DIR = PROJECT_DIR / "Datasets"
+RAW_DIR = DATASET_DIR / "Raw"
+TRANSLATED_DIR = DATASET_DIR / "Translated"
+GTFS_DIR = RAW_DIR / "AziendaTransportMilanesi"
 PHASE4_DIR = PROJECT_DIR / "Phase 4 - Entity Definition"
 BASE = "http://example.org/milan-health-mobility/"
 
@@ -104,7 +107,7 @@ def source_mappings():
     """Return the CQ-facing subset of generated source-to-graph mappings."""
     return [
         {
-            "source": "beds_translated.csv",
+            "source": "Translated/beds_translated.csv",
             "target_entity": "Hospital",
             "identifier": ["facility_code", "facility_subcode"],
             "data_properties": [
@@ -114,49 +117,49 @@ def source_mappings():
             "object_properties": ["locatedIn", "hasSpecialty"],
         },
         {
-            "source": "Pharmacy_translated.csv",
+            "source": "Translated/Pharmacy_translated.csv",
             "target_entity": "Pharmacy",
             "identifier": ["pharmacy_code"],
             "data_properties": ["facilityName", "latitude", "longitude"],
             "object_properties": ["locatedIn"],
         },
         {
-            "source": "PublicHealthCentres_translated.csv",
+            "source": "Translated/PublicHealthCentres_translated.csv",
             "target_entity": "PublicHealthCentre",
             "identifier": ["facility_code"],
             "data_properties": ["facilityName", "latitude", "longitude"],
             "object_properties": ["locatedIn"],
         },
         {
-            "source": "rsa_translated.csv",
+            "source": "Translated/rsa_translated.csv",
             "target_entity": "NursingHome",
             "identifier": ["facility_code"],
             "data_properties": ["facilityName", "latitude", "longitude"],
             "object_properties": ["locatedIn"],
         },
         {
-            "source": "NIL.csv",
+            "source": "Raw/NIL.csv",
             "target_entity": "Neighbourhood",
             "identifier": ["ID_NIL"],
             "data_properties": ["nilId", "nilName", "shapeArea"],
             "object_properties": ["partOf"],
         },
         {
-            "source": "agency.txt",
+            "source": "Raw/AziendaTransportMilanesi/agency.txt",
             "target_entity": "TransportOperator",
             "identifier": ["agency_id"],
             "data_properties": ["agencyId", "agencyName"],
             "object_properties": [],
         },
         {
-            "source": "routes.txt",
+            "source": "Raw/AziendaTransportMilanesi/routes.txt",
             "target_entity": "Route",
             "identifier": ["route_id"],
             "data_properties": ["routeId", "routeShortName", "routeLongName", "routeType"],
             "object_properties": ["operatedBy"],
         },
         {
-            "source": "stops.txt",
+            "source": "Raw/AziendaTransportMilanesi/stops.txt",
             "target_entity": "Stop",
             "identifier": ["stop_id"],
             "data_properties": ["stopName", "latitude", "longitude", "wheelchairBoarding"],
@@ -187,7 +190,7 @@ def main():
     add_triple(triples, city, iri("cityName"), typed("Milano"))
 
     # NIL entities
-    nil_rows = read_csv(DATA_DIR / "NIL.csv", ";")
+    nil_rows = read_csv(RAW_DIR / "NIL.csv", ";")
     nil_by_id = {}
     for row in nil_rows:
         nil_id = row["ID_NIL"].strip()
@@ -207,7 +210,7 @@ def main():
     municipality_by_nil = {}
 
     def facility_entities(filename, delimiter, entity_type, identifier_column, name_column):
-        rows = read_csv(DATA_DIR / filename, delimiter)
+        rows = read_csv(DATASET_DIR / filename, delimiter)
         for row in rows:
             identifier = row.get(identifier_column, "").strip()
             if not identifier:
@@ -253,7 +256,7 @@ def main():
             return subject
 
     # Hospital entities are created once per facility in the latest available year.
-    hospital_rows = read_csv(DATA_DIR / "beds_translated.csv")
+    hospital_rows = read_csv(TRANSLATED_DIR / "beds_translated.csv")
     latest_year = max(int(row["year"]) for row in hospital_rows if row["year"])
     hospitals = {}
     authorities = {}
@@ -342,7 +345,7 @@ def main():
 
     facility_iris = dict(hospitals)
     def population(filename, delimiter, entity_type, identifier_column, name_column, extra=None):
-        rows = read_csv(DATA_DIR / filename, delimiter)
+        rows = read_csv(DATASET_DIR / filename, delimiter)
         for row in rows:
             identifier = row.get(identifier_column, "").strip()
             if not identifier:
@@ -376,7 +379,7 @@ def main():
             key = (entity_type, identifier, "")
             facility_iris[key] = subject
 
-    population("Pharmacy_translated.csv", ",", "Pharmacy", "pharmacy_code", "pharmacy_name")
+    population("Translated/Pharmacy_translated.csv", ",", "Pharmacy", "pharmacy_code", "pharmacy_name")
     def public_health_extra(triples, subject, row):
         for source, predicate in [
             ("local_health_authority_code", "localHealthAuthorityCode"),
@@ -387,7 +390,7 @@ def main():
             if value:
                 add_triple(triples, subject, iri(predicate), typed(value))
     population(
-        "PublicHealthCentres_translated.csv", ",", "PublicHealthCentre",
+        "Translated/PublicHealthCentres_translated.csv", ",", "PublicHealthCentre",
         "facility_code", "facility_name", public_health_extra
     )
     def rsa_extra(triples, subject, row):
@@ -398,7 +401,7 @@ def main():
             converted = integer(row.get(source))
             if converted:
                 add_triple(triples, subject, iri(predicate), converted)
-    population("rsa_translated.csv", ",", "NursingHome", "facility_code", "facility_name", rsa_extra)
+    population("Translated/rsa_translated.csv", ",", "NursingHome", "facility_code", "facility_name", rsa_extra)
 
     # Municipalities and municipality membership for NIL areas.
     municipality_iris = {}
@@ -412,7 +415,7 @@ def main():
             add_triple(triples, nil_by_id[nil_id], iri("partOf"), municipality)
 
     # Agency and routes.
-    agency_rows = read_csv(DATA_DIR / "AziendaTransportMilanesi" / "agency.txt")
+    agency_rows = read_csv(GTFS_DIR / "agency.txt")
     agency_subjects = {}
     for row in agency_rows:
         agency_id = row["agency_id"].strip()
@@ -425,7 +428,7 @@ def main():
         add_triple(triples, subject, iri("agencyTimezone"), typed(row["agency_timezone"]))
 
     route_subjects = {}
-    route_rows = read_csv(DATA_DIR / "AziendaTransportMilanesi" / "routes.txt")
+    route_rows = read_csv(GTFS_DIR / "routes.txt")
     route_modes = {"0": "tram", "1": "metro", "3": "bus"}
     for row in route_rows:
         route_id = row["route_id"].strip()
@@ -443,14 +446,14 @@ def main():
 
     # Stops and optional NIL spatial membership.
     stop_subjects = {}
-    with (DATA_DIR / "NIL.geojson").open(encoding="utf-8-sig") as stream:
+    with (RAW_DIR / "NIL.geojson").open(encoding="utf-8-sig") as stream:
         geojson = json.load(stream)
     polygons = []
     for feature in geojson["features"]:
         nil_id = str(feature["properties"]["ID_NIL"])
         polygons.append((nil_id, feature["geometry"]))
 
-    stop_rows = read_csv(DATA_DIR / "AziendaTransportMilanesi" / "stops.txt")
+    stop_rows = read_csv(GTFS_DIR / "stops.txt")
     for row in stop_rows:
         stop_id = row["stop_id"].strip()
         subject = iri("Stop", stop_id)
@@ -542,9 +545,9 @@ def main():
             if key != iri("HealthcareFacility")
         ),
         "source_entity_hospital_records": len(hospitals),
-        "source_entity_pharmacies": len(read_csv(DATA_DIR / "Pharmacy_translated.csv")),
-        "source_entity_public_health_centres": len(read_csv(DATA_DIR / "PublicHealthCentres_translated.csv")),
-        "source_entity_nursing_homes": len(read_csv(DATA_DIR / "rsa_translated.csv")),
+        "source_entity_pharmacies": len(read_csv(TRANSLATED_DIR / "Pharmacy_translated.csv")),
+        "source_entity_public_health_centres": len(read_csv(TRANSLATED_DIR / "PublicHealthCentres_translated.csv")),
+        "source_entity_nursing_homes": len(read_csv(TRANSLATED_DIR / "rsa_translated.csv")),
         "source_entity_stops": len(stop_subjects),
         "source_entity_routes": len(route_subjects),
         "source_entity_nil": len(nil_by_id),
