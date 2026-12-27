@@ -1,0 +1,162 @@
+route_id,route_short_name,route_long_name,route_type,route_mode,line_label
+T1,1,greco - roserio,0,tram,T1
+T2,2,negrelli - bausan,0,tram,T2
+T3,3,cantu'/orefici - gratosoglio,0,tram,T3
+T4,4,p.za castello - lagosta (lavori testi),0,tram,T4
+T5,5,ortica - ospedale maggiore,0,tram,T5
+T7,7,precotto - testi/s. marcellina (lavori prol per c.na gobba ),0,tram,T7
+T9,9,stz genova - stz centrale,0,tram,T9
+T10,10,lunigiana -24 maggio,0,tram,T10
+T12,12,molise - roserio,0,tram,T12
+T14,14,lorenteggio - cim. maggiore,0,tram,T14
+T15,15,rozzano via g. rossa - dogana m1 m3,0,tram,T15
+T16,16,molise - s. siro (lav. umbria - maj),0,tram,T16
+T19,19,lambrate - castelli,0,tram,T19
+T24,24,vigentino - fontana,0,tram,T24
+T27,27,fontana - ungheria,0,tram,T27
+T31,31,bicocca m5- cinisello b.,0,tram,T31
+T33,33,lagosta - rimembranze di lambrate,0,tram,T33
+B34,34,q.re fatima - toffetti,3,bus,B34
+B35,35,molino dorino m1 - comasina m3,3,bus,B35
+B38,38,corelli - susa,3,bus,B38
+B39,39,loreto - pitteri,3,bus,B39
+B40,40,parco nord - bonola m1,3,bus,B40
+B41,41,niguarda - q.re bovisasca,3,bus,B41
+B42,42,q.re bicocca - stz centrale m2 m3 (lav. ornato),3,bus,B42
+B43,43,firenze - greco,3,bus,B43
+B44,44,turro - c.na gobba,3,bus,B44
+B45,45,stz lambrate m2 - san donato m3,3,bus,B45
+B46,46,q.re cantalupa - famagosta m2,3,bus,B46
+B47,47,bisceglie m1 - romolo m2,3,bus,B47
+B48,48,m.te rosa - palazzolo,3,bus,B48
+B49,49,lotto m1 m5 - tirana,3,bus,B49
+B50,50,cairoli m1 lorenteggio,3,bus,B50
+B51,51,zara m3 m5 - cimiano m2,3,bus,B51
+B52,52,bruzzano f.n. - bicocca (universita'),3,bus,B52
+B53,53,lambrate fs m2 - q.re adriano - sesto marelli m1,3,bus,B53
+B54,54,dateo m4 - stz lambrate m2,3,bus,B54
+B55,55,loreto - cim. lambrate,3,bus,B55
+B56,56,loreto - q.re adriano,3,bus,B56
+B57,57,cairoli - q.to oggiaro,3,bus,B57
+B58,58,58/ bisceglie m1 - noale,3,bus,B58
+B59,59,famagosta m2 - lodovica,3,bus,B59
+B60,60,duomo m1 m3 - zara m3 m5,3,bus,B60
+B61,61,duomo - murani,3,bus,B61
+B62,62,sire raul - lodi,3,bus,B62
+B63,63,de angeli m1 - muggiano,3,bus,B63
+B64,64,bonola m1 - lorenteggio,3,bus,B64
+B65,65,p.ta romana - abbiategrasso m2,3,bus,B65
+B66,66,cadore - peschiera b,3,bus,B66
+B67,67,baracca - scanini,3,bus,B67
+B68,68,bergognone - bonola m1,3,bus,B68
+B69,69,firenze - molino dorino (ramo gallaratese),3,bus,B69
+B70,70,ceresio - cim . bruzzano,3,bus,B70
+B71,71,famagosta m2 - romolo m2,3,bus,B71
+B74,74,famagosta m2 - cantore,3,bus,B74
+B76,76,bisceglie m1 - madonna della provvidenza,3,bus,B76
+B77,77,s. donato m3 - poasco,3,bus,B77
+B78,78,govone - bisceglie m1,3,bus,B78
+B79,79,gratosoglio - lodovica (transita in c.na basmetto),3,bus,B79
+B80,80,de angeli m1 - molino dorino m1,3,bus,B80
+B81,81,sesto marelli - stz. lambrate,3,bus,B81
+B82,82,q.re bovisasca - zara m3 m5,3,bus,B82
+B83,83,comasina m3 - c granda,3,bus,B83
+B84,84,martini - p.ta volta,3,bus,B84
+B85,85,bolivar m4 - cadorna fn m1 m2,3,bus,B85
+B86,86,ca' granda m5 - crescenzago m2 (lav. c.na gobba) e (lav suzzani),3,bus,B86
+B87,87,stz centrale - villa san giovanni m1,3,bus,B87
+B88,88,aviazione - rogoredo fs m3,3,bus,B88
+B89,89,novate milanese - ciccotti,3,bus,B89
+B90,90,lodi m3 - lotto (circolare destra),3,bus,B90
+B91,91,lotto - lodi m3 (circolare sinistra),3,bus,B91
+B92,92,vare' - lodi m3 (limita causa mercato la domenica),3,bus,B92
+B93,93,omero - bottini,3,bus,B93
+B95,95,rogoredo fs m3 - s. cristoforo m4,3,bus,B95
+B96,96,cadorna fn m1 m2 - sforza,3,bus,B96
+B97,97,sforza - cadorna fn m1 m2,3,bus,B97
+B98,98,famagosta m2 - lotto m1 m5,3,bus,B98
+B99,99,vigentino - noverasco,3,bus,B99
+B121,121,s.giuliano m. (stz f.s.) - stz s.donato m3,3,bus,B121
+B130,130,s.donato m3 - s.giuliano m.se,3,bus,B130
+B132,132,s. donato (di vittorio) - s. donato m3 (marignano),3,bus,B132
+B140,140,cefalonia - rogoredo,3,bus,B140
+B160,160,abbiategrasso - assago nord (coll m2),3,bus,B160
+B161,161,zubiani - parco nord (coll 4),3,bus,B161
+B162,162,ornato - terruggia (navetta),3,bus,B162
+B165,165,comasina m3 - limbiate,3,bus,B165
+B166,166,parco nord - desio,3,bus,B166
+B169,169,m.te velino - cadore (coll 16),3,bus,B169
+B170,170,rogoredo fs m3 - unipol dome,3,bus,B170
+B171,171,interno cim. maggiore (campo 1 campo 92),3,bus,B171
+B172,172,bicocca - cim. bruzzano,3,bus,B172
+B174,174,loreto - cim. greco - turro,3,bus,B174
+B175,175,cim. lambrate - p.te lambro,3,bus,B175
+B176,176,ingresso - campo 12,3,bus,B176
+B321,321,bisceglie m1 - assago forum m2,3,bus,B321
+B322,322,milano (bisceglie) - c.boscone (gramsci),3,bus,B322
+B323,323,cesano boscone fs - milano (bisceglie m1),3,bus,B323
+B324,324,corsico (p.za europa) - romolo m2,3,bus,B324
+B325,325,buccinasco (via lario) - romolo m2,3,bus,B325
+B326,326,stz san cristoforo fs m4 - cesano boscone,3,bus,B326
+B327,327,milano (bisceglie m1) - trezzano s.n. (morona),3,bus,B327
+B351,351,buccinasco (via emilia) - p.le negrelli,3,bus,B351
+B352,352,buccinasco - assago forum m2,3,bus,B352
+B353,353,assago (via del sole) - assago (via bazzana),3,bus,B353
+B700,700,sesto 1 maggio - sesto cimitero,3,bus,B700
+B705,705,comasina m3 - cormano,3,bus,B705
+B708,708,sesto rond m1 - niguarda ( parco nord ),3,bus,B708
+B709,709,cologno sud m2 - cologno ( don minzoni ),3,bus,B709
+B713,713,sesto rimembranze - milano bignami m5,3,bus,B713
+B728,728,cusano m. (unione) - bignami m5,3,bus,B728
+B729,729,sesto s.g. - comasina m3 (lav. marconi),3,bus,B729
+B783,783,bresso don minzoni - milano bicocca m5,3,bus,B783
+B901,901,aeroporto di linate (trans. peschiera b.) - san donato m3,3,bus,B901
+B902,902,peschiera b. - s. donato m3 (marignano),3,bus,B902
+B903,903,san donato - linate (festivo),3,bus,B903
+B922,922,(scolastica) residenza archi milano 2 - morelli,3,bus,B922
+B923,923,h.s.raffaele - aeroporto linate (trans. cimitero),3,bus,B923
+B924,924,milano (bottini) - segrate (s.ambrogio),3,bus,B924
+B925,925,milano (cascina gobba m2) - milano (udine),3,bus,B925
+B928,928,milano (cascina gobba m2) - segrate (abruzzi),3,bus,B928
+B973,973,p.za cinque giornate - peschiera b.,3,bus,B973
+BNM1,NM1,sesto fs - molino dorino m1 (chiusura p:za velasca),3,bus,BNM1
+BNM2,NM2,cascina gobba - abbiategrasso,3,bus,BNM2
+BNM3,NM3,comasina m3 - san donato m3 (chiusura p.za velasca),3,bus,BNM3
+B154,NM4,linate aeroporto m4 - lorenteggio,3,bus,B154
+BN15,N15,gratosoglio - p.za diaz (chiusura p.za velasca),3,bus,BN15
+BN24,N24,duomo - vigentino (chiusura p.za velasca),3,bus,BN24
+BN25,N25,centrale fs m2 m3 - cadorna fn m1 m2,3,bus,BN25
+BN26,N26,cadorna fn m1 m2 - centrale fs m2 m3,3,bus,BN26
+BN27,N27,duomo m1 m3 - ungheria,3,bus,BN27
+BQ34,BdQ34,noverasco - brenta m3,3,bus,BQ34
+BQ35,BdQ35,bruzzano fn - affori fn m3,3,bus,BQ35
+BQ39,BdQ39,stz lambrate m2 - rubattino,3,bus,BQ39
+BQ44,BdQ44,c.na gobba m2 - gorla m1,3,bus,BQ44
+BQ45,BdQ45,l.go rodari - san donato m3,3,bus,BQ45
+BQ46,BdQ46,famagosta m2 - cantalupa,3,bus,BQ46
+BQ52,BdQ52,niguarda (parco nord) - bicocca m5,3,bus,BQ52
+BQ55,BdQ55,loreto - stz lambrate m2,3,bus,BQ55
+BQ68,BdQ68,uruguay -molino dorino m1 (appennini),3,bus,BQ68
+BQ75,BdQ75,lambrate m2 - rizzoli,3,bus,BQ75
+BQ76,BdQ76,bisceglie m1 - madonna della provvidenza,3,bus,BQ76
+BQ78,BdQ78,s. siro stadio m5 - govone,3,bus,BQ78
+BQ79,BdQ79,gratosoglio - abbiategrasso m2,3,bus,BQ79
+BQ86,BdQ86,testi s. monica-c.na gobba,3,bus,BQ86
+BQ88,BdQ88,rogoredo m3 - ungheria,3,bus,BQ88
+M4,4,m4 - linea blu,1,metro,M4
+M3,3,m3 - linea gialla,1,metro,M3
+M1,1,m1 - linea rossa,1,metro,M1
+M2,2,m2 - linea verde,1,metro,M2
+M5,5,m5 - linea lilla,1,metro,M5
+B201,201,rozzano (milano) - rozzano (alberelle),3,bus,B201
+B222,222,pieve e. (staz fs) - milano (ripamonti),3,bus,B222
+B230,230,abbiategrasso m2 - basiglio,3,bus,B230
+B423,423,milano (san siro m5) - settimo m. (della libertÃ ),3,bus,B423
+B424,424,bareggio (gallina) - molino dorino m1,3,bus,B424
+B433,433,bisceglie m1 - cornaredo (artigianato),3,bus,B433
+B528,528,cim. maggiore - molino dorino m1,3,bus,B528
+B542,542,rho fiera - casa di reclusione,3,bus,B542
+B560,560,arese (alfa romeo porta est)- milano (m1 qt8),3,bus,B560
+B561,561,rho fiera m1 - arese,3,bus,B561
+B566,566,paderno dugnano - milano,3,bus,B566
+B965,965,milano - pioltello (lavori),3,bus,B965
