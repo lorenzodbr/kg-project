@@ -25,7 +25,7 @@ RAW_DIR = DATASET_DIR / "Raw"
 TRANSLATED_DIR = DATASET_DIR / "Translated"
 GTFS_DIR = RAW_DIR / "AziendaTransportMilanesi"
 PHASE4_DIR = PROJECT_DIR / "Phase 4 - Entity Definition"
-BASE = "http://example.org/milan-health-mobility/"
+BASE = "http://knowdive.disi.unitn.it/milan-health-mobility/"
 
 
 def read_csv(path, delimiter=","):

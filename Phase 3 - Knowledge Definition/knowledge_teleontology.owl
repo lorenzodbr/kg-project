@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <rdf:RDF
-    xmlns="http://example.org/milan-health-mobility/"
-    xml:base="http://example.org/milan-health-mobility/"
+    xmlns="http://knowdive.disi.unitn.it/milan-health-mobility/"
+    xml:base="http://knowdive.disi.unitn.it/milan-health-mobility/"
     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
     xmlns:owl="http://www.w3.org/2002/07/owl#"
